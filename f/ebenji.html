@@ -109,6 +109,9 @@ html { scroll-padding-top: 4.5rem; }
 .exc p { margin: 0; }
 .exc-head { font-weight: 600; text-wrap: pretty; }
 .exc-head a { text-decoration-color: var(--rule); }
+.exc-why { color: var(--fg-2); font-size: 0.875rem; margin-top: 0.25rem; max-width: 72ch; }
+.a-sub { color: var(--fg); font-weight: 500; }
+.finding .why strong { color: var(--fg); font-weight: 600; }
 .exc-body { color: var(--fg-2); font-size: 0.9375rem; max-width: 72ch; text-wrap: pretty; }
 .exc-body, .reconciled { font-variant-numeric: tabular-nums; }
 .reconciled { display: flex; gap: 0.5rem; align-items: start; margin: 0.25rem 0 0; color: var(--ok); font-size: 0.9375rem; font-weight: 500; }
@@ -314,7 +317,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="../"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="../" aria-current="page">Funds</a><a href="../findings.html">Findings</a><a href="../method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-11-30T21:30:00+00:00" data-read="2026-11-30T21:30:00+00:00">30 Nov 2026, 21:30 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="../"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="../" aria-current="page">Funds</a><a href="../findings.html">Findings</a><a href="../method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-01T21:30:00+00:00" data-read="2026-12-01T21:30:00+00:00">1 Dec 2026, 21:30 UTC</time></p></header>
   <p class="crumbs"><a href="../">Funds</a> / Franklin eBENJI</p>
   
 <section class="fund" id="ebenji" aria-labelledby="ebenji-h">
@@ -324,27 +327,41 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <p class="full">Franklin OnChain Euro Liquidity Fund, Luxembourg share classes. Euro LVNAV money market fund under Franklin&#x27;s Luxembourg OnChain Funds umbrella, launched 23 Nov 2026. Two share classes on Stellar: eBENJI and erBENJI, identified from their issuers (home domain franklintempleton.com, the same signers as BENJI&#x27;s issuer, created 19 Nov); Franklin&#x27;s stellar.toml does not list them yet. Not on CoinGecko.</p>
     </div>
     <div class="total">
-      <p class="big num" title="40,031,627.41">40.0M</p>
-      <p class="unit num">40,031,627.41 tokens, on 1 chain</p>
+      <p class="big num" title="40,034,403.19">40.0M</p>
+      <p class="unit num">40,034,403.19 tokens, on 1 chain</p>
       
-      <p class="delta">+2,775.99 since 2026-11-29</p>
+      <p class="delta">+2,775.78 since 2026-11-30</p>
     </div>
   </header>
   <div class="checks"><div class="check ok"><p class="ck">Two independent nodes</p><p class="cv"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>2 of 2 reads confirmed</p><p class="cn">same figure to the cent, each at its latest final block</p></div><div class="check quiet"><p class="ck">CoinGecko</p><p class="cv">n/a</p><p class="cn">not fetched</p></div><div class="check ok"><p class="ck">Bridge double count</p><p class="cv"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>no escrow found</p><p class="cn">largest holders on Stellar (100.0% of supply) checked against every other chain&#x27;s supply</p></div><div class="check quiet"><p class="ck">Official record</p><p class="cv">none daily</p><p class="cn">no public daily filing to reconcile against</p></div></div>
-  <p class="note what"><strong>What changed since 29 Nov:</strong> Stellar +2,775.99 EBENJI. Net: 2,775.99 minted (issuance).</p>
+  <p class="note what"><strong>What changed since 30 Nov:</strong> Stellar +2,775.78 EBENJI. Net: 2,775.78 minted (issuance).</p>
   
   <div class="where"><p class="where-k">Where it lives</p><div class="where-bar" role="img" aria-label="Share of the fund by chain: Stellar 100%, Stellar 0%"><i style="--w:0.99975;--k:100%" title="Stellar eBENJI: 100.0%"></i><i style="--w:0.00025;--k:76%" title="Stellar erBENJI: 0.0%"></i></div><ul class="where-legend"><li><b style="--k:100%"></b>Stellar eBENJI <span class="num">100%</span></li><li class="quiet">+1 under 2%</li></ul></div>
-  
+  <div class="hist" data-points="[{&quot;d&quot;: &quot;25 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,001.91&quot;]], &quot;cx&quot;: 4.0, &quot;cy&quot;: 142.1, &quot;x&quot;: true}, {&quot;d&quot;: &quot;26 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,002.58&quot;]], &quot;cx&quot;: 109.3, &quot;cy&quot;: 122.7, &quot;x&quot;: true}, {&quot;d&quot;: &quot;27 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,003.25&quot;]], &quot;cx&quot;: 214.7, &quot;cy&quot;: 103.4, &quot;x&quot;: true}, {&quot;d&quot;: &quot;28 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,003.92&quot;]], &quot;cx&quot;: 320.0, &quot;cy&quot;: 84.1, &quot;x&quot;: true}, {&quot;d&quot;: &quot;29 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,004.59&quot;]], &quot;cx&quot;: 425.3, &quot;cy&quot;: 64.8, &quot;x&quot;: true}, {&quot;d&quot;: &quot;30 Nov&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,005.27&quot;]], &quot;cx&quot;: 530.7, &quot;cy&quot;: 45.3, &quot;x&quot;: true}, {&quot;d&quot;: &quot;1 Dec&quot;, &quot;t&quot;: &quot;40.0M&quot;, &quot;p&quot;: [[&quot;Stellar&quot;, &quot;40.0M&quot;], [&quot;Stellar&quot;, &quot;10,005.95&quot;]], &quot;cx&quot;: 636.0, &quot;cy&quot;: 25.9, &quot;x&quot;: true}]">
+    <p class="hist-k">Total supply, one point per nightly read</p>
+    <div class="hist-plot">
+      <svg viewBox="0 0 640 180" preserveAspectRatio="none" role="img" aria-label="Total supply from 25 Nov (40.0M) to 1 Dec (40.0M), one point per nightly read">
+        <line x1="4" x2="636" y1="156" y2="156" class="h-base"/>
+        <polygon points="4,156 4.0,142.1 109.3,122.7 214.7,103.4 320.0,84.1 425.3,64.8 530.7,45.3 636.0,25.9 636,156" class="h-area"/><polyline points="4.0,142.1 109.3,122.7 214.7,103.4 320.0,84.1 425.3,64.8 530.7,45.3 636.0,25.9" class="h-line" vector-effect="non-scaling-stroke"/>
+        <line class="h-cross" y1="12" y2="156" x1="0" x2="0" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <i class="h-dot" style="left:calc((100% - 3.5rem) * 0.9938);top:14.41%"></i>
+      <div class="h-tip" role="status" aria-live="polite"></div>
+      <span class="h-x h-x0">25 Nov</span><span class="h-x h-x1">1 Dec</span>
+      <span class="h-y h-y1">40.0M</span><span class="h-y h-y0">40.0M</span>
+    </div>
+  </div>
   
   <div class="scroll"><table class="ledger chains">
     <thead><tr><th scope="col">Chain</th><th scope="col" class="num">Supply</th><th scope="col" class="num">Since previous read</th><th scope="col">Share of fund</th><th scope="col">Confirmed</th></tr></thead>
-    <tbody><tr class=""><th scope="row"><span class="chain">Stellar <span class="cls">eBENJI</span></span><span class="how">asset supply · ledger 65,757,694</span><span class="addr" title="eBENJI-GAVR3ZZLHUZQ4LYHFTCDV22CANZNMSQPSZISQXCWADAZPKTHMEPS2BFC">eBENJI-G…PS2BFC</span></th><td class="num" title="40021622.1381693">40,021,622.14</td><td class="num chg"><span class="mv">▲</span> +2,775.31</td><td class="share"><span class="bar"><i style="--w:0.9998;--i:0"></i></span><span class="pct">100.0%</span></td><td class="conf ok"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ctext">2 of 2</span></td></tr><tr class=""><th scope="row"><span class="chain">Stellar <span class="cls">erBENJI</span></span><span class="how">asset supply · ledger 65,757,694</span><span class="addr" title="erBENJI-GDIMV4BQ5YJAG3L3ITUWZUSPCI44Q4KDMKFCKH4ZX652ZJU2DLH7KR74">erBENJI-…H7KR74</span></th><td class="num" title="10005.2700800">10,005.27</td><td class="num chg"><span class="mv">▲</span> +0.68</td><td class="share"><span class="bar"><i style="--w:0.0002;--i:1"></i></span><span class="pct">0.0%</span></td><td class="conf ok"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ctext">2 of 2</span></td></tr></tbody>
+    <tbody><tr class=""><th scope="row"><span class="chain">Stellar <span class="cls">eBENJI</span></span><span class="how">asset supply · ledger 65,775,007</span><span class="addr" title="eBENJI-GAVR3ZZLHUZQ4LYHFTCDV22CANZNMSQPSZISQXCWADAZPKTHMEPS2BFC">eBENJI-G…PS2BFC</span></th><td class="num" title="40024397.2374484">40,024,397.24</td><td class="num chg"><span class="mv">▲</span> +2,775.10</td><td class="share"><span class="bar"><i style="--w:0.9998;--i:0"></i></span><span class="pct">100.0%</span></td><td class="conf ok"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ctext">2 of 2</span></td></tr><tr class=""><th scope="row"><span class="chain">Stellar <span class="cls">erBENJI</span></span><span class="how">asset supply · ledger 65,775,008</span><span class="addr" title="erBENJI-GDIMV4BQ5YJAG3L3ITUWZUSPCI44Q4KDMKFCKH4ZX652ZJU2DLH7KR74">erBENJI-…H7KR74</span></th><td class="num" title="10005.9500382">10,005.95</td><td class="num chg"><span class="mv">▲</span> +0.68</td><td class="share"><span class="bar"><i style="--w:0.0002;--i:1"></i></span><span class="pct">0.0%</span></td><td class="conf ok"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ctext">2 of 2</span></td></tr></tbody>
   </table></div>
   
   
   
   
 </section>
+  
   <nav class="others-nav" aria-label="All funds"><p class="ck">All funds</p><div><a href="buidl.html">BlackRock BUIDL</a><a href="benji.html">Franklin BENJI</a><a href="eutbl.html">Spiko EUTBL</a><a href="usdy.html">Ondo USDY</a><a href="usyc.html">Circle USYC</a><a href="ousg.html">Ondo OUSG</a><a href="jtrsy.html">Janus Henderson JTRSY</a><a href="gbenji.html">Franklin gBENJI</a><a href="sgbenji.html">Franklin sgBENJI</a><a href="ebenji.html" aria-current="page">Franklin eBENJI</a></div></nav>
   <p class="note">How each chain is read and what "confirmed" means: <a href="../method.html">method</a>.</p>
   <footer><span>Independent. Not affiliated with any issuer. By <a href="https://www.linkedin.com/in/tioye">Stéphane Toué</a>, Luxembourg.</span><span><a href="mailto:hello@tiesonchain.com">Email</a> · <a href="https://x.com/tiesonchain">X</a> · <a href="https://bsky.app/profile/tiesonchain.bsky.social">Bluesky</a> · <a href="../feed.xml">RSS</a> · <a href="../data/index.json">Daily archive</a> · <a href="../data/latest.json">Latest (JSON)</a> · <a href="https://github.com/ties-onchain/ties-model">Code</a></span></footer>

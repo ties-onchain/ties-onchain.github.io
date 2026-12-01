@@ -109,6 +109,9 @@ html { scroll-padding-top: 4.5rem; }
 .exc p { margin: 0; }
 .exc-head { font-weight: 600; text-wrap: pretty; }
 .exc-head a { text-decoration-color: var(--rule); }
+.exc-why { color: var(--fg-2); font-size: 0.875rem; margin-top: 0.25rem; max-width: 72ch; }
+.a-sub { color: var(--fg); font-weight: 500; }
+.finding .why strong { color: var(--fg); font-weight: 600; }
 .exc-body { color: var(--fg-2); font-size: 0.9375rem; max-width: 72ch; text-wrap: pretty; }
 .exc-body, .reconciled { font-variant-numeric: tabular-nums; }
 .reconciled { display: flex; gap: 0.5rem; align-items: start; margin: 0.25rem 0 0; color: var(--ok); font-size: 0.9375rem; font-weight: 500; }
@@ -314,7 +317,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-11-30T21:30:00+00:00" data-read="2026-11-30T21:30:00+00:00">30 Nov 2026, 21:30 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-01T21:30:00+00:00" data-read="2026-12-01T21:30:00+00:00">1 Dec 2026, 21:30 UTC</time></p></header>
   <section class="intro" aria-labelledby="q">
     <h1 id="q">Findings</h1>
     <p class="lede">What the nightly reads turned up, newest first. Each one is checked against the chain and, where there is one, the official record before it goes here, with links to the transactions or filings behind it.</p>
@@ -322,11 +325,57 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
   
   <section class="findings" aria-labelledby="latest-h">
     <div class="sec-head"><h2 id="latest-h">Findings</h2></div>
-    <article class="finding has-fig">
+    <article class="finding" id="jtrsy-allowlist">
+      <div class="f-text">
+        <p class="when">2026-12-01 · JTRSY · verified</p>
+        <h3>JTRSY only moves to issuer-approved addresses; deJTRSY moves to anyone</h3>
+        <p>JTRSY&#x27;s transfer hook on Ethereum is Centrifuge&#x27;s FullRestrictions. Asked whether a holder can send to an existing holder or to the address that redeems, it answers yes; to an address outside its list, no. deJTRSY&#x27;s hook is FreelyTransferable and answers yes to any address. Neither token had a DEX pool on any chain checked on 26 Nov.</p>
+        <p class="why"><strong>Why it matters.</strong> For a lender, this decides who can run a liquidation. Seized JTRSY can only go to, and be sold to, an address the issuer has approved, and with no DEX pool the way out is a redemption through the issuer. deJTRSY can go anywhere, but all it rests on is the escrow above.</p>
+        <p class="links"><a href="https://etherscan.io/token/0x8c213ee79581ff4984583c6a801e5263418c4b86#readContract" rel="noopener">JTRSY contract</a> · <a href="https://etherscan.io/token/0xa6233014b9b7aaa74f38fa1977ffc7a89642dc72#readContract" rel="noopener">deJTRSY contract</a></p>
+      </div>
+      
+    </article><article class="finding" id="jtrsy-coingecko">
+      <div class="f-text">
+        <p class="when">2026-11-26 · JTRSY · verified</p>
+        <h3>CoinGecko&#x27;s JTRSY supply is the Ethereum part alone, and Pharos is not listed</h3>
+        <p>CoinGecko lists JTRSY on five chains: Ethereum, Base, Plume, Monad and Avalanche. Its total supply, 21,309,266.13 on the 30 Nov read, equals the Ethereum contract to the hundredth: 58% of the 36.98M tokens on the chains. Pharos holds 2,220,918.06 JTRSY (6%) and is not on CoinGecko&#x27;s list, nor are BNB Chain and Stellar.</p>
+        <p class="why"><strong>Why it matters.</strong> Same pattern as BENJI: listed chains are not added up, and newer chains are not listed at all. The number most dashboards quote is a little over half the fund.</p>
+        <p class="links"><a href="https://www.coingecko.com/en/coins/janus-henderson-anemoy-treasury-fund" rel="noopener">CoinGecko JTRSY</a></p>
+      </div>
+      
+    </article><article class="finding" id="benji-coingecko">
+      <div class="f-text">
+        <p class="when">2026-11-25 · BENJI · verified</p>
+        <h3>CoinGecko lists BENJI&#x27;s Stellar contract, then leaves it out of the total</h3>
+        <p>CoinGecko&#x27;s BENJI page lists eight contracts, Stellar and Aptos included. Its total supply, 67,365,884.49 on the 30 Nov read, is the other six chains added up, to the hundredth of a token. Stellar holds 1.30B of the 1.38B tokens on the chains (94%). Its circulating supply field is empty.</p>
+        <p class="why"><strong>Why it matters.</strong> So these are not chains CoinGecko failed to find: the contracts are listed and the supply setting skips them. Anyone who pulls BENJI&#x27;s supply from CoinGecko into a dashboard, a risk model or a collateral screen sees about 5% of the fund.</p>
+        <p class="links"><a href="https://www.coingecko.com/en/coins/franklin-templeton-benji" rel="noopener">CoinGecko BENJI</a></p>
+      </div>
+      
+    </article><article class="finding" id="benji-same-keys">
+      <div class="f-text">
+        <p class="when">2026-11-24 · BENJI · verified</p>
+        <h3>About 89% of BENJI sits in ten Stellar accounts signed by the same keys</h3>
+        <p>BENJI on Stellar has 1,018 accounts with a balance. The ten largest hold 1.22B tokens: 94% of the Stellar supply and about 89% of the whole fund. All ten are signed by the same 14 keys with the same thresholds, and none can sign for itself (master key weight 0). Re-read on 1 Dec.</p>
+        <p class="why"><strong>Why it matters.</strong> A thousand holders on an explorer says little about who holds the fund: in supply terms, most of BENJI moves when one set of keys signs. Who holds those keys is not public, so ties does not say.</p>
+        <p class="links"><a href="https://horizon.stellar.org/accounts?asset=BENJI:GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5&amp;limit=200" rel="noopener">BENJI holders on Stellar (Horizon)</a> · <a href="https://stellar.expert/explorer/public/asset/BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5" rel="noopener">BENJI on Stellar Expert</a></p>
+      </div>
+      
+    </article><article class="finding" id="jtrsy-dejtrsy-escrow">
+      <div class="f-text">
+        <p class="when">2026-11-24 · JTRSY · verified</p>
+        <h3>A third of JTRSY moved into the deJTRSY escrow in one transaction</h3>
+        <p>On 24 Nov at 11:39 UTC, 12,593,714 JTRSY went into the Centrifuge escrow that backs deJTRSY, the version of the fund made for DeFi. That was about a third of all JTRSY. deJTRSY is minted against the JTRSY held there.</p>
+        <p class="why"><strong>Why it matters.</strong> The same Treasury bills now show up twice, once as JTRSY and once as deJTRSY, so any tally that adds the two counts them twice. ties checks every night that the escrowed JTRSY still covers the deJTRSY issued. Separately, the 4.55M JTRSY on Stellar equals, to the hundredth, the balance of one Ethereum address: possibly a mirror, which would be a second double count. The issuer has been asked; it is not confirmed.</p>
+        <p class="links"><a href="https://etherscan.io/tx/0x7e51ed7e0f70121df8cc96f299fdebc7829b3d13985068862cd71e4890fea594" rel="noopener">Escrow deposit</a></p>
+      </div>
+      
+    </article><article class="finding has-fig">
       <div class="f-text">
         <p class="when">2026-11-06 · BENJI · verified</p>
         <h3>BENJI on-chain matches its SEC filing to within 0.05%</h3>
         <p>Shares outstanding reported to the SEC (N-MFP3): 667,967,346.67 on 30 Sep and 833,590,155.07 on 31 Oct. Tokens on-chain at the same dates, rebuilt from chain history across 8 chains: about 0.04% and 0.03%. Both dates are rebuilt after the fact and Solana (about 0.04% of the fund) comes from a later read, so the honest claim is within 0.05%. The token register and the fund&#x27;s official figure agree.</p>
+        
         <p class="links"><a href="https://www.sec.gov/Archives/edgar/data/1786958/000207169126025490/primary_doc.xml" rel="noopener">N-MFP3, 31 Oct 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/1786958/000207169126023634/primary_doc.xml" rel="noopener">N-MFP3, 30 Sep 2026</a></p>
       </div>
       <figure><div class="cmp"><p class="cmp-k">31 Oct 2026</p><div class="cmp-row"><span class="cmp-l">SEC filing (N-MFP3)</span><span class="cmp-bar"><i style="--w:0.99969;--i:0"></i></span><span class="cmp-v num">833,590,155.07</span></div><div class="cmp-row"><span class="cmp-l">Tokens on-chain (rebuilt, approximate)</span><span class="cmp-bar"><i style="--w:1.00000;--i:1"></i></span><span class="cmp-v num">833,848,260.00</span></div></div></figure>
@@ -335,6 +384,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
         <p class="when">2026-11-04 · BENJI · verified</p>
         <h3>161.7M BENJI moved to Stellar in 13 minutes</h3>
         <p>Between 21:47 and 22:00 UTC, Ethereum, Arbitrum, Avalanche and Polygon each show two burns of about 16.17M, and Base dropped by the same amount. In the same minutes the Stellar issuer minted ten times, same amounts to the cent, to two accounts. Who and why is not known.</p>
+        
         <p class="links"><a href="https://etherscan.io/tx/0x4a9d80110f3fa5db95c7a0e2148f6d199adf3e806a57cbcd583f4558f8476995" rel="noopener">Ethereum burn</a> · <a href="https://etherscan.io/tx/0xb7e0b325b6f44cd69c5b135ac5f4b4820458de1a55cd339bed51d1b1d2a3695a" rel="noopener">Ethereum burn</a> · <a href="https://stellar.expert/explorer/public/account/GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5" rel="noopener">Stellar issuer payments</a></p>
       </div>
       <figure><svg class="flow" viewBox="0 0 560 224" role="img" aria-label="Polygon, Avalanche, Base, Ethereum, Arbitrum to Stellar, 161.7M in total"><text x="0" y="29" class="f-l">Polygon</text><text x="168" y="29" class="f-v" text-anchor="end">−32.3M</text><path d="M180 24 C 300 24, 300 112.0, 404 112.0" class="f-p" style="--i:0"/><text x="0" y="69" class="f-l">Avalanche</text><text x="168" y="69" class="f-v" text-anchor="end">−32.3M</text><path d="M180 64 C 300 64, 300 112.0, 404 112.0" class="f-p" style="--i:1"/><text x="0" y="109" class="f-l">Base</text><text x="168" y="109" class="f-v" text-anchor="end">−32.3M</text><path d="M180 104 C 300 104, 300 112.0, 404 112.0" class="f-p" style="--i:2"/><text x="0" y="149" class="f-l">Ethereum</text><text x="168" y="149" class="f-v" text-anchor="end">−32.3M</text><path d="M180 144 C 300 144, 300 112.0, 404 112.0" class="f-p" style="--i:3"/><text x="0" y="189" class="f-l">Arbitrum</text><text x="168" y="189" class="f-v" text-anchor="end">−32.3M</text><path d="M180 184 C 300 184, 300 112.0, 404 112.0" class="f-p" style="--i:4"/><rect x="404" y="78.0" width="156" height="68" rx="10" class="f-box"/><text x="482" y="106.0" text-anchor="middle" class="f-bt">Stellar</text><text x="482" y="132.0" text-anchor="middle" class="f-bv">+161.7M</text></svg></figure>
