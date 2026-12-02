@@ -1,0 +1,101 @@
+{
+ "fund": "USYC",
+ "taken": "2026-12-02T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "USYC",
+   "address": "0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b",
+   "supply": "28466264.202963",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26545070",
+     "supply": "28466264.202963"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26545070",
+     "supply": "28466264.202963"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "USYC",
+   "address": "0x8D0fA28f221eB5735BC71d3a0Da67EE5bC821311",
+   "supply": "1919702325.409673",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "finalized block 137071049",
+     "supply": "1919702325.409673"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "finalized block 137071049",
+     "supply": "1919702325.409673"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "USYC",
+   "address": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
+   "supply": "122.481545",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 476721735",
+     "supply": "122.481545"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 476721736",
+     "supply": "122.481545"
+    }
+   ]
+  },
+  {
+   "chain": "noble",
+   "class": "USYC",
+   "address": "uusyc",
+   "supply": "0.000111",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rest.cosmos.directory",
+     "as_of": "latest block",
+     "supply": "0.000111"
+    },
+    {
+     "provider": "api.noble.xyz",
+     "as_of": "latest block",
+     "supply": "0.000111"
+    }
+   ]
+  },
+  {
+   "chain": "near",
+   "class": "USYC",
+   "address": "usyc.near",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.mainnet.near.org",
+     "as_of": "final block 227271467",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "free.rpc.fastnear.com",
+     "as_of": "final block 227271467",
+     "supply": "0.000000"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "fund": "BENJI",
+ "taken": "2026-12-02T21:30Z",
+ "rows": [
+  {
+   "chain": "stellar",
+   "class": "BENJI",
+   "address": "BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
+   "supply": "1329798654.8362317",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "horizon.stellar.org",
+     "as_of": "ledger 65792198",
+     "supply": "1329798654.8362317"
+    },
+    {
+     "provider": "horizon.stellar.lobstr.co",
+     "as_of": "ledger 65792198",
+     "supply": "1329798654.8362317"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "BENJI",
+   "address": "0x60cfc2b186a4cf647486e42c42b11cc6d571d1e4",
+   "supply": "27719201.285903231262178448",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 65277271",
+     "supply": "27719201.285903231262178448"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 65277271",
+     "supply": "27719201.285903231262178448"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "BENJI",
+   "address": "0xb9e4765bce2609bc1949592059b17ea72fee6c6a",
+   "supply": "20897222.474491197368090723",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 529565299",
+     "supply": "20897222.474491197368090723"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 529565299",
+     "supply": "20897222.474491197368090723"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "BENJI",
+   "address": "0x3ddc84940ab509c11b20b76b466933f40b750dc9",
+   "supply": "16122865.401012409140279159",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26545070",
+     "supply": "16122865.401012409140279159"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26545070",
+     "supply": "16122865.401012409140279159"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "BENJI",
+   "address": "0xe08b4c1005603427420e64252a8b120cace4d122",
+   "supply": "2123189.500419158448773217",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "finalized block 102025321",
+     "supply": "2123189.500419158448773217"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "finalized block 102025321",
+     "supply": "2123189.500419158448773217"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "BENJI",
+   "address": "0x408a634b8a8f0de729b48574a3a7ec3fe820b00a",
+   "supply": "5421.209189866108058836",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98361119",
+     "supply": "5421.209189866108058836"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98361119",
+     "supply": "5421.209189866108058836"
+    }
+   ]
+  },
+  {
+   "chain": "aptos",
+   "class": "BENJI",
+   "address": "0x100589a94461253007bb31ab4511953f37aa8967e2b22077f740e492f3a1900f",
+   "supply": "14817512.148790005",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "fullnode.mainnet.aptoslabs.com",
+     "as_of": "ledger version 8323994108",
+     "supply": "14817512.148790005"
+    },
+    {
+     "provider": "aptos-rest.publicnode.com",
+     "as_of": "ledger version 8323994108",
+     "supply": "14817512.148790005"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "BENJI",
+   "address": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+   "supply": "512524.439418497",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 476720732",
+     "supply": "512524.439418497"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 476720733",
+     "supply": "512524.439418497"
+    }
+   ]
+  }
+ ]
+}
