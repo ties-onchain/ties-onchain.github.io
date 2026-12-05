@@ -30,7 +30,8 @@
   "data/benji/2026-12-01.json",
   "data/benji/2026-12-02.json",
   "data/benji/2026-12-03.json",
-  "data/benji/2026-12-04.json"
+  "data/benji/2026-12-04.json",
+  "data/benji/2026-12-05.json"
  ],
  "BUIDL": [
   "data/buidl/2026-11-04.json",
@@ -63,7 +64,8 @@
   "data/buidl/2026-12-01.json",
   "data/buidl/2026-12-02.json",
   "data/buidl/2026-12-03.json",
-  "data/buidl/2026-12-04.json"
+  "data/buidl/2026-12-04.json",
+  "data/buidl/2026-12-05.json"
  ],
  "EBENJI": [
   "data/ebenji/2026-11-25.json",
@@ -75,7 +77,8 @@
   "data/ebenji/2026-12-01.json",
   "data/ebenji/2026-12-02.json",
   "data/ebenji/2026-12-03.json",
-  "data/ebenji/2026-12-04.json"
+  "data/ebenji/2026-12-04.json",
+  "data/ebenji/2026-12-05.json"
  ],
  "EUTBL": [
   "data/eutbl/2026-11-10.json",
@@ -102,7 +105,8 @@
   "data/eutbl/2026-12-01.json",
   "data/eutbl/2026-12-02.json",
   "data/eutbl/2026-12-03.json",
-  "data/eutbl/2026-12-04.json"
+  "data/eutbl/2026-12-04.json",
+  "data/eutbl/2026-12-05.json"
  ],
  "GBENJI": [
   "data/gbenji/2026-11-24.json",
@@ -115,7 +119,8 @@
   "data/gbenji/2026-12-01.json",
   "data/gbenji/2026-12-02.json",
   "data/gbenji/2026-12-03.json",
-  "data/gbenji/2026-12-04.json"
+  "data/gbenji/2026-12-04.json",
+  "data/gbenji/2026-12-05.json"
  ],
  "JTRSY": [
   "data/jtrsy/2026-11-20.json",
@@ -132,7 +137,8 @@
   "data/jtrsy/2026-12-01.json",
   "data/jtrsy/2026-12-02.json",
   "data/jtrsy/2026-12-03.json",
-  "data/jtrsy/2026-12-04.json"
+  "data/jtrsy/2026-12-04.json",
+  "data/jtrsy/2026-12-05.json"
  ],
  "OUSG": [
   "data/ousg/2026-11-20.json",
@@ -149,7 +155,8 @@
   "data/ousg/2026-12-01.json",
   "data/ousg/2026-12-02.json",
   "data/ousg/2026-12-03.json",
-  "data/ousg/2026-12-04.json"
+  "data/ousg/2026-12-04.json",
+  "data/ousg/2026-12-05.json"
  ],
  "SGBENJI": [
   "data/sgbenji/2026-11-24.json",
@@ -162,7 +169,8 @@
   "data/sgbenji/2026-12-01.json",
   "data/sgbenji/2026-12-02.json",
   "data/sgbenji/2026-12-03.json",
-  "data/sgbenji/2026-12-04.json"
+  "data/sgbenji/2026-12-04.json",
+  "data/sgbenji/2026-12-05.json"
  ],
  "USDY": [
   "data/usdy/2026-11-16.json",
@@ -183,7 +191,8 @@
   "data/usdy/2026-12-01.json",
   "data/usdy/2026-12-02.json",
   "data/usdy/2026-12-03.json",
-  "data/usdy/2026-12-04.json"
+  "data/usdy/2026-12-04.json",
+  "data/usdy/2026-12-05.json"
  ],
  "USYC": [
   "data/usyc/2026-11-20.json",
@@ -200,6 +209,7 @@
   "data/usyc/2026-12-01.json",
   "data/usyc/2026-12-02.json",
   "data/usyc/2026-12-03.json",
-  "data/usyc/2026-12-04.json"
+  "data/usyc/2026-12-04.json",
+  "data/usyc/2026-12-05.json"
  ]
 }
