@@ -1,0 +1,82 @@
+{
+ "fund": "OUSG",
+ "taken": "2026-12-06T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "OUSG",
+   "address": "0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92",
+   "supply": "1039263.330655097128509599",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26573795",
+     "supply": "1039263.330655097128509599"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26573795",
+     "supply": "1039263.330655097128509599"
+    }
+   ]
+  },
+  {
+   "chain": "xrpl",
+   "class": "OUSG",
+   "address": "OUSG-rHuiXXjHLpMP8ZE9sSQU5aADQVWDwv6h5p",
+   "supply": "1602438.208830341",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "xrplcluster.com",
+     "as_of": "validated ledger 108812025",
+     "supply": "1602438.208830341"
+    },
+    {
+     "provider": "s1.ripple.com:51234",
+     "as_of": "validated ledger 108812025",
+     "supply": "1602438.208830341"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "OUSG",
+   "address": "0xbA11C5effA33c4D6F8f593CFA394241CfE925811",
+   "supply": "0E-18",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98591687",
+     "supply": "0E-18"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98591687",
+     "supply": "0E-18"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "OUSG",
+   "address": "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
+   "supply": "0",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 478335868",
+     "supply": "0"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 478335870",
+     "supply": "0"
+    }
+   ]
+  }
+ ]
+}
