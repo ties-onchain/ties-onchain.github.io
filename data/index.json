@@ -179,6 +179,9 @@
   "data/ousg/2026-12-07.json",
   "data/ousg/2026-12-08.json"
  ],
+ "SAFO": [
+  "data/safo/2026-12-08.json"
+ ],
  "SGBENJI": [
   "data/sgbenji/2026-11-24.json",
   "data/sgbenji/2026-11-25.json",
@@ -195,6 +198,9 @@
   "data/sgbenji/2026-12-06.json",
   "data/sgbenji/2026-12-07.json",
   "data/sgbenji/2026-12-08.json"
+ ],
+ "UKTBL": [
+  "data/uktbl/2026-12-08.json"
  ],
  "USDY": [
   "data/usdy/2026-11-16.json",
@@ -220,6 +226,9 @@
   "data/usdy/2026-12-06.json",
   "data/usdy/2026-12-07.json",
   "data/usdy/2026-12-08.json"
+ ],
+ "USTBL": [
+  "data/ustbl/2026-12-08.json"
  ],
  "USYC": [
   "data/usyc/2026-11-20.json",

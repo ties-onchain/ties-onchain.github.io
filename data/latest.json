@@ -506,6 +506,341 @@
    }
   ]
  },
+ "SAFO": {
+  "taken": "2026-12-08T23:58Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "SAFO-EUR",
+    "address": "0x0990b149e915cb08e2143a5c6f669c907eddc8b0",
+    "supply": "57359711.16981",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588864",
+     "finalized block 26588864"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "SAFO-EUR",
+    "address": "0x272ea767712cc4839f4a27ee35eb73116158c8a2",
+    "supply": "66609540.98690",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712763",
+     "finalized block 98712763"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-EUR",
+    "address": "0x1412632f2b89e87bfa20c1318a43ced25f1d7b76",
+    "supply": "144485145.81316",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "SAFO-EUR",
+    "address": "0x0128f41ef8017ab56140ffad6439305a3196ed862841ba61ff4d78e380c346a6",
+    "supply": "233162.50884",
+    "status": "ok",
+    "as_of": [
+     "block 19207726",
+     "block 19207726"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "SAFO-EUR",
+    "address": "0xd879846cbe20751bde8a9342a3cca00a3e56ca47",
+    "supply": "15108403.91698",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67915426",
+     "finalized block 67915426"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "SAFO-EUR",
+    "address": "0x35dfec1813c43d82e6b87c682f560bbb8ea0c121",
+    "supply": "496.96645",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000963",
+     "finalized block 60000963"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "SAFO-EUR",
+    "address": "CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP",
+    "supply": "1699541744.96391",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896682",
+     "ledger 65896682"
+    ]
+   },
+   {
+    "chain": "ethereum",
+    "class": "SAFO-USD",
+    "address": "0xcbade7d9bdee88411cb6cbcbb29952b742036992",
+    "supply": "65866108.76395",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588864",
+     "finalized block 26588864"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "SAFO-USD",
+    "address": "0x6f64f47f95cf656f21b40e14798f6b49f80b3dc5",
+    "supply": "10420762.07167",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712775",
+     "finalized block 98712775"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-USD",
+    "address": "0x0c709396739b9cfb72bcea6ac691ce0ddf66479c",
+    "supply": "34077154.48965",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "SAFO-USD",
+    "address": "0x035bdc17f7a7d09c45d31ab476a576d4f7aad916676b2948fe172c3bcb33725a",
+    "supply": "5273.68246",
+    "status": "ok",
+    "as_of": [
+     "block 19207739",
+     "block 19207739"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "SAFO-USD",
+    "address": "0x0bb754d8940e283d9ff6855ab5dafbc14165c059",
+    "supply": "2127341.81230",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67915426",
+     "finalized block 67915426"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "SAFO-USD",
+    "address": "0x5677a4dc7484762ffccee13cba20b5c979def446",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000979",
+     "finalized block 60000979"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "SAFO-USD",
+    "address": "CDGSC6BA4TCAOVSFQCUEHDMOIIHYYVNYBT6YEARS4MX3ITAHUINVGQHX",
+    "supply": "127660879.26127",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896686",
+     "ledger 65896686"
+    ]
+   },
+   {
+    "chain": "ethereum",
+    "class": "SAFO-GBP",
+    "address": "0xc273986a91e4bfc543610a5cb5860b7cfefb6cc0",
+    "supply": "32220.85062",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588864",
+     "finalized block 26588864"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "SAFO-GBP",
+    "address": "0x4fe515c67eeeadb3282780325f09bb7c244fe774",
+    "supply": "2604966.46127",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712816",
+     "finalized block 98712816"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-GBP",
+    "address": "0xbe023308ac2ef7e1c3799f4e6a3003ee6d342635",
+    "supply": "1259593.31208",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "SAFO-GBP",
+    "address": "0x06e8a99926ff6d56f4cb93c37b63286d736cd1f81740d53f88b4875b4cbe7f49",
+    "supply": "10101.85769",
+    "status": "ok",
+    "as_of": [
+     "block 19207764",
+     "block 19207764"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "SAFO-GBP",
+    "address": "0x2f6c0e5e06b43512706a9cdf66cd21f723fe0ec3",
+    "supply": "108300.92457",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67915426",
+     "finalized block 67915426"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "SAFO-GBP",
+    "address": "0xfe20ebe3881491b2e158b9d10cb95bcfa652262d",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60001052",
+     "finalized block 60001052"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "SAFO-GBP",
+    "address": "CAGYRRKPFSWKM6SJOE4QAAVYMOSHMDS5WOQ4T5A2E6XNCU7LZZKUNQKP",
+    "supply": "26078523.02797",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896697",
+     "ledger 65896697"
+    ]
+   },
+   {
+    "chain": "ethereum",
+    "class": "SAFO-CHF",
+    "address": "0x18b5c15e5196a38a162b1787875295b76e4313fb",
+    "supply": "6009447.62142",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588864",
+     "finalized block 26588864"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "SAFO-CHF",
+    "address": "0x9de2b2dcdcf43540e47143f28484b6d15118f089",
+    "supply": "2385.49580",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712826",
+     "finalized block 98712826"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-CHF",
+    "address": "0x97e7962bcd091e7ecfb583fc96289b1e1553ac6e",
+    "supply": "8459.30038",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "SAFO-CHF",
+    "address": "0x06723dcb428eddb160c5adfc2d0a5e5adc184bf6a7298780c3cbf3fa764f709b",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "block 19207783",
+     "block 19207783"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "SAFO-CHF",
+    "address": "0xd9aa2300e126869182dfb6ecf54984e4c687f36b",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67915426",
+     "finalized block 67915426"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "SAFO-CHF",
+    "address": "0xef53e7d17822b641c6481837238a64a688709301",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60001061",
+     "finalized block 60001061"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "SAFO-CHF",
+    "address": "CAJD2IBSP7VO2VYJQUYJSOGPJINTUYV7MQITINXVPTIH3CCLCUENNMW4",
+    "supply": "5110992.23133",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896700",
+     "ledger 65896700"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-EUR-D",
+    "address": "0x72f9e2dfa5eed8a6f1bf4fe1edea896849ff1e9a",
+    "supply": "173759597.11208",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "SAFO-USD-D",
+    "address": "0xd7d3e185ff6fb01e984a5379d8e4af616c4aa31e",
+    "supply": "3108611.82738",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531564049",
+     "finalized block 531564049"
+    ]
+   }
+  ]
+ },
  "SGBENJI": {
   "taken": "2026-12-08T21:30Z",
   "rows": [
@@ -530,6 +865,162 @@
      "ledger 65894938",
      "ledger 65894939"
     ]
+   }
+  ]
+ },
+ "UKTBL": {
+  "taken": "2026-12-08T23:58Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "UKTBL",
+    "address": "0xf695Df6c0f3bB45918A7A82e83348FC59517734E",
+    "supply": "8658.85738",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588832",
+     "finalized block 26588832"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "UKTBL",
+    "address": "0x970E2aDC2fdF53AEa6B5fa73ca6dc30eAFEDfe3D",
+    "supply": "1118980.87611",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712655",
+     "finalized block 98712655"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "UKTBL",
+    "address": "0x903d5990119bC799423e9C25c56518Ba7DD19474",
+    "supply": "463745.48250",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531562274",
+     "finalized block 531562274"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "UKTBL",
+    "address": "0x0153d6e0462080bb2842109e9b64f589ef5aa06bb32b26bbdb894aca92674395",
+    "supply": "9311.08610",
+    "status": "ok",
+    "as_of": [
+     "block 19207632",
+     "block 19207632"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "UKTBL",
+    "address": "0xA8De1f55Aa0E381cb456e1DcC9ff781eA0079068",
+    "supply": "44148.09257",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67913327",
+     "finalized block 67913327"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "UKTBL",
+    "address": "0x970E2aDC2fdF53AEa6B5fa73ca6dc30eAFEDfe3D",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000803",
+     "finalized block 60000803"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "UKTBL",
+    "address": "CDT3KU6TQZNOHKNOHNAFFDQZDURVC3MSTL4ML7TUTZGNOPBZCLABP4FR",
+    "supply": "7536930.40721",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896649",
+     "ledger 65896649"
+    ]
+   },
+   {
+    "chain": "ethereum",
+    "class": "UKTBL-EUR",
+    "address": "0x8513fCDD66E148E4b5E4940be21F50C20D112731",
+    "supply": "48006.01425",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588832",
+     "finalized block 26588832"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "UKTBL-EUR",
+    "address": "0x7A16Df1C2Cd8B9EEb9ED9942c82C2e7c90Bb93Db",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712695",
+     "finalized block 98712695"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "UKTBL-EUR",
+    "address": "0x8226E968eFD24d9bAF156Eca15179D1cc1bFD828",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531562274",
+     "finalized block 531562274"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "UKTBL-EUR",
+    "address": "0x02ab503476f6b46b15e7d466b77b6e199025ab910090f76822c72074860de0a2",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "block 19207667",
+     "block 19207667"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "UKTBL-EUR",
+    "address": "0x0e389C83Bc1d16d86412476F6103027555C03265",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67915426",
+     "finalized block 67915426"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "UKTBL-EUR",
+    "address": "0x8226E968eFD24d9bAF156Eca15179D1cc1bFD828",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000871",
+     "finalized block 60000871"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "UKTBL-EUR",
+    "address": "CCPLGWIIZX6GUIV6JUWJBCGW3PB24ZTHKOVGQQNTTAZIJRRLFJ4PIUMZ",
+    "supply": null,
+    "status": "unreadable",
+    "as_of": []
    }
   ]
  },
@@ -666,6 +1157,162 @@
      "finalized block 111022728",
      "finalized block 111022728"
     ]
+   }
+  ]
+ },
+ "USTBL": {
+  "taken": "2026-12-08T23:58Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "USTBL",
+    "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
+    "supply": "79354270.86482",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588832",
+     "finalized block 26588832"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "USTBL",
+    "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
+    "supply": "12058690.08736",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712545",
+     "finalized block 98712545"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "USTBL",
+    "address": "0x021289588cd81dC1AC87ea91e91607eEF68303F5",
+    "supply": "22421313.45697",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531562274",
+     "finalized block 531562274"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "USTBL",
+    "address": "0x020ff2f6021ada9edbceaf31b96f9f67b746662a6e6b2bc9d30c0d3e290a71f6",
+    "supply": "9780306.26672",
+    "status": "ok",
+    "as_of": [
+     "block 19207534",
+     "block 19207534"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "USTBL",
+    "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
+    "supply": "2166180.40222",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67913327",
+     "finalized block 67913327"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "USTBL",
+    "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
+    "supply": "2868905.70200",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000620",
+     "finalized block 60000620"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "USTBL",
+    "address": "CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO",
+    "supply": "34385988.34016",
+    "status": "ok",
+    "as_of": [
+     "ledger 65896617",
+     "ledger 65896617"
+    ]
+   },
+   {
+    "chain": "ethereum",
+    "class": "USTBL-EUR",
+    "address": "0x0183ace58bc8B8F1f84CC8b9eD1210E1c87dF7e0",
+    "supply": "5000.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26588832",
+     "finalized block 26588832"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "USTBL-EUR",
+    "address": "0x75cB1BD539eE2cb22031603a7b437F1F7077B05e",
+    "supply": "5000.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 98712587",
+     "finalized block 98712587"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "USTBL-EUR",
+    "address": "0xA8De1f55Aa0E381cb456e1DcC9ff781eA0079068",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 531562274",
+     "finalized block 531562274"
+    ]
+   },
+   {
+    "chain": "starknet",
+    "class": "USTBL-EUR",
+    "address": "0x05442f0c652ee87b2b368960474e873c93982e27c622875d2b1a501de3731714",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "block 19207571",
+     "block 19207571"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "USTBL-EUR",
+    "address": "0xA260D72df8FF2696f3A8d0BE46B7bc4d743Be764",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 67913327",
+     "finalized block 67913327"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "USTBL-EUR",
+    "address": "0xA260D72df8FF2696f3A8d0BE46B7bc4d743Be764",
+    "supply": "0.00000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 60000679",
+     "finalized block 60000679"
+    ]
+   },
+   {
+    "chain": "stellar",
+    "class": "USTBL-EUR",
+    "address": "CCFIYXF32QI45KXO43J7XY3DMH6W6DKT7XFDEHA65UG4ONNPWBWR4YMA",
+    "supply": null,
+    "status": "unreadable",
+    "as_of": []
    }
   ]
  },
