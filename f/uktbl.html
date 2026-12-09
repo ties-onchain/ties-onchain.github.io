@@ -74,6 +74,8 @@ html { scroll-padding-top: 4.5rem; }
 .go { display: inline-block; margin-left: 0.4em; color: var(--fg-2); transition: transform 160ms ease-out; }  /* says "opens", on touch too */
 @media (hover: hover) and (pointer: fine) { .reg tbody tr { cursor: pointer; } .reg tbody tr:hover .fund-link { text-decoration-color: currentColor; } .reg tbody tr:hover .go { transform: translateX(3px); color: var(--fg); } }
 @media (prefers-reduced-motion: reduce) { .go { transition: none; } }
+.exc-more summary { cursor: pointer; padding: 0.75rem 0; font-size: 0.875rem; color: var(--muted, inherit); }
+.alt.info { color: var(--fg-2); }
 .alt { display: block; font: 400 0.75rem var(--sans); color: var(--warn); margin-top: 0.15rem; white-space: nowrap; }
 .fund-link::after { content: ""; position: absolute; inset: 0; }  /* the whole row opens the fund */
 .issuer { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--fg-2); max-width: 22ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -327,8 +329,8 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <p class="full">Spiko UK T-Bills Money Market Fund. Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these contracts as the shareholder register of each share class.</p>
     </div>
     <div class="total">
-      <p class="big num" title="9,229,780.82">9.2M (incomplete)</p>
-      <p class="unit num">9,229,780.82 tokens, on 6 chains · 7 monitored</p>
+      <p class="big num" title="9,181,774.80">9.2M GBP (incomplete)</p>
+      <p class="unit num">tokens in GBP classes; <span title="48,006.01">48,006.01 EUR</span> in the other currency classes, on 6 chains · 7 monitored. Not added up: the classes are in different currencies.</p>
       
       
     </div>

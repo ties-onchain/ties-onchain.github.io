@@ -74,6 +74,8 @@ html { scroll-padding-top: 4.5rem; }
 .go { display: inline-block; margin-left: 0.4em; color: var(--fg-2); transition: transform 160ms ease-out; }  /* says "opens", on touch too */
 @media (hover: hover) and (pointer: fine) { .reg tbody tr { cursor: pointer; } .reg tbody tr:hover .fund-link { text-decoration-color: currentColor; } .reg tbody tr:hover .go { transform: translateX(3px); color: var(--fg); } }
 @media (prefers-reduced-motion: reduce) { .go { transition: none; } }
+.exc-more summary { cursor: pointer; padding: 0.75rem 0; font-size: 0.875rem; color: var(--muted, inherit); }
+.alt.info { color: var(--fg-2); }
 .alt { display: block; font: 400 0.75rem var(--sans); color: var(--warn); margin-top: 0.15rem; white-space: nowrap; }
 .fund-link::after { content: ""; position: absolute; inset: 0; }  /* the whole row opens the fund */
 .issuer { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--fg-2); max-width: 22ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -327,8 +329,8 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <p class="full">Spiko Amundi Overnight Swap Fund. Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these contracts as the shareholder register of each share class.</p>
     </div>
     <div class="total">
-      <p class="big num" title="2,441,588,926.43">2.44B</p>
-      <p class="unit num">2,441,588,926.43 tokens, on 7 chains</p>
+      <p class="big num" title="2,157,097,803.44">2.16B EUR</p>
+      <p class="unit num">tokens in EUR classes; <span title="243,266,131.91">243.3M USD</span> · <span title="30,093,706.43">30.1M GBP</span> · <span title="11,131,284.65">11.1M CHF</span> in the other currency classes, on 7 chains. Not added up: the classes are in different currencies.</p>
       
       
     </div>
