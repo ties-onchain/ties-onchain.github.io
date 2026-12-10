@@ -1,0 +1,576 @@
+{
+ "fund": "SAFO",
+ "taken": "2026-12-10T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "SAFO-EUR",
+   "address": "0x0990b149e915cb08e2143a5c6f669c907eddc8b0",
+   "supply": "57457825.01048",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26602500",
+     "supply": "57457825.01048"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26602500",
+     "supply": "57457825.01048"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "SAFO-EUR",
+   "address": "0x272ea767712cc4839f4a27ee35eb73116158c8a2",
+   "supply": "67838088.03390",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98822411",
+     "supply": "67838088.03390"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98822411",
+     "supply": "67838088.03390"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-EUR",
+   "address": "0x1412632f2b89e87bfa20c1318a43ced25f1d7b76",
+   "supply": "145185047.65109",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "145185047.65109"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "145185047.65109"
+    }
+   ]
+  },
+  {
+   "chain": "starknet",
+   "class": "SAFO-EUR",
+   "address": "0x0128f41ef8017ab56140ffad6439305a3196ed862841ba61ff4d78e380c346a6",
+   "supply": "233162.50884",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "starknet-rpc.publicnode.com",
+     "as_of": "block 19305691",
+     "supply": "233162.50884"
+    },
+    {
+     "provider": "api.zan.top",
+     "as_of": "block 19305691",
+     "supply": "233162.50884"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "SAFO-EUR",
+   "address": "0xd879846cbe20751bde8a9342a3cca00a3e56ca47",
+   "supply": "17253193.92184",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 68738908",
+     "supply": "17253193.92184"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 68738908",
+     "supply": "17253193.92184"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "SAFO-EUR",
+   "address": "0x35dfec1813c43d82e6b87c682f560bbb8ea0c121",
+   "supply": "496.96645",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "finalized block 60126733",
+     "supply": "496.96645"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "finalized block 60126733",
+     "supply": "496.96645"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "SAFO-EUR",
+   "address": "CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP",
+   "supply": "1722352669.89095",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
+     "as_of": "ledger 65929574",
+     "supply": "1722352669.89095"
+    },
+    {
+     "provider": "rpc.lightsail.network",
+     "as_of": "ledger 65929574",
+     "supply": "1722352669.89095"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "SAFO-USD",
+   "address": "0xcbade7d9bdee88411cb6cbcbb29952b742036992",
+   "supply": "64411273.30102",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26602500",
+     "supply": "64411273.30102"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26602500",
+     "supply": "64411273.30102"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "SAFO-USD",
+   "address": "0x6f64f47f95cf656f21b40e14798f6b49f80b3dc5",
+   "supply": "10422806.66853",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98822451",
+     "supply": "10422806.66853"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98822451",
+     "supply": "10422806.66853"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-USD",
+   "address": "0x0c709396739b9cfb72bcea6ac691ce0ddf66479c",
+   "supply": "34108814.72430",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "34108814.72430"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "34108814.72430"
+    }
+   ]
+  },
+  {
+   "chain": "starknet",
+   "class": "SAFO-USD",
+   "address": "0x035bdc17f7a7d09c45d31ab476a576d4f7aad916676b2948fe172c3bcb33725a",
+   "supply": "5273.68246",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "starknet-rpc.publicnode.com",
+     "as_of": "block 19305729",
+     "supply": "5273.68246"
+    },
+    {
+     "provider": "api.zan.top",
+     "as_of": "block 19305729",
+     "supply": "5273.68246"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "SAFO-USD",
+   "address": "0x0bb754d8940e283d9ff6855ab5dafbc14165c059",
+   "supply": "2127341.81230",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 68738908",
+     "supply": "2127341.81230"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 68738908",
+     "supply": "2127341.81230"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "SAFO-USD",
+   "address": "0x5677a4dc7484762ffccee13cba20b5c979def446",
+   "supply": "0.00000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "finalized block 60126802",
+     "supply": "0.00000"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "finalized block 60126802",
+     "supply": "0.00000"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "SAFO-USD",
+   "address": "CDGSC6BA4TCAOVSFQCUEHDMOIIHYYVNYBT6YEARS4MX3ITAHUINVGQHX",
+   "supply": "128865939.16717",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
+     "as_of": "ledger 65929586",
+     "supply": "128865939.16717"
+    },
+    {
+     "provider": "rpc.lightsail.network",
+     "as_of": "ledger 65929586",
+     "supply": "128865939.16717"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "SAFO-GBP",
+   "address": "0xc273986a91e4bfc543610a5cb5860b7cfefb6cc0",
+   "supply": "32224.90175",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26602500",
+     "supply": "32224.90175"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26602500",
+     "supply": "32224.90175"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "SAFO-GBP",
+   "address": "0x4fe515c67eeeadb3282780325f09bb7c244fe774",
+   "supply": "2604966.46127",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98822492",
+     "supply": "2604966.46127"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98822492",
+     "supply": "2604966.46127"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-GBP",
+   "address": "0xbe023308ac2ef7e1c3799f4e6a3003ee6d342635",
+   "supply": "1259593.31208",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "1259593.31208"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "1259593.31208"
+    }
+   ]
+  },
+  {
+   "chain": "starknet",
+   "class": "SAFO-GBP",
+   "address": "0x06e8a99926ff6d56f4cb93c37b63286d736cd1f81740d53f88b4875b4cbe7f49",
+   "supply": "10101.85769",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "starknet-rpc.publicnode.com",
+     "as_of": "block 19305765",
+     "supply": "10101.85769"
+    },
+    {
+     "provider": "api.zan.top",
+     "as_of": "block 19305765",
+     "supply": "10101.85769"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "SAFO-GBP",
+   "address": "0x2f6c0e5e06b43512706a9cdf66cd21f723fe0ec3",
+   "supply": "108300.92457",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 68738908",
+     "supply": "108300.92457"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 68738908",
+     "supply": "108300.92457"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "SAFO-GBP",
+   "address": "0xfe20ebe3881491b2e158b9d10cb95bcfa652262d",
+   "supply": "0.00000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "finalized block 60126840",
+     "supply": "0.00000"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "finalized block 60126840",
+     "supply": "0.00000"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "SAFO-GBP",
+   "address": "CAGYRRKPFSWKM6SJOE4QAAVYMOSHMDS5WOQ4T5A2E6XNCU7LZZKUNQKP",
+   "supply": "25967528.47270",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
+     "as_of": "ledger 65929599",
+     "supply": "25967528.47270"
+    },
+    {
+     "provider": "rpc.lightsail.network",
+     "as_of": "ledger 65929599",
+     "supply": "25967528.47270"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "SAFO-CHF",
+   "address": "0x18b5c15e5196a38a162b1787875295b76e4313fb",
+   "supply": "6009447.62142",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26602500",
+     "supply": "6009447.62142"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26602500",
+     "supply": "6009447.62142"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "SAFO-CHF",
+   "address": "0x9de2b2dcdcf43540e47143f28484b6d15118f089",
+   "supply": "2385.49580",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon-bor-rpc.publicnode.com",
+     "as_of": "finalized block 98822534",
+     "supply": "2385.49580"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 98822534",
+     "supply": "2385.49580"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-CHF",
+   "address": "0x97e7962bcd091e7ecfb583fc96289b1e1553ac6e",
+   "supply": "8459.30038",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "8459.30038"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "8459.30038"
+    }
+   ]
+  },
+  {
+   "chain": "starknet",
+   "class": "SAFO-CHF",
+   "address": "0x06723dcb428eddb160c5adfc2d0a5e5adc184bf6a7298780c3cbf3fa764f709b",
+   "supply": "0.00000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "starknet-rpc.publicnode.com",
+     "as_of": "block 19305801",
+     "supply": "0.00000"
+    },
+    {
+     "provider": "api.zan.top",
+     "as_of": "block 19305801",
+     "supply": "0.00000"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "SAFO-CHF",
+   "address": "0xd9aa2300e126869182dfb6ecf54984e4c687f36b",
+   "supply": "0.00000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 68738908",
+     "supply": "0.00000"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 68738908",
+     "supply": "0.00000"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "SAFO-CHF",
+   "address": "0xef53e7d17822b641c6481837238a64a688709301",
+   "supply": "0.00000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "finalized block 60126886",
+     "supply": "0.00000"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "finalized block 60126886",
+     "supply": "0.00000"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "SAFO-CHF",
+   "address": "CAJD2IBSP7VO2VYJQUYJSOGPJINTUYV7MQITINXVPTIH3CCLCUENNMW4",
+   "supply": "5114826.53756",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
+     "as_of": "ledger 65929611",
+     "supply": "5114826.53756"
+    },
+    {
+     "provider": "rpc.lightsail.network",
+     "as_of": "ledger 65929611",
+     "supply": "5114826.53756"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-EUR-D",
+   "address": "0x72f9e2dfa5eed8a6f1bf4fe1edea896849ff1e9a",
+   "supply": "174045400.94027",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "174045400.94027"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "174045400.94027"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "SAFO-USD-D",
+   "address": "0xd7d3e185ff6fb01e984a5379d8e4af616c4aa31e",
+   "supply": "3108611.82738",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 532163467",
+     "supply": "3108611.82738"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 532163467",
+     "supply": "3108611.82738"
+    }
+   ]
+  }
+ ]
+}

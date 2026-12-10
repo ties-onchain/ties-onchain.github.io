@@ -1,284 +1,284 @@
 {
  "BENJI": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "stellar",
     "class": "BENJI",
     "address": "BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
-    "supply": "1069009452.9091996",
+    "supply": "1070226902.9041295",
     "status": "ok",
     "as_of": [
-     "ledger 65912129",
-     "ledger 65912130"
+     "ledger 65929408",
+     "ledger 65929409"
     ]
    },
    {
     "chain": "base",
     "class": "BENJI",
     "address": "0x60cfc2b186a4cf647486e42c42b11cc6d571d1e4",
-    "supply": "27739987.905634029435440674",
+    "supply": "27742969.344054151169656334",
     "status": "ok",
     "as_of": [
-     "finalized block 68301207",
-     "finalized block 68301207"
+     "finalized block 68731287",
+     "finalized block 68731287"
     ]
    },
    {
     "chain": "arbitrum",
     "class": "BENJI",
     "address": "0xb9e4765bce2609bc1949592059b17ea72fee6c6a",
-    "supply": "20912893.294603465381967835",
+    "supply": "20915140.970548982773220154",
     "status": "ok",
     "as_of": [
-     "finalized block 531843987",
-     "finalized block 531843987"
+     "finalized block 532160941",
+     "finalized block 532160941"
     ]
    },
    {
     "chain": "ethereum",
     "class": "BENJI",
     "address": "0x3ddc84940ab509c11b20b76b466933f40b750dc9",
-    "supply": "16134955.932359433384090977",
+    "supply": "16136690.085153131511272231",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
     "chain": "avalanche",
     "class": "BENJI",
     "address": "0xe08b4c1005603427420e64252a8b120cace4d122",
-    "supply": "2124781.679512142667471965",
+    "supply": "2125010.046797493273541578",
     "status": "ok",
     "as_of": [
-     "finalized block 102698703",
-     "finalized block 102698703"
+     "finalized block 102791171",
+     "finalized block 102791171"
     ]
    },
    {
     "chain": "polygon",
     "class": "BENJI",
     "address": "0x408a634b8a8f0de729b48574a3a7ec3fe820b00a",
-    "supply": "5425.274552816091891995",
+    "supply": "5425.857650474479459918",
     "status": "ok",
     "as_of": [
-     "finalized block 98764304",
-     "finalized block 98764304"
+     "finalized block 98821903",
+     "finalized block 98821903"
     ]
    },
    {
     "chain": "aptos",
     "class": "BENJI",
     "address": "0x100589a94461253007bb31ab4511953f37aa8967e2b22077f740e492f3a1900f",
-    "supply": "14828623.796171779",
+    "supply": "14830217.547000144",
     "status": "ok",
     "as_of": [
-     "ledger version 8439746807",
-     "ledger version 8439746807"
+     "ledger version 8454354913",
+     "ledger version 8454354913"
     ]
    },
    {
     "chain": "solana",
     "class": "BENJI",
     "address": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
-    "supply": "512908.780928692",
+    "supply": "512963.907338648",
     "status": "ok",
     "as_of": [
-     "finalized slot 479549076",
-     "finalized slot 479549078"
+     "finalized slot 479951886",
+     "finalized slot 479951887"
     ]
    }
   ]
  },
  "BUIDL": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "BUIDL",
     "address": "0x7712c34205737192402172409a8f7ccef8aa2aec",
-    "supply": "166709034.737549",
+    "supply": "166285025.647549",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
     "chain": "ethereum",
     "class": "BUIDL-I",
     "address": "0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041",
-    "supply": "751794332.645100",
+    "supply": "833833237.965100",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
     "chain": "solana",
     "class": "BUIDL",
     "address": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
-    "supply": "366893858.92",
+    "supply": "366039576.87",
     "status": "ok",
     "as_of": [
-     "finalized slot 479548717",
-     "finalized slot 479548718"
+     "finalized slot 479951522",
+     "finalized slot 479951523"
     ]
    },
    {
     "chain": "avalanche",
     "class": "BUIDL",
     "address": "0x53fc82f14f009009b440a706e31c9021e1196a2f",
-    "supply": "319193918.240000",
+    "supply": "319227161.010000",
     "status": "ok",
     "as_of": [
-     "finalized block 102698618",
-     "finalized block 102698618"
+     "finalized block 102791109",
+     "finalized block 102791109"
     ]
    },
    {
     "chain": "bsc",
     "class": "BUIDL",
     "address": "0x2d5bdc96d9c8aabbdb38c9a27398513e7e5ef84f",
-    "supply": "273361993.985000",
+    "supply": "273390611.695000",
     "status": "ok",
     "as_of": [
-     "finalized block 138410996",
-     "finalized block 138410996"
+     "finalized block 138602864",
+     "finalized block 138602864"
     ]
    },
    {
     "chain": "aptos",
     "class": "BUIDL",
     "address": "0x50038be55be5b964cfa32cf128b5cf05f123959f286b4cc02b86cafd48945f89",
-    "supply": "59619378.110000",
+    "supply": "59625587.050000",
     "status": "ok",
     "as_of": [
-     "ledger version 8439735940",
-     "ledger version 8439735940"
+     "ledger version 8454343794",
+     "ledger version 8454343794"
     ]
    },
    {
     "chain": "optimism",
     "class": "BUIDL",
     "address": "0xa1cdab15bba75a80df4089cafba013e376957cf5",
-    "supply": "26649478.420000",
+    "supply": "26652034.720000",
     "status": "ok",
     "as_of": [
-     "finalized block 160625876",
-     "finalized block 160625876"
+     "finalized block 160669124",
+     "finalized block 160669124"
     ]
    },
    {
     "chain": "tempo",
     "class": "BUIDL",
     "address": "0xb5ff12bd8010baef823d1bfa2ce6bdc0109cbb24",
-    "supply": "17226495.150000",
+    "supply": "17228289.030000",
     "status": "ok",
     "as_of": [
-     "finalized block 53059729",
-     "finalized block 53059729"
+     "finalized block 53220907",
+     "finalized block 53220907"
     ]
    },
    {
     "chain": "arbitrum",
     "class": "BUIDL",
     "address": "0xa6525ae43edcd03dc08e775774dcabd3bb925872",
-    "supply": "12665628.630000",
+    "supply": "12666843.580000",
     "status": "ok",
     "as_of": [
-     "finalized block 531843987",
-     "finalized block 531843987"
+     "finalized block 532160941",
+     "finalized block 532160941"
     ]
    },
    {
     "chain": "polygon",
     "class": "BUIDL",
     "address": "0x2893ef551b6dd69f661ac00f11d93e5dc5dc0e99",
-    "supply": "8922867.440000",
+    "supply": "8923796.710000",
     "status": "ok",
     "as_of": [
-     "finalized block 98764265",
-     "finalized block 98764265"
+     "finalized block 98821865",
+     "finalized block 98821865"
     ]
    }
   ]
  },
  "EBENJI": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "stellar",
     "class": "eBENJI",
     "address": "eBENJI-GAVR3ZZLHUZQ4LYHFTCDV22CANZNMSQPSZISQXCWADAZPKTHMEPS2BFC",
-    "supply": "40046773.3607195",
+    "supply": "40049580.6395321",
     "status": "ok",
     "as_of": [
-     "ledger 65912216",
-     "ledger 65912217"
+     "ledger 65929496",
+     "ledger 65929497"
     ]
    },
    {
     "chain": "stellar",
     "class": "erBENJI",
     "address": "erBENJI-GDIMV4BQ5YJAG3L3ITUWZUSPCI44Q4KDMKFCKH4ZX652ZJU2DLH7KR74",
-    "supply": "10011.4701091",
+    "supply": "10012.1600996",
     "status": "ok",
     "as_of": [
-     "ledger 65912217",
-     "ledger 65912217"
+     "ledger 65929497",
+     "ledger 65929497"
     ]
    }
   ]
  },
  "EUTBL": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "EUTBL",
     "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-    "supply": "25521146.21333",
+    "supply": "25501660.16141",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
     "chain": "arbitrum",
     "class": "EUTBL",
     "address": "0xcbeb19549054cc0a6257a77736fc78c367216ce7",
-    "supply": "127775026.07318",
+    "supply": "125884799.70787",
     "status": "ok",
     "as_of": [
-     "finalized block 531843987",
-     "finalized block 531843987"
+     "finalized block 532160941",
+     "finalized block 532160941"
     ]
    },
    {
     "chain": "base",
     "class": "EUTBL",
     "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-    "supply": "14261129.75613",
+    "supply": "14171434.20522",
     "status": "ok",
     "as_of": [
-     "finalized block 68301207",
-     "finalized block 68301207"
+     "finalized block 68731287",
+     "finalized block 68731287"
     ]
    },
    {
     "chain": "polygon",
     "class": "EUTBL",
     "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-    "supply": "34956158.74149",
+    "supply": "34664122.34118",
     "status": "ok",
     "as_of": [
-     "finalized block 98764350",
-     "finalized block 98764350"
+     "finalized block 98821950",
+     "finalized block 98821950"
     ]
    },
    {
@@ -288,8 +288,8 @@
     "supply": "1910910.94859",
     "status": "ok",
     "as_of": [
-     "finalized block 60075484",
-     "finalized block 60075484"
+     "finalized block 60125989",
+     "finalized block 60125989"
     ]
    },
    {
@@ -299,52 +299,52 @@
     "supply": "75033.65977",
     "status": "ok",
     "as_of": [
-     "block 19253776",
-     "block 19253776"
+     "block 19305279",
+     "block 19305279"
     ]
    },
    {
     "chain": "stellar",
     "class": "EUTBL",
     "address": "CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF",
-    "supply": "220243659.51931",
+    "supply": "218931429.41105",
     "status": "ok",
     "as_of": [
-     "ledger 65912156",
-     "ledger 65912156"
+     "ledger 65929435",
+     "ledger 65929435"
     ]
    }
   ]
  },
  "GBENJI": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "stellar",
     "class": "gBENJI",
     "address": "gBENJI-GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP",
-    "supply": "51492484.3502886",
+    "supply": "51498031.1207028",
     "status": "ok",
     "as_of": [
-     "ledger 65912214",
-     "ledger 65912214"
+     "ledger 65929493",
+     "ledger 65929494"
     ]
    },
    {
     "chain": "stellar",
     "class": "grBENJI",
     "address": "grBENJI-GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ",
-    "supply": "1733843.4149754",
+    "supply": "1734027.3410848",
     "status": "ok",
     "as_of": [
-     "ledger 65912214",
-     "ledger 65912215"
+     "ledger 65929494",
+     "ledger 65929495"
     ]
    }
   ]
  },
  "JTRSY": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
@@ -353,8 +353,8 @@
     "supply": "20508242.299715",
     "status": "ok",
     "as_of": [
-     "finalized block 26595289",
-     "finalized block 26595289"
+     "finalized block 26602468",
+     "finalized block 26602468"
     ]
    },
    {
@@ -364,8 +364,8 @@
     "supply": "3490907.453626",
     "status": "ok",
     "as_of": [
-     "finalized block 68303148",
-     "finalized block 68303148"
+     "finalized block 68737146",
+     "finalized block 68737146"
     ]
    },
    {
@@ -375,8 +375,8 @@
     "supply": "4547091.586899000000000000",
     "status": "ok",
     "as_of": [
-     "ledger 65912208",
-     "ledger 65912208"
+     "ledger 65929489",
+     "ledger 65929489"
     ]
    },
    {
@@ -386,8 +386,8 @@
     "supply": "4079788.856467",
     "status": "ok",
     "as_of": [
-     "finalized block 129404233",
-     "finalized block 129404233"
+     "finalized block 129690607",
+     "finalized block 129690607"
     ]
    },
    {
@@ -397,8 +397,8 @@
     "supply": "496380.845102",
     "status": "ok",
     "as_of": [
-     "finalized block 111241726",
-     "finalized block 111241726"
+     "finalized block 111463506",
+     "finalized block 111463506"
     ]
    },
    {
@@ -408,8 +408,8 @@
     "supply": "678400.052926",
     "status": "ok",
     "as_of": [
-     "finalized block 138411916",
-     "finalized block 138411916"
+     "finalized block 138603814",
+     "finalized block 138603814"
     ]
    },
    {
@@ -419,8 +419,8 @@
     "supply": "0.000000",
     "status": "ok",
     "as_of": [
-     "finalized block 531845300",
-     "finalized block 531845300"
+     "finalized block 532162384",
+     "finalized block 532162384"
     ]
    },
    {
@@ -430,8 +430,8 @@
     "supply": "1.000000",
     "status": "ok",
     "as_of": [
-     "finalized block 102699166",
-     "finalized block 102699166"
+     "finalized block 102791506",
+     "finalized block 102791506"
     ]
    },
    {
@@ -441,8 +441,8 @@
     "supply": "0.000001",
     "status": "ok",
     "as_of": [
-     "finalized block 84949888",
-     "finalized block 84949888"
+     "finalized block 85036268",
+     "finalized block 85036268"
     ]
    },
    {
@@ -452,23 +452,23 @@
     "supply": "2735259.453442",
     "status": "single provider",
     "as_of": [
-     "finalized block 25275484"
+     "finalized block 25351836"
     ]
    }
   ]
  },
  "OUSG": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "OUSG",
     "address": "0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92",
-    "supply": "1042789.735912023548240805",
+    "supply": "1040889.735912023548240805",
     "status": "ok",
     "as_of": [
-     "finalized block 26595289",
-     "finalized block 26595289"
+     "finalized block 26602468",
+     "finalized block 26602468"
     ]
    },
    {
@@ -478,8 +478,8 @@
     "supply": "1568403.073631341",
     "status": "ok",
     "as_of": [
-     "validated ledger 108879059",
-     "validated ledger 108879059"
+     "validated ledger 108901433",
+     "validated ledger 108901433"
     ]
    },
    {
@@ -489,8 +489,8 @@
     "supply": "0E-18",
     "status": "ok",
     "as_of": [
-     "finalized block 98764486",
-     "finalized block 98764486"
+     "finalized block 98822092",
+     "finalized block 98822092"
     ]
    },
    {
@@ -500,24 +500,24 @@
     "supply": "0",
     "status": "ok",
     "as_of": [
-     "finalized slot 479550324",
-     "finalized slot 479550326"
+     "finalized slot 479953186",
+     "finalized slot 479953188"
     ]
    }
   ]
  },
  "SAFO": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "SAFO-EUR",
     "address": "0x0990b149e915cb08e2143a5c6f669c907eddc8b0",
-    "supply": "57359710.18867",
+    "supply": "57457825.01048",
     "status": "ok",
     "as_of": [
-     "finalized block 26595321",
-     "finalized block 26595321"
+     "finalized block 26602500",
+     "finalized block 26602500"
     ]
    },
    {
@@ -527,8 +527,8 @@
     "supply": "67838088.03390",
     "status": "ok",
     "as_of": [
-     "finalized block 98764791",
-     "finalized block 98764791"
+     "finalized block 98822411",
+     "finalized block 98822411"
     ]
    },
    {
@@ -538,8 +538,8 @@
     "supply": "145185047.65109",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -549,8 +549,8 @@
     "supply": "233162.50884",
     "status": "ok",
     "as_of": [
-     "block 19254168",
-     "block 19254168"
+     "block 19305691",
+     "block 19305691"
     ]
    },
    {
@@ -560,8 +560,8 @@
     "supply": "17253193.92184",
     "status": "ok",
     "as_of": [
-     "finalized block 68305126",
-     "finalized block 68305126"
+     "finalized block 68738908",
+     "finalized block 68738908"
     ]
    },
    {
@@ -571,19 +571,19 @@
     "supply": "496.96645",
     "status": "ok",
     "as_of": [
-     "finalized block 60075681",
-     "finalized block 60075681"
+     "finalized block 60126733",
+     "finalized block 60126733"
     ]
    },
    {
     "chain": "stellar",
     "class": "SAFO-EUR",
     "address": "CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP",
-    "supply": "1722450784.71276",
+    "supply": "1722352669.89095",
     "status": "ok",
     "as_of": [
-     "ledger 65912289",
-     "ledger 65912289"
+     "ledger 65929574",
+     "ledger 65929574"
     ]
    },
    {
@@ -593,8 +593,8 @@
     "supply": "64411273.30102",
     "status": "ok",
     "as_of": [
-     "finalized block 26595321",
-     "finalized block 26595321"
+     "finalized block 26602500",
+     "finalized block 26602500"
     ]
    },
    {
@@ -604,8 +604,8 @@
     "supply": "10422806.66853",
     "status": "ok",
     "as_of": [
-     "finalized block 98764833",
-     "finalized block 98764833"
+     "finalized block 98822451",
+     "finalized block 98822451"
     ]
    },
    {
@@ -615,8 +615,8 @@
     "supply": "34108814.72430",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -626,8 +626,8 @@
     "supply": "5273.68246",
     "status": "ok",
     "as_of": [
-     "block 19254204",
-     "block 19254204"
+     "block 19305729",
+     "block 19305729"
     ]
    },
    {
@@ -637,8 +637,8 @@
     "supply": "2127341.81230",
     "status": "ok",
     "as_of": [
-     "finalized block 68305126",
-     "finalized block 68305126"
+     "finalized block 68738908",
+     "finalized block 68738908"
     ]
    },
    {
@@ -648,8 +648,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075697",
-     "finalized block 60075697"
+     "finalized block 60126802",
+     "finalized block 60126802"
     ]
    },
    {
@@ -659,8 +659,8 @@
     "supply": "128865939.16717",
     "status": "ok",
     "as_of": [
-     "ledger 65912302",
-     "ledger 65912302"
+     "ledger 65929586",
+     "ledger 65929586"
     ]
    },
    {
@@ -670,8 +670,8 @@
     "supply": "32224.90175",
     "status": "ok",
     "as_of": [
-     "finalized block 26595321",
-     "finalized block 26595321"
+     "finalized block 26602500",
+     "finalized block 26602500"
     ]
    },
    {
@@ -681,8 +681,8 @@
     "supply": "2604966.46127",
     "status": "ok",
     "as_of": [
-     "finalized block 98764873",
-     "finalized block 98764873"
+     "finalized block 98822492",
+     "finalized block 98822492"
     ]
    },
    {
@@ -692,8 +692,8 @@
     "supply": "1259593.31208",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -703,8 +703,8 @@
     "supply": "10101.85769",
     "status": "ok",
     "as_of": [
-     "block 19254242",
-     "block 19254242"
+     "block 19305765",
+     "block 19305765"
     ]
    },
    {
@@ -714,8 +714,8 @@
     "supply": "108300.92457",
     "status": "ok",
     "as_of": [
-     "finalized block 68305126",
-     "finalized block 68305126"
+     "finalized block 68738908",
+     "finalized block 68738908"
     ]
    },
    {
@@ -725,8 +725,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075719",
-     "finalized block 60075719"
+     "finalized block 60126840",
+     "finalized block 60126840"
     ]
    },
    {
@@ -736,8 +736,8 @@
     "supply": "25967528.47270",
     "status": "ok",
     "as_of": [
-     "ledger 65912314",
-     "ledger 65912314"
+     "ledger 65929599",
+     "ledger 65929599"
     ]
    },
    {
@@ -747,8 +747,8 @@
     "supply": "6009447.62142",
     "status": "ok",
     "as_of": [
-     "finalized block 26595321",
-     "finalized block 26595321"
+     "finalized block 26602500",
+     "finalized block 26602500"
     ]
    },
    {
@@ -758,8 +758,8 @@
     "supply": "2385.49580",
     "status": "ok",
     "as_of": [
-     "finalized block 98764914",
-     "finalized block 98764914"
+     "finalized block 98822534",
+     "finalized block 98822534"
     ]
    },
    {
@@ -769,8 +769,8 @@
     "supply": "8459.30038",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -780,8 +780,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "block 19254278",
-     "block 19254278"
+     "block 19305801",
+     "block 19305801"
     ]
    },
    {
@@ -791,8 +791,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 68306925",
-     "finalized block 68306925"
+     "finalized block 68738908",
+     "finalized block 68738908"
     ]
    },
    {
@@ -802,8 +802,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075737",
-     "finalized block 60075737"
+     "finalized block 60126886",
+     "finalized block 60126886"
     ]
    },
    {
@@ -813,8 +813,8 @@
     "supply": "5114826.53756",
     "status": "ok",
     "as_of": [
-     "ledger 65912326",
-     "ledger 65912326"
+     "ledger 65929611",
+     "ledger 65929611"
     ]
    },
    {
@@ -824,8 +824,8 @@
     "supply": "174045400.94027",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -835,14 +835,14 @@
     "supply": "3108611.82738",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    }
   ]
  },
  "SGBENJI": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "xrpl",
@@ -851,8 +851,8 @@
     "supply": "194617795.4184529",
     "status": "ok",
     "as_of": [
-     "validated ledger 108879085",
-     "validated ledger 108879085"
+     "validated ledger 108901459",
+     "validated ledger 108901459"
     ]
    },
    {
@@ -862,14 +862,14 @@
     "supply": "35929885.9493118",
     "status": "ok",
     "as_of": [
-     "ledger 65912215",
-     "ledger 65912216"
+     "ledger 65929495",
+     "ledger 65929496"
     ]
    }
   ]
  },
  "UKTBL": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
@@ -878,8 +878,8 @@
     "supply": "8658.85738",
     "status": "ok",
     "as_of": [
-     "finalized block 26595289",
-     "finalized block 26595289"
+     "finalized block 26602468",
+     "finalized block 26602468"
     ]
    },
    {
@@ -889,8 +889,8 @@
     "supply": "1118980.87611",
     "status": "ok",
     "as_of": [
-     "finalized block 98764681",
-     "finalized block 98764681"
+     "finalized block 98822301",
+     "finalized block 98822301"
     ]
    },
    {
@@ -900,8 +900,8 @@
     "supply": "463745.48250",
     "status": "ok",
     "as_of": [
-     "finalized block 531845300",
-     "finalized block 531845300"
+     "finalized block 532162384",
+     "finalized block 532162384"
     ]
    },
    {
@@ -911,8 +911,8 @@
     "supply": "9311.08610",
     "status": "ok",
     "as_of": [
-     "block 19254069",
-     "block 19254069"
+     "block 19305595",
+     "block 19305595"
     ]
    },
    {
@@ -922,8 +922,8 @@
     "supply": "44148.09257",
     "status": "ok",
     "as_of": [
-     "finalized block 68305126",
-     "finalized block 68305126"
+     "finalized block 68737146",
+     "finalized block 68737146"
     ]
    },
    {
@@ -933,19 +933,19 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075633",
-     "finalized block 60075633"
+     "finalized block 60126544",
+     "finalized block 60126544"
     ]
    },
    {
     "chain": "stellar",
     "class": "UKTBL",
     "address": "CDT3KU6TQZNOHKNOHNAFFDQZDURVC3MSTL4ML7TUTZGNOPBZCLABP4FR",
-    "supply": "7538138.27688",
+    "supply": "7515750.95387",
     "status": "ok",
     "as_of": [
-     "ledger 65912256",
-     "ledger 65912256"
+     "ledger 65929542",
+     "ledger 65929542"
     ]
    },
    {
@@ -955,8 +955,8 @@
     "supply": "48006.01425",
     "status": "ok",
     "as_of": [
-     "finalized block 26595321",
-     "finalized block 26595321"
+     "finalized block 26602500",
+     "finalized block 26602500"
     ]
    },
    {
@@ -966,8 +966,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 98764722",
-     "finalized block 98764722"
+     "finalized block 98822341",
+     "finalized block 98822341"
     ]
    },
    {
@@ -977,8 +977,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 531846406",
-     "finalized block 531846406"
+     "finalized block 532163467",
+     "finalized block 532163467"
     ]
    },
    {
@@ -988,8 +988,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "block 19254105",
-     "block 19254105"
+     "block 19305631",
+     "block 19305631"
     ]
    },
    {
@@ -999,8 +999,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 68305126",
-     "finalized block 68305126"
+     "finalized block 68737146",
+     "finalized block 68737146"
     ]
    },
    {
@@ -1010,8 +1010,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075651",
-     "finalized block 60075651"
+     "finalized block 60126631",
+     "finalized block 60126631"
     ]
    },
    {
@@ -1025,17 +1025,17 @@
   ]
  },
  "USDY": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "USDY",
     "address": "0x96F6eF951840721AdBF46Ac996b59E0235CB985C",
-    "supply": "1084002999.389538957020104111",
+    "supply": "1089568802.463096177517358817",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
@@ -1045,19 +1045,19 @@
     "supply": "467463307.0457899",
     "status": "ok",
     "as_of": [
-     "ledger 65912166",
-     "ledger 65912166"
+     "ledger 65929445",
+     "ledger 65929445"
     ]
    },
    {
     "chain": "bsc",
     "class": "USDY",
     "address": "0x608593d17A2decBbc4399e4185bE4922F97eD32E",
-    "supply": "243450369.718607778998894318",
+    "supply": "243496220.003570269296974515",
     "status": "ok",
     "as_of": [
-     "finalized block 138411436",
-     "finalized block 138411436"
+     "finalized block 138603312",
+     "finalized block 138603312"
     ]
    },
    {
@@ -1067,8 +1067,8 @@
     "supply": "225715925.277786215360000000",
     "status": "ok",
     "as_of": [
-     "finalized block 247889084",
-     "finalized block 247889084"
+     "finalized block 248070653",
+     "finalized block 248070653"
     ]
    },
    {
@@ -1078,18 +1078,18 @@
     "supply": "10813796.987991",
     "status": "single provider",
     "as_of": [
-     "checkpoint 354202920"
+     "checkpoint 354562415"
     ]
    },
    {
     "chain": "solana",
     "class": "USDY",
     "address": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
-    "supply": "6596908.264971",
+    "supply": "6596908.26497",
     "status": "ok",
     "as_of": [
-     "finalized slot 479549682",
-     "finalized slot 479549684"
+     "finalized slot 479952499",
+     "finalized slot 479952500"
     ]
    },
    {
@@ -1099,19 +1099,19 @@
     "supply": "2728691.303489215484050328",
     "status": "ok",
     "as_of": [
-     "finalized block 531843987",
-     "finalized block 531843987"
+     "finalized block 532160941",
+     "finalized block 532160941"
     ]
    },
    {
     "chain": "tempo",
     "class": "USDY",
     "address": "0x20c000000000000000000000D479B9f6eC0ceFf9",
-    "supply": "432989.918430",
+    "supply": "1211381.464265",
     "status": "ok",
     "as_of": [
-     "finalized block 53060104",
-     "finalized block 53060104"
+     "finalized block 53221288",
+     "finalized block 53221288"
     ]
    },
    {
@@ -1121,15 +1121,15 @@
     "supply": "317005.049544694753844865",
     "status": "ok",
     "as_of": [
-     "finalized block 104359924",
-     "finalized block 104359924"
+     "finalized block 104403151",
+     "finalized block 104403151"
     ]
    },
    {
     "chain": "noble",
     "class": "USDY",
     "address": "ausdy",
-    "supply": "62531.369928814821270000",
+    "supply": "43937.849651476969830630",
     "status": "ok",
     "as_of": [
      "latest block",
@@ -1143,8 +1143,8 @@
     "supply": "1683.253542",
     "status": "ok",
     "as_of": [
-     "ledger version 8439782765",
-     "ledger version 8439782765"
+     "ledger version 8454380112",
+     "ledger version 8454380112"
     ]
    },
    {
@@ -1154,14 +1154,14 @@
     "supply": "0E-18",
     "status": "ok",
     "as_of": [
-     "finalized block 111241726",
-     "finalized block 111241726"
+     "finalized block 111461986",
+     "finalized block 111461986"
     ]
    }
   ]
  },
  "USTBL": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
@@ -1170,30 +1170,30 @@
     "supply": "79353303.00737",
     "status": "ok",
     "as_of": [
-     "finalized block 26595289",
-     "finalized block 26595289"
+     "finalized block 26602468",
+     "finalized block 26602468"
     ]
    },
    {
     "chain": "polygon",
     "class": "USTBL",
     "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
-    "supply": "12161504.56015",
+    "supply": "12161414.13639",
     "status": "ok",
     "as_of": [
-     "finalized block 98764571",
-     "finalized block 98764571"
+     "finalized block 98822192",
+     "finalized block 98822192"
     ]
    },
    {
     "chain": "arbitrum",
     "class": "USTBL",
     "address": "0x021289588cd81dC1AC87ea91e91607eEF68303F5",
-    "supply": "22426319.02323",
+    "supply": "23079360.30579",
     "status": "ok",
     "as_of": [
-     "finalized block 531845300",
-     "finalized block 531845300"
+     "finalized block 532162384",
+     "finalized block 532162384"
     ]
    },
    {
@@ -1203,19 +1203,19 @@
     "supply": "9780306.26672",
     "status": "ok",
     "as_of": [
-     "block 19253974",
-     "block 19253974"
+     "block 19305497",
+     "block 19305497"
     ]
    },
    {
     "chain": "base",
     "class": "USTBL",
     "address": "0xe4880249745eAc5F1eD9d8F7DF844792D560e750",
-    "supply": "2166180.40222",
+    "supply": "2165646.90203",
     "status": "ok",
     "as_of": [
-     "finalized block 68303148",
-     "finalized block 68303148"
+     "finalized block 68737146",
+     "finalized block 68737146"
     ]
    },
    {
@@ -1225,19 +1225,19 @@
     "supply": "2868905.70200",
     "status": "ok",
     "as_of": [
-     "finalized block 60075580",
-     "finalized block 60075580"
+     "finalized block 60126393",
+     "finalized block 60126393"
     ]
    },
    {
     "chain": "stellar",
     "class": "USTBL",
     "address": "CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO",
-    "supply": "34363298.36893",
+    "supply": "34385101.15028",
     "status": "ok",
     "as_of": [
-     "ledger 65912223",
-     "ledger 65912223"
+     "ledger 65929509",
+     "ledger 65929509"
     ]
    },
    {
@@ -1247,8 +1247,8 @@
     "supply": "5000.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 26595289",
-     "finalized block 26595289"
+     "finalized block 26602468",
+     "finalized block 26602468"
     ]
    },
    {
@@ -1258,8 +1258,8 @@
     "supply": "5000.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 98764611",
-     "finalized block 98764611"
+     "finalized block 98822233",
+     "finalized block 98822233"
     ]
    },
    {
@@ -1269,8 +1269,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 531845300",
-     "finalized block 531845300"
+     "finalized block 532162384",
+     "finalized block 532162384"
     ]
    },
    {
@@ -1280,8 +1280,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "block 19254009",
-     "block 19254009"
+     "block 19305533",
+     "block 19305533"
     ]
    },
    {
@@ -1291,8 +1291,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 68303148",
-     "finalized block 68303148"
+     "finalized block 68737146",
+     "finalized block 68737146"
     ]
    },
    {
@@ -1302,8 +1302,8 @@
     "supply": "0.00000",
     "status": "ok",
     "as_of": [
-     "finalized block 60075598",
-     "finalized block 60075598"
+     "finalized block 60126451",
+     "finalized block 60126451"
     ]
    },
    {
@@ -1317,39 +1317,39 @@
   ]
  },
  "USYC": {
-  "taken": "2026-12-09T21:30Z",
+  "taken": "2026-12-10T21:30Z",
   "rows": [
    {
     "chain": "ethereum",
     "class": "USYC",
     "address": "0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b",
-    "supply": "15482058.253108",
+    "supply": "15504135.856953",
     "status": "ok",
     "as_of": [
-     "finalized block 26595257",
-     "finalized block 26595257"
+     "finalized block 26602436",
+     "finalized block 26602436"
     ]
    },
    {
     "chain": "bsc",
     "class": "USYC",
     "address": "0x8D0fA28f221eB5735BC71d3a0Da67EE5bC821311",
-    "supply": "2050547657.376433",
+    "supply": "2181378985.626505",
     "status": "ok",
     "as_of": [
-     "finalized block 138411609",
-     "finalized block 138411609"
+     "finalized block 138603507",
+     "finalized block 138603507"
     ]
    },
    {
     "chain": "solana",
     "class": "USYC",
     "address": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
-    "supply": "122.481545",
+    "supply": "126.842589",
     "status": "ok",
     "as_of": [
-     "finalized slot 479550027",
-     "finalized slot 479550028"
+     "finalized slot 479952882",
+     "finalized slot 479952884"
     ]
    },
    {
@@ -1370,8 +1370,8 @@
     "supply": "0.000000",
     "status": "ok",
     "as_of": [
-     "final block 228314911",
-     "final block 228314911"
+     "final block 228462081",
+     "final block 228462081"
     ]
    }
   ]
