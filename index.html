@@ -52,7 +52,7 @@ a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0
 @media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--fg); } }
 html { scroll-padding-top: 4.5rem; }
 .stamp { margin: 0 0 0 auto; color: var(--fg-2); font: 400 0.8125rem var(--mono); display: inline-flex; align-items: center; gap: 0.5rem; }
-.fund-head h2 { font-size: 2.25rem; letter-spacing: -0.035em; }
+.fund-head h1 { font-size: 2.25rem; letter-spacing: -0.035em; margin: 0; line-height: 1.1; }
 .crumbs { margin: -2.5rem 0 -2rem; font-size: 0.8125rem; color: var(--fg-2); }
 .crumbs a { color: var(--fg-2); }
 .crumbs-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin-top: -2.5rem; }
@@ -313,8 +313,11 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 <meta property="og:description" content="Every tokenized fund, every chain, checked against the official record. Nightly, independent, open.">
 <meta property="og:url" content="https://tiesonchain.com/">
 <meta property="og:image" content="https://tiesonchain.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tiesonchain">
 <link rel="canonical" href="https://tiesonchain.com/">
 <script data-goatcounter="https://wooweather.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -364,7 +367,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
     <div class="sec-head"><h2 id="latest-h">Latest findings</h2><p class="note"><a href="findings.html">All 7 findings</a></p></div>
     <article class="finding" id="jtrsy-allowlist">
       <div class="f-text">
-        <p class="when">2026-12-01 · JTRSY · verified</p>
+        <p class="when">2026-12-01 · <a href="f/jtrsy.html">JTRSY</a> · verified</p>
         <h3>JTRSY only moves to issuer-approved addresses; deJTRSY moves to anyone</h3>
         <p>JTRSY&#x27;s transfer hook on Ethereum is Centrifuge&#x27;s FullRestrictions. Asked whether a holder can send to an existing holder or to the address that redeems, it answers yes; to an address outside its list, no. deJTRSY&#x27;s hook is FreelyTransferable and answers yes to any address. Neither token had a DEX pool on any chain checked on 26 Nov.</p>
         <p class="why"><strong>Why it matters.</strong> For a lender, this decides who can run a liquidation. Seized JTRSY can only go to, and be sold to, an address the issuer has approved, and with no DEX pool the way out is a redemption through the issuer. deJTRSY can go anywhere, but all it rests on is the escrow above.</p>
@@ -373,7 +376,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       
     </article><article class="finding" id="jtrsy-coingecko">
       <div class="f-text">
-        <p class="when">2026-11-26 · JTRSY · verified</p>
+        <p class="when">2026-11-26 · <a href="f/jtrsy.html">JTRSY</a> · verified</p>
         <h3>CoinGecko&#x27;s JTRSY supply is the Ethereum part alone, and Pharos is not listed</h3>
         <p>CoinGecko lists JTRSY on five chains: Ethereum, Base, Plume, Monad and Avalanche. Its total supply, 21,309,266.13 on the 30 Nov read, equals the Ethereum contract to the hundredth: 58% of the 36.98M tokens on the chains. Pharos holds 2,220,918.06 JTRSY (6%) and is not on CoinGecko&#x27;s list, nor are BNB Chain and Stellar.</p>
         <p class="why"><strong>Why it matters.</strong> Same pattern as BENJI: listed chains are not added up, and newer chains are not listed at all. The number most dashboards quote is a little over half the fund.</p>
