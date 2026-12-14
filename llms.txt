@@ -1,0 +1,53 @@
+# ties
+
+> Independent nightly on-chain supply readings for 13 tokenized funds from 6 issuers, across 23 chains and 120 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+
+Latest read: 2026-12-13T21:30Z. Site: https://tiesonchain.com
+
+## Data
+- [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
+- [Daily archive index](https://tiesonchain.com/data/index.json): every archived UTC day, one file per fund at https://tiesonchain.com/data/{fund}/{day}.json.
+- [Method](https://tiesonchain.com/method.html): how each chain is read and what confirmed means.
+- [Findings](https://tiesonchain.com/findings.html): verified findings from nightly reads.
+- [Event pages](https://tiesonchain.com/e/{fund}/{day}.html): mints, burns and moves for one fund and day, where available.
+- [Bridge checks](https://tiesonchain.com/data/bridges.json), [rebuilt month-ends](https://tiesonchain.com/data/rebuilt.json), [changes](https://tiesonchain.com/data/changes.json).
+- [Feed](https://tiesonchain.com/feed.xml), [sitemap](https://tiesonchain.com/sitemap.xml), [robots](https://tiesonchain.com/robots.txt), [source code](https://github.com/ties-onchain/ties-model).
+
+## Funds
+- [BlackRock BUIDL](https://tiesonchain.com/f/buidl.html): BlackRock USD Institutional Digital Liquidity Fund. Issuer: BlackRock, via Securitize. 10 contracts on 9 chains. Latest read 2026-12-13T21:30Z.
+- [Franklin BENJI](https://tiesonchain.com/f/benji.html): Franklin OnChain U.S. Government Money Fund. Issuer: Franklin Templeton. 8 contracts on 8 chains. Latest read 2026-12-13T21:30Z.
+- [Spiko EUTBL](https://tiesonchain.com/f/eutbl.html): Spiko EU T-Bills Money Market Fund. Issuer: Spiko. 7 contracts on 7 chains. Latest read 2026-12-13T21:30Z.
+- [Ondo USDY](https://tiesonchain.com/f/usdy.html): Ondo US Dollar Yield. Issuer: Ondo Finance. 12 contracts on 12 chains. Latest read 2026-12-13T21:30Z.
+- [Circle USYC](https://tiesonchain.com/f/usyc.html): Circle US Yield Coin. Issuer: Circle. 5 contracts on 5 chains. Latest read 2026-12-13T21:30Z.
+- [Ondo OUSG](https://tiesonchain.com/f/ousg.html): Ondo Short-Term U.S. Government Bond Fund. Issuer: Ondo Finance. 4 contracts on 4 chains. Latest read 2026-12-13T21:30Z.
+- [Janus Henderson JTRSY](https://tiesonchain.com/f/jtrsy.html): Janus Henderson Anemoy Treasury Fund. Issuer: Janus Henderson, via Centrifuge. 10 contracts on 10 chains. Latest read 2026-12-13T21:30Z.
+- [Franklin gBENJI](https://tiesonchain.com/f/gbenji.html): Franklin OnChain U.S. Government Money Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-13T21:30Z.
+- [Franklin sgBENJI](https://tiesonchain.com/f/sgbenji.html): Franklin OnChain U.S. Dollar Short-Term Money Market Fund. Issuer: Franklin Templeton. 2 contracts on 2 chains. Latest read 2026-12-13T21:30Z.
+- [Franklin eBENJI](https://tiesonchain.com/f/ebenji.html): Franklin OnChain Euro Liquidity Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-13T21:30Z.
+- [Spiko USTBL](https://tiesonchain.com/f/ustbl.html): Spiko US T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-13T21:30Z.
+- [Spiko UKTBL](https://tiesonchain.com/f/uktbl.html): Spiko UK T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-13T21:30Z.
+- [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 30 contracts on 7 chains. Latest read 2026-12-13T21:30Z.
+
+## Method
+Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
+- EVM chains, including Ethereum: totalSupply() at the finalized block.
+- Solana: mint supply at finalized commitment.
+- Aptos: fungible asset supply, pinned to one ledger version.
+- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply from the token contract's own storage, via Soroban RPC.
+- Starknet: total_supply() at one block.
+- Sui, Noble and NEAR: coin supply, bank supply and ft_total_supply(), at the latest final state.
+- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger.
+A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads. Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
+
+Comparisons and records
+CoinGecko's figure is shown next to the chains as matches when it is within 0.1% of them; a gap means the counts differ, not which one is right. Where a fund files shares outstanding with the SEC, ties compares them with the tokens on-chain at the same month-end. Mints and burns are classified as subscription, redemption, dividend, migration or unknown, and daily flows are compared with SEC N-MFP3 filings where they exist. Nightly holder checks on Ethereum (Blockscout), Stellar (Horizon) and Solana (largest accounts) flag balances that equal another chain's supply as possible bridge mirrors, in data/bridges.json. Month-ends before ties started reading are rebuilt from chain history, marked approximate in data/rebuilt.json. Every change to an already published figure is listed with its date in data/changes.json.
+
+## Limitations
+ties counts tokens. A token count is not a fund's NAV, assets, solvency or capacity to redeem. It publishes no prices and gives no investment advice.
+- ties is independent and not affiliated with any issuer named here. No fund or issuer pays for it, and it has no token.
+- Two providers agreeing rules out one provider being wrong or down, not a contract that is itself wrong.
+- Adding chains up assumes each chain's tokens are separate shares, moved by burning on one chain and minting on another. A bridge that locks tokens on one chain and mints copies on another would be counted twice. Holder checks cover Ethereum, Stellar and Solana only; free holder lists do not exist for the other chains, so an escrow there would not be seen.
+- Public RPCs rate-limit. A read from one provider or an unreadable contract is shown as its status, never smoothed over.
+- Solana, Stellar, Sui and Noble reads are at each provider's latest final state rather than one shared block.
+- Rebuilt month-ends before nightly reading started are approximate. Not every fund files daily with the SEC.
+- CoinGecko is the only third-party supply figure published, and it is credited.

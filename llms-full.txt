@@ -1,0 +1,347 @@
+# ties (full)
+
+> Independent nightly on-chain supply readings for 13 tokenized funds from 6 issuers, across 23 chains and 120 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+
+## Summary
+- Funds: 13
+- Issuers: 6 (BlackRock, via Securitize; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson, via Centrifuge)
+- Chains: 23 (aptos, arbitrum, avalanche, base, bsc, celo, ethereum, etherlink, mantle, monad, near, noble, optimism, pharos, plume, polygon, sei, solana, starknet, stellar, sui, tempo, xrpl)
+- Contracts: 120
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Site: https://tiesonchain.com
+- Contact: hello@tiesonchain.com
+
+## Data files
+- Latest snapshot: https://tiesonchain.com/data/latest.json. JSON object keyed by fund symbol. Each fund has taken (UTC timestamp) and rows; each row has chain, class, address, supply (decimal string in tokens), status and as_of (provider block or ledger references).
+- Daily archive index: https://tiesonchain.com/data/index.json. Per-day files follow https://tiesonchain.com/data/{fund}/{day}.json, where fund is the lowercase symbol and day is YYYY-MM-DD.
+- Daily pages: https://tiesonchain.com/f/{fund}.html for each fund; https://tiesonchain.com/method.html for method; https://tiesonchain.com/findings.html for findings; https://tiesonchain.com/e/{fund}/{day}.html for event days.
+- Records: https://tiesonchain.com/data/bridges.json, https://tiesonchain.com/data/rebuilt.json, https://tiesonchain.com/data/changes.json.
+- Feed: https://tiesonchain.com/feed.xml. Sitemap: https://tiesonchain.com/sitemap.xml. Robots: https://tiesonchain.com/robots.txt. Source: https://github.com/ties-onchain/ties-model.
+
+## Methodology
+Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
+- EVM chains, including Ethereum: totalSupply() at the finalized block.
+- Solana: mint supply at finalized commitment.
+- Aptos: fungible asset supply, pinned to one ledger version.
+- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply from the token contract's own storage, via Soroban RPC.
+- Starknet: total_supply() at one block.
+- Sui, Noble and NEAR: coin supply, bank supply and ft_total_supply(), at the latest final state.
+- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger.
+A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads. Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
+
+## Comparisons and records
+CoinGecko's figure is shown next to the chains as matches when it is within 0.1% of them; a gap means the counts differ, not which one is right. Where a fund files shares outstanding with the SEC, ties compares them with the tokens on-chain at the same month-end. Mints and burns are classified as subscription, redemption, dividend, migration or unknown, and daily flows are compared with SEC N-MFP3 filings where they exist. Nightly holder checks on Ethereum (Blockscout), Stellar (Horizon) and Solana (largest accounts) flag balances that equal another chain's supply as possible bridge mirrors, in data/bridges.json. Month-ends before ties started reading are rebuilt from chain history, marked approximate in data/rebuilt.json. Every change to an already published figure is listed with its date in data/changes.json.
+
+## Limitations
+ties counts tokens. A token count is not a fund's NAV, assets, solvency or capacity to redeem. It publishes no prices and gives no investment advice.
+- ties is independent and not affiliated with any issuer named here. No fund or issuer pays for it, and it has no token.
+- Two providers agreeing rules out one provider being wrong or down, not a contract that is itself wrong.
+- Adding chains up assumes each chain's tokens are separate shares, moved by burning on one chain and minting on another. A bridge that locks tokens on one chain and mints copies on another would be counted twice. Holder checks cover Ethereum, Stellar and Solana only; free holder lists do not exist for the other chains, so an escrow there would not be seen.
+- Public RPCs rate-limit. A read from one provider or an unreadable contract is shown as its status, never smoothed over.
+- Solana, Stellar, Sui and Noble reads are at each provider's latest final state rather than one shared block.
+- Rebuilt month-ends before nightly reading started are approximate. Not every fund files daily with the SEC.
+- CoinGecko is the only third-party supply figure published, and it is credited.
+
+## Funds and latest contracts
+
+### BlackRock BUIDL (BUIDL)
+- Page: https://tiesonchain.com/f/buidl.html
+- Full name: BlackRock USD Institutional Digital Liquidity Fund
+- Issuer: BlackRock, via Securitize
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 10 on 9 chains (aptos, arbitrum, avalanche, bsc, ethereum, optimism, polygon, solana, tempo)
+- Daily archive: https://tiesonchain.com/data/buidl/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | BUIDL | 0x7712c34205737192402172409a8f7ccef8aa2aec | 166301746.427549 | ok | finalized block 26623940; finalized block 26623940 |
+| ethereum | BUIDL-I | 0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041 | 833924616.915100 | ok | finalized block 26623972; finalized block 26623972 |
+| solana | BUIDL | GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr | 366079392.09 | ok | finalized slot 481159483; finalized slot 481159486 |
+| avalanche | BUIDL | 0x53fc82f14f009009b440a706e31c9021e1196a2f | 319261886.550000 | ok | finalized block 103035809; finalized block 103035809 |
+| bsc | BUIDL | 0x2d5bdc96d9c8aabbdb38c9a27398513e7e5ef84f | 273420499.575000 | ok | finalized block 139178355; finalized block 139178355 |
+| aptos | BUIDL | 0x50038be55be5b964cfa32cf128b5cf05f123959f286b4cc02b86cafd48945f89 | 59632072.940000 | ok | ledger version 8491927349; ledger version 8491927349 |
+| optimism | BUIDL | 0xa1cdab15bba75a80df4089cafba013e376957cf5 | 26654714.790000 | ok | finalized block 160798642; finalized block 160798642 |
+| tempo | BUIDL | 0xb5ff12bd8010baef823d1bfa2ce6bdc0109cbb24 | 17230162.930000 | ok | finalized block 53704150; finalized block 53704150 |
+| arbitrum | BUIDL | 0xa6525ae43edcd03dc08e775774dcabd3bb925872 | 12668117.360000 | ok | finalized block 533050862; finalized block 533050862 |
+| polygon | BUIDL | 0x2893ef551b6dd69f661ac00f11d93e5dc5dc0e99 | 8924767.450000 | ok | finalized block 98994657; finalized block 98994657 |
+
+Note: Tokenized by Securitize
+
+### Franklin BENJI (BENJI)
+- Page: https://tiesonchain.com/f/benji.html
+- Full name: Franklin OnChain U.S. Government Money Fund
+- Issuer: Franklin Templeton
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 8 on 8 chains (aptos, arbitrum, avalanche, base, ethereum, polygon, solana, stellar)
+- Daily archive: https://tiesonchain.com/data/benji/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| stellar | BENJI | BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5 | 1150225377.4910430 | ok | ledger 65981244; ledger 65981244 |
+| base | BENJI | 0x60cfc2b186a4cf647486e42c42b11cc6d571d1e4 | 27752189.072807382221651288 | ok | finalized block 70031096; finalized block 70031096 |
+| arbitrum | BENJI | 0xb9e4765bce2609bc1949592059b17ea72fee6c6a | 20922091.629802238908072425 | ok | finalized block 533050862; finalized block 533050862 |
+| ethereum | BENJI | 0x3ddc84940ab509c11b20b76b466933f40b750dc9 | 16142052.737712597006298153 | ok | finalized block 26623972; finalized block 26623972 |
+| avalanche | BENJI | 0xe08b4c1005603427420e64252a8b120cace4d122 | 2125716.244320418578428904 | ok | finalized block 103035868; finalized block 103035868 |
+| polygon | BENJI | 0x408a634b8a8f0de729b48574a3a7ec3fe820b00a | 5427.660807705799384863 | ok | finalized block 98994695; finalized block 98994695 |
+| aptos | BENJI | 0x100589a94461253007bb31ab4511953f37aa8967e2b22077f740e492f3a1900f | 14835146.023885191 | ok | ledger version 8491936246; ledger version 8491936246 |
+| solana | BENJI | 5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1 | 513134.378995505 | ok | finalized slot 481159850; finalized slot 481159851 |
+
+Note: Issued by Franklin Templeton
+
+### Spiko EUTBL (EUTBL)
+- Page: https://tiesonchain.com/f/eutbl.html
+- Full name: Spiko EU T-Bills Money Market Fund
+- Issuer: Spiko
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 7 on 7 chains (arbitrum, base, ethereum, etherlink, polygon, starknet, stellar)
+- Daily archive: https://tiesonchain.com/data/eutbl/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | EUTBL | 0xa0769f7a8fc65e47de93797b4e21c073c117fc80 | 25501660.16141 | ok | finalized block 26623972; finalized block 26623972 |
+| arbitrum | EUTBL | 0xcbeb19549054cc0a6257a77736fc78c367216ce7 | 129753893.32690 | ok | finalized block 533050862; finalized block 533050862 |
+| base | EUTBL | 0xa0769f7a8fc65e47de93797b4e21c073c117fc80 | 14171432.32343 | ok | finalized block 70031096; finalized block 70031096 |
+| polygon | EUTBL | 0xa0769f7a8fc65e47de93797b4e21c073c117fc80 | 34915669.71986 | ok | finalized block 98994744; finalized block 98994744 |
+| etherlink | EUTBL | 0xa0769f7a8fc65e47de93797b4e21c073c117fc80 | 1910910.94859 | ok | finalized block 60359219; finalized block 60359219 |
+| starknet | EUTBL | 0x04f5e0de717daa6aa8de63b1bf2e8d7823ec5b21a88461b1519d9dbc956fb7f2 | 75033.65977 | ok | block 19459875; block 19459875 |
+| stellar | EUTBL | CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF | 218099943.33241 | ok | ledger 65981270; ledger 65981271 |
+
+Note: Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these 7 contracts as the fund's shareholder register
+
+### Ondo USDY (USDY)
+- Page: https://tiesonchain.com/f/usdy.html
+- Full name: Ondo US Dollar Yield
+- Issuer: Ondo Finance
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 12 on 12 chains (aptos, arbitrum, bsc, ethereum, mantle, noble, plume, sei, solana, stellar, sui, tempo)
+- Daily archive: https://tiesonchain.com/data/usdy/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | USDY | 0x96F6eF951840721AdBF46Ac996b59E0235CB985C | 1086998347.449145759505306803 | ok | finalized block 26623972; finalized block 26623972 |
+| stellar | USDY | USDY-GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6 | 467463307.0457899 | ok | ledger 65981280; ledger 65981280 |
+| bsc | USDY | 0x608593d17A2decBbc4399e4185bE4922F97eD32E | 243621943.390439585890632317 | ok | finalized block 139178799; finalized block 139178799 |
+| sei | USDY | 0x54cD901491AeF397084453F4372B93c33260e2A6 | 225715934.494699215360000000 | ok | finalized block 248620363; finalized block 248620363 |
+| sui | USDY | 0x960b531667636f39e85867775f52f6b1f220a058c4de786905bdf761e06a56bb::usdy::USDY | 10813796.987991 | single provider | checkpoint 355647830 |
+| solana | USDY | A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6 | 6596908.26497 | ok | finalized slot 481160451; finalized slot 481160463 |
+| arbitrum | USDY | 0x35e050d3C0eC2d29D269a8EcEa763a183bDF9A9D | 2728682.086576215484050328 | ok | finalized block 533050862; finalized block 533050862 |
+| tempo | USDY | 0x20c000000000000000000000D479B9f6eC0ceFf9 | 1211381.464265 | ok | finalized block 53704532; finalized block 53704532 |
+| mantle | USDY | 0x5bE26527e817998A7206475496fDE1E68957c5A6 | 317005.049544694753844865 | ok | finalized block 104532774; finalized block 104532774 |
+| noble | USDY | ausdy | 43937.849651476969830630 | ok | latest block; latest block |
+| aptos | USDY | 0xcfea864b32833f157f042618bd845145256b1bf4c0da34a7013b76e42daa53cc::usdy::USDY | 1683.253542 | ok | ledger version 8491954950; ledger version 8491954950 |
+| plume | USDY | 0xD2B65e851Be3d80D3c2ce795eB2E78f16cB088b2 | 0E-18 | ok | finalized block 112116859; finalized block 112116859 |
+
+Note: Issued by Ondo, a tokenized note backed by short-term US Treasuries and bank deposits. No daily public filing like a US money fund, so ties reads supply on every chain but has no official record to reconcile it against
+
+### Circle USYC (USYC)
+- Page: https://tiesonchain.com/f/usyc.html
+- Full name: Circle US Yield Coin
+- Issuer: Circle
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 5 on 5 chains (bsc, ethereum, near, noble, solana)
+- Daily archive: https://tiesonchain.com/data/usyc/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | USYC | 0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b | 15528672.612716 | ok | finalized block 26623972; finalized block 26623972 |
+| bsc | USYC | 0x8D0fA28f221eB5735BC71d3a0Da67EE5bC821311 | 2181378985.626505 | ok | finalized block 139178962; finalized block 139178962 |
+| solana | USYC | 7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn | 126.842589 | ok | finalized slot 481160779; finalized slot 481160780 |
+| noble | USYC | uusyc | 0.000111 | ok | latest block; latest block |
+| near | USYC | usyc.near | 0.000000 | ok | final block 228908236; final block 228908236 |
+
+Note: Issued by Circle (formerly Hashnote). Almost all of the supply sits on BNB Chain
+
+### Ondo OUSG (OUSG)
+- Page: https://tiesonchain.com/f/ousg.html
+- Full name: Ondo Short-Term U.S. Government Bond Fund
+- Issuer: Ondo Finance
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 4 on 4 chains (ethereum, polygon, solana, xrpl)
+- Daily archive: https://tiesonchain.com/data/ousg/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | OUSG | 0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92 | 1095536.942177203019135945 | ok | finalized block 26623972; finalized block 26623972 |
+| xrpl | OUSG | OUSG-rHuiXXjHLpMP8ZE9sSQU5aADQVWDwv6h5p | 1568403.073631341 | ok | validated ledger 108968865; validated ledger 108968865 |
+| polygon | OUSG | 0xbA11C5effA33c4D6F8f593CFA394241CfE925811 | 0E-18 | ok | finalized block 98994875; finalized block 98994875 |
+| solana | OUSG | i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc | 0 | ok | finalized slot 481161087; finalized slot 481161088 |
+
+Note: Issued by Ondo. Its largest chain is the XRP Ledger, not Ethereum
+
+### Janus Henderson JTRSY (JTRSY)
+- Page: https://tiesonchain.com/f/jtrsy.html
+- Full name: Janus Henderson Anemoy Treasury Fund
+- Issuer: Janus Henderson, via Centrifuge
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 10 on 10 chains (arbitrum, avalanche, base, bsc, celo, ethereum, monad, pharos, plume, stellar)
+- Daily archive: https://tiesonchain.com/data/jtrsy/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | JTRSY | 0x8c213ee79581ff4984583c6a801e5263418c4b86 | 14934065.805615 | ok | finalized block 26624004; finalized block 26624004 |
+| base | JTRSY | 0x8c213ee79581ff4984583c6a801e5263418c4b86 | 3142831.453626 | ok | finalized block 70031096; finalized block 70031096 |
+| stellar | JTRSY | CBHOEKLWTB6HR2A3IXHIIMQG5FOXWXS6EG4Q5YJDRPMXPCX7M24CYR2O | 4547091.586899000000000000 | ok | ledger 65981322; ledger 65981322 |
+| monad | JTRSY | 0xc18e6f730896971a79d748e8dea61067a9bc6040 | 4079788.856467 | ok | finalized block 130548556; finalized block 130548556 |
+| plume | JTRSY | 0xa5d465251fbcc907f5dd6bb2145488dfc6a2627b | 496380.845102 | ok | finalized block 112118376; finalized block 112118376 |
+| bsc | JTRSY | 0xa5d465251fbcc907f5dd6bb2145488dfc6a2627b | 678400.052926 | ok | finalized block 139179271; finalized block 139179271 |
+| arbitrum | JTRSY | 0x8c213ee79581ff4984583c6a801e5263418c4b86 | 0.000000 | ok | finalized block 533051630; finalized block 533051630 |
+| avalanche | JTRSY | 0xa5d465251fbcc907f5dd6bb2145488dfc6a2627b | 1.000000 | ok | finalized block 103036110; finalized block 103036110 |
+| celo | JTRSY | 0x27e8c820d05aea8824b1ac35116f63f9833b54c8 | 0.000001 | ok | finalized block 85295851; finalized block 85295851 |
+| pharos | JTRSY | 0xc18e6f730896971a79d748e8dea61067a9bc6040 | 2735259.453442 | single provider | finalized block 25573130 |
+
+Note: Tokenized by Centrifuge (Anemoy). Sky's Grove raised its exposure limit to $1.5B in October 2026 (Sky governance forum)
+
+### Franklin gBENJI (GBENJI)
+- Page: https://tiesonchain.com/f/gbenji.html
+- Full name: Franklin OnChain U.S. Government Money Fund, Luxembourg share classes
+- Issuer: Franklin Templeton
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 2 on 1 chain (stellar)
+- Daily archive: https://tiesonchain.com/data/gbenji/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| stellar | gBENJI | gBENJI-GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP | 51515034.6675546 | ok | ledger 65981326; ledger 65981326 |
+| stellar | grBENJI | grBENJI-GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ | 1734591.3072768 | ok | ledger 65981326; ledger 65981327 |
+
+Note: Issued by Franklin Templeton under its Luxembourg OnChain Funds umbrella. Two share classes on Stellar: gBENJI (ISIN LU2900381208) and grBENJI (LU3258450587, AB Ddis USD). Not on CoinGecko
+
+### Franklin sgBENJI (SGBENJI)
+- Page: https://tiesonchain.com/f/sgbenji.html
+- Full name: Franklin OnChain U.S. Dollar Short-Term Money Market Fund
+- Issuer: Franklin Templeton
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 2 on 2 chains (stellar, xrpl)
+- Daily archive: https://tiesonchain.com/data/sgbenji/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| xrpl | sgBENJI | 064E27366D15D1F5614B4D4E3183F835BCD62E7F6FD9FFD8 | 194617795.4184529 | ok | validated ledger 108968891; validated ledger 108968891 |
+| stellar | sgBENJI | sgBENJI-GAGICV3VBJSKKH5H5MQQIUTUP462YVHC23KUHZY6FJERRJFBDIVZBM5C | 35929885.9493118 | ok | ledger 65981328; ledger 65981328 |
+
+Note: Issued by Franklin Templeton Investments (Singapore VCC, ISIN SGXZ71843866). Most of it lives on the XRP Ledger as a multi-purpose token, the rest on Stellar. Not on CoinGecko
+
+### Franklin eBENJI (EBENJI)
+- Page: https://tiesonchain.com/f/ebenji.html
+- Full name: Franklin OnChain Euro Liquidity Fund, Luxembourg share classes
+- Issuer: Franklin Templeton
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 2 on 1 chain (stellar)
+- Daily archive: https://tiesonchain.com/data/ebenji/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| stellar | eBENJI | eBENJI-GAVR3ZZLHUZQ4LYHFTCDV22CANZNMSQPSZISQXCWADAZPKTHMEPS2BFC | 40058001.8648531 | ok | ledger 65981328; ledger 65981329 |
+| stellar | erBENJI | erBENJI-GDIMV4BQ5YJAG3L3ITUWZUSPCI44Q4KDMKFCKH4ZX652ZJU2DLH7KR74 | 10014.2301137 | ok | ledger 65981329; ledger 65981329 |
+
+Note: Euro LVNAV money market fund under Franklin's Luxembourg OnChain Funds umbrella, launched 23 Nov 2026. Two share classes on Stellar: eBENJI and erBENJI, identified from their issuers (home domain franklintempleton.com, the same signers as BENJI's issuer, created 19 Nov); Franklin's stellar.toml does not list them yet. Not on CoinGecko
+
+### Spiko USTBL (USTBL)
+- Page: https://tiesonchain.com/f/ustbl.html
+- Full name: Spiko US T-Bills Money Market Fund
+- Issuer: Spiko
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 14 on 7 chains (arbitrum, base, ethereum, etherlink, polygon, starknet, stellar)
+- Daily archive: https://tiesonchain.com/data/ustbl/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | USTBL | 0xe4880249745eAc5F1eD9d8F7DF844792D560e750 | 79353303.00737 | ok | finalized block 26624004; finalized block 26624004 |
+| polygon | USTBL | 0xe4880249745eAc5F1eD9d8F7DF844792D560e750 | 12033420.99337 | ok | finalized block 98994976; finalized block 98994976 |
+| arbitrum | USTBL | 0x021289588cd81dC1AC87ea91e91607eEF68303F5 | 23082788.06710 | ok | finalized block 533051630; finalized block 533051630 |
+| starknet | USTBL | 0x020ff2f6021ada9edbceaf31b96f9f67b746662a6e6b2bc9d30c0d3e290a71f6 | 9780306.26672 | ok | block 19460084; block 19460084 |
+| base | USTBL | 0xe4880249745eAc5F1eD9d8F7DF844792D560e750 | 2165646.90203 | ok | finalized block 70033014; finalized block 70033014 |
+| etherlink | USTBL | 0xe4880249745eAc5F1eD9d8F7DF844792D560e750 | 2868905.70200 | ok | finalized block 60359454; finalized block 60359454 |
+| stellar | USTBL | CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO | 34316424.54208 | ok | ledger 65981342; ledger 65981342 |
+| ethereum | USTBL-EUR | 0x0183ace58bc8B8F1f84CC8b9eD1210E1c87dF7e0 | 5000.00000 | ok | finalized block 26624004; finalized block 26624004 |
+| polygon | USTBL-EUR | 0x75cB1BD539eE2cb22031603a7b437F1F7077B05e | 5000.00000 | ok | finalized block 98995016; finalized block 98995016 |
+| arbitrum | USTBL-EUR | 0xA8De1f55Aa0E381cb456e1DcC9ff781eA0079068 | 0.00000 | ok | finalized block 533051630; finalized block 533051630 |
+| starknet | USTBL-EUR | 0x05442f0c652ee87b2b368960474e873c93982e27c622875d2b1a501de3731714 | 0.00000 | ok | block 19460121; block 19460121 |
+| base | USTBL-EUR | 0xA260D72df8FF2696f3A8d0BE46B7bc4d743Be764 | 0.00000 | ok | finalized block 70033014; finalized block 70033014 |
+| etherlink | USTBL-EUR | 0xA260D72df8FF2696f3A8d0BE46B7bc4d743Be764 | 0.00000 | ok | finalized block 60359487; finalized block 60359487 |
+| stellar | USTBL-EUR | CCFIYXF32QI45KXO43J7XY3DMH6W6DKT7XFDEHA65UG4ONNPWBWR4YMA | unreadable | unreadable |  |
+
+Note: Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these contracts as the shareholder register of each share class
+
+### Spiko UKTBL (UKTBL)
+- Page: https://tiesonchain.com/f/uktbl.html
+- Full name: Spiko UK T-Bills Money Market Fund
+- Issuer: Spiko
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 14 on 7 chains (arbitrum, base, ethereum, etherlink, polygon, starknet, stellar)
+- Daily archive: https://tiesonchain.com/data/uktbl/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | UKTBL | 0xf695Df6c0f3bB45918A7A82e83348FC59517734E | 8658.85738 | ok | finalized block 26624004; finalized block 26624004 |
+| polygon | UKTBL | 0x970E2aDC2fdF53AEa6B5fa73ca6dc30eAFEDfe3D | 1118980.87611 | ok | finalized block 98995087; finalized block 98995087 |
+| arbitrum | UKTBL | 0x903d5990119bC799423e9C25c56518Ba7DD19474 | 463745.48250 | ok | finalized block 533051630; finalized block 533051630 |
+| starknet | UKTBL | 0x0153d6e0462080bb2842109e9b64f589ef5aa06bb32b26bbdb894aca92674395 | 9311.08610 | ok | block 19460183; block 19460183 |
+| base | UKTBL | 0xA8De1f55Aa0E381cb456e1DcC9ff781eA0079068 | 44148.09257 | ok | finalized block 70033014; finalized block 70033014 |
+| etherlink | UKTBL | 0x970E2aDC2fdF53AEa6B5fa73ca6dc30eAFEDfe3D | 0.00000 | ok | finalized block 60359545; finalized block 60359545 |
+| stellar | UKTBL | CDT3KU6TQZNOHKNOHNAFFDQZDURVC3MSTL4ML7TUTZGNOPBZCLABP4FR | 7343413.74675 | ok | ledger 65981374; ledger 65981374 |
+| ethereum | UKTBL-EUR | 0x8513fCDD66E148E4b5E4940be21F50C20D112731 | 48006.01425 | ok | finalized block 26624036; finalized block 26624036 |
+| polygon | UKTBL-EUR | 0x7A16Df1C2Cd8B9EEb9ED9942c82C2e7c90Bb93Db | 0.00000 | ok | finalized block 98995127; finalized block 98995127 |
+| arbitrum | UKTBL-EUR | 0x8226E968eFD24d9bAF156Eca15179D1cc1bFD828 | 0.00000 | ok | finalized block 533053065; finalized block 533053065 |
+| starknet | UKTBL-EUR | 0x02ab503476f6b46b15e7d466b77b6e199025ab910090f76822c72074860de0a2 | 0.00000 | ok | block 19460220; block 19460220 |
+| base | UKTBL-EUR | 0x0e389C83Bc1d16d86412476F6103027555C03265 | 0.00000 | ok | finalized block 70035023; finalized block 70035023 |
+| etherlink | UKTBL-EUR | 0x8226E968eFD24d9bAF156Eca15179D1cc1bFD828 | 0.00000 | ok | finalized block 60359586; finalized block 60359586 |
+| stellar | UKTBL-EUR | CCPLGWIIZX6GUIV6JUWJBCGW3PB24ZTHKOVGQQNTTAZIJRRLFJ4PIUMZ | unreadable | unreadable |  |
+
+Note: Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these contracts as the shareholder register of each share class
+
+### Spiko SAFO (SAFO)
+- Page: https://tiesonchain.com/f/safo.html
+- Full name: Spiko Amundi Overnight Swap Fund
+- Issuer: Spiko
+- Latest read: 2026-12-13T21:30Z (UTC)
+- Contracts: 30 on 7 chains (arbitrum, base, ethereum, etherlink, polygon, starknet, stellar)
+- Daily archive: https://tiesonchain.com/data/safo/2026-12-13.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | SAFO-EUR | 0x0990b149e915cb08e2143a5c6f669c907eddc8b0 | 57431830.01790 | ok | finalized block 26624036; finalized block 26624036 |
+| polygon | SAFO-EUR | 0x272ea767712cc4839f4a27ee35eb73116158c8a2 | 68544754.92890 | ok | finalized block 98995195; finalized block 98995195 |
+| arbitrum | SAFO-EUR | 0x1412632f2b89e87bfa20c1318a43ced25f1d7b76 | 142959087.08342 | ok | finalized block 533053065; finalized block 533053065 |
+| starknet | SAFO-EUR | 0x0128f41ef8017ab56140ffad6439305a3196ed862841ba61ff4d78e380c346a6 | 233162.50884 | ok | block 19460281; block 19460281 |
+| base | SAFO-EUR | 0xd879846cbe20751bde8a9342a3cca00a3e56ca47 | 17087299.61200 | ok | finalized block 70035023; finalized block 70035023 |
+| etherlink | SAFO-EUR | 0x35dfec1813c43d82e6b87c682f560bbb8ea0c121 | 496.96645 | ok | finalized block 60359628; finalized block 60359628 |
+| stellar | SAFO-EUR | CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP | 1749079989.64891 | ok | ledger 65981407; ledger 65981407 |
+| ethereum | SAFO-USD | 0xcbade7d9bdee88411cb6cbcbb29952b742036992 | 65575810.49945 | ok | finalized block 26624036; finalized block 26624036 |
+| polygon | SAFO-USD | 0x6f64f47f95cf656f21b40e14798f6b49f80b3dc5 | 10444892.84090 | ok | finalized block 98995237; finalized block 98995237 |
+| arbitrum | SAFO-USD | 0x0c709396739b9cfb72bcea6ac691ce0ddf66479c | 34052822.95349 | ok | finalized block 533053065; finalized block 533053065 |
+| starknet | SAFO-USD | 0x035bdc17f7a7d09c45d31ab476a576d4f7aad916676b2948fe172c3bcb33725a | 5273.68246 | ok | block 19460319; block 19460319 |
+| base | SAFO-USD | 0x0bb754d8940e283d9ff6855ab5dafbc14165c059 | 2126311.56714 | ok | finalized block 70035023; finalized block 70035023 |
+| etherlink | SAFO-USD | 0x5677a4dc7484762ffccee13cba20b5c979def446 | 0.00000 | ok | finalized block 60359719; finalized block 60359719 |
+| stellar | SAFO-USD | CDGSC6BA4TCAOVSFQCUEHDMOIIHYYVNYBT6YEARS4MX3ITAHUINVGQHX | 129232029.20863 | ok | ledger 65981419; ledger 65981419 |
+| ethereum | SAFO-GBP | 0xc273986a91e4bfc543610a5cb5860b7cfefb6cc0 | 32224.90175 | ok | finalized block 26624036; finalized block 26624036 |
+| polygon | SAFO-GBP | 0x4fe515c67eeeadb3282780325f09bb7c244fe774 | 2604966.46127 | ok | finalized block 98995278; finalized block 98995278 |
+| arbitrum | SAFO-GBP | 0xbe023308ac2ef7e1c3799f4e6a3003ee6d342635 | 1259593.31208 | ok | finalized block 533053065; finalized block 533053065 |
+| starknet | SAFO-GBP | 0x06e8a99926ff6d56f4cb93c37b63286d736cd1f81740d53f88b4875b4cbe7f49 | 10101.85769 | ok | block 19460356; block 19460356 |
+| base | SAFO-GBP | 0x2f6c0e5e06b43512706a9cdf66cd21f723fe0ec3 | 108300.92457 | ok | finalized block 70035023; finalized block 70035023 |
+| etherlink | SAFO-GBP | 0xfe20ebe3881491b2e158b9d10cb95bcfa652262d | 0.00000 | ok | finalized block 60359766; finalized block 60359766 |
+| stellar | SAFO-GBP | CAGYRRKPFSWKM6SJOE4QAAVYMOSHMDS5WOQ4T5A2E6XNCU7LZZKUNQKP | 26297593.01866 | ok | ledger 65981432; ledger 65981432 |
+| ethereum | SAFO-CHF | 0x18b5c15e5196a38a162b1787875295b76e4313fb | 5009943.37553 | ok | finalized block 26624036; finalized block 26624036 |
+| polygon | SAFO-CHF | 0x9de2b2dcdcf43540e47143f28484b6d15118f089 | 2386.52043 | ok | finalized block 98995320; finalized block 98995320 |
+| arbitrum | SAFO-CHF | 0x97e7962bcd091e7ecfb583fc96289b1e1553ac6e | 8459.30038 | ok | finalized block 533053065; finalized block 533053065 |
+| starknet | SAFO-CHF | 0x06723dcb428eddb160c5adfc2d0a5e5adc184bf6a7298780c3cbf3fa764f709b | 0.00000 | ok | block 19460392; block 19460392 |
+| base | SAFO-CHF | 0xd9aa2300e126869182dfb6ecf54984e4c687f36b | 0.00000 | ok | finalized block 70035023; finalized block 70035023 |
+| etherlink | SAFO-CHF | 0xef53e7d17822b641c6481837238a64a688709301 | 0.00000 | ok | finalized block 60359809; finalized block 60359809 |
+| stellar | SAFO-CHF | CAJD2IBSP7VO2VYJQUYJSOGPJINTUYV7MQITINXVPTIH3CCLCUENNMW4 | 5109041.84144 | ok | ledger 65981444; ledger 65981444 |
+| arbitrum | SAFO-EUR-D | 0x72f9e2dfa5eed8a6f1bf4fe1edea896849ff1e9a | 182579765.54748 | ok | finalized block 533053065; finalized block 533053065 |
+| arbitrum | SAFO-USD-D | 0xd7d3e185ff6fb01e984a5379d8e4af616c4aa31e | 3109568.81937 | ok | finalized block 533053065; finalized block 533053065 |
+
+Note: Issued by Spiko, a French SICAV (EU UCITS). Its prospectus names these contracts as the shareholder register of each share class
