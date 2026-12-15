@@ -1,0 +1,191 @@
+{
+ "fund": "BUIDL",
+ "taken": "2026-12-15T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "BUIDL",
+   "address": "0x7712c34205737192402172409a8f7ccef8aa2aec",
+   "supply": "160520202.067549",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26638341",
+     "supply": "160520202.067549"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26638341",
+     "supply": "160520202.067549"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "BUIDL-I",
+   "address": "0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041",
+   "supply": "1024213974.875100",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26638341",
+     "supply": "1024213974.875100"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26638341",
+     "supply": "1024213974.875100"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "BUIDL",
+   "address": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "supply": "365740105.35",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 481957361",
+     "supply": "365740105.35"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 481957364",
+     "supply": "365740105.35"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "BUIDL",
+   "address": "0x53fc82f14f009009b440a706e31c9021e1196a2f",
+   "supply": "319400166.260000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "finalized block 103212214",
+     "supply": "319400166.260000"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "finalized block 103212214",
+     "supply": "319400166.260000"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "BUIDL",
+   "address": "0x2d5bdc96d9c8aabbdb38c9a27398513e7e5ef84f",
+   "supply": "270939515.445000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "finalized block 139561857",
+     "supply": "270939515.445000"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "finalized block 139561857",
+     "supply": "270939515.445000"
+    }
+   ]
+  },
+  {
+   "chain": "aptos",
+   "class": "BUIDL",
+   "address": "0x50038be55be5b964cfa32cf128b5cf05f123959f286b4cc02b86cafd48945f89",
+   "supply": "59657900.250000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "fullnode.mainnet.aptoslabs.com",
+     "as_of": "ledger version 8519995165",
+     "supply": "59657900.250000"
+    },
+    {
+     "provider": "aptos-rest.publicnode.com",
+     "as_of": "ledger version 8519995165",
+     "supply": "59657900.250000"
+    }
+   ]
+  },
+  {
+   "chain": "optimism",
+   "class": "BUIDL",
+   "address": "0xa1cdab15bba75a80df4089cafba013e376957cf5",
+   "supply": "26665382.770000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.optimism.io",
+     "as_of": "finalized block 160885249",
+     "supply": "26665382.770000"
+    },
+    {
+     "provider": "optimism.drpc.org",
+     "as_of": "finalized block 160885249",
+     "supply": "26665382.770000"
+    }
+   ]
+  },
+  {
+   "chain": "tempo",
+   "class": "BUIDL",
+   "address": "0xb5ff12bd8010baef823d1bfa2ce6bdc0109cbb24",
+   "supply": "17237624.930000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.tempo.xyz",
+     "as_of": "finalized block 54026331",
+     "supply": "17237624.930000"
+    },
+    {
+     "provider": "tempo.drpc.org",
+     "as_of": "finalized block 54026331",
+     "supply": "17237624.930000"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "BUIDL",
+   "address": "0xa6525ae43edcd03dc08e775774dcabd3bb925872",
+   "supply": "12673187.600000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 533651195",
+     "supply": "12673187.600000"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 533651195",
+     "supply": "12673187.600000"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "BUIDL",
+   "address": "0x2893ef551b6dd69f661ac00f11d93e5dc5dc0e99",
+   "supply": "8928632.960000",
+   "status": "single provider",
+   "reads": [
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 99109914",
+     "supply": "8928632.960000"
+    }
+   ]
+  }
+ ]
+}
