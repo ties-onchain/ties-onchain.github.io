@@ -2,7 +2,7 @@
 
 > Independent nightly on-chain supply readings for 13 tokenized funds from 6 issuers, across 23 chains and 120 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-17T21:30Z. Site: https://tiesonchain.com
+Latest read: 2026-12-18T21:30Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -14,19 +14,19 @@ Latest read: 2026-12-17T21:30Z. Site: https://tiesonchain.com
 - [Feed](https://tiesonchain.com/feed.xml), [sitemap](https://tiesonchain.com/sitemap.xml), [robots](https://tiesonchain.com/robots.txt), [source code](https://github.com/ties-onchain/ties-model).
 
 ## Funds
-- [BlackRock BUIDL](https://tiesonchain.com/f/buidl.html): BlackRock USD Institutional Digital Liquidity Fund. Issuer: BlackRock, via Securitize. 10 contracts on 9 chains. Latest read 2026-12-17T21:30Z.
-- [Franklin BENJI](https://tiesonchain.com/f/benji.html): Franklin OnChain U.S. Government Money Fund. Issuer: Franklin Templeton. 8 contracts on 8 chains. Latest read 2026-12-17T21:30Z.
-- [Spiko EUTBL](https://tiesonchain.com/f/eutbl.html): Spiko EU T-Bills Money Market Fund. Issuer: Spiko. 7 contracts on 7 chains. Latest read 2026-12-17T21:30Z.
-- [Ondo USDY](https://tiesonchain.com/f/usdy.html): Ondo US Dollar Yield. Issuer: Ondo Finance. 12 contracts on 12 chains. Latest read 2026-12-17T21:30Z.
-- [Circle USYC](https://tiesonchain.com/f/usyc.html): Circle US Yield Coin. Issuer: Circle. 5 contracts on 5 chains. Latest read 2026-12-17T21:30Z.
-- [Ondo OUSG](https://tiesonchain.com/f/ousg.html): Ondo Short-Term U.S. Government Bond Fund. Issuer: Ondo Finance. 4 contracts on 4 chains. Latest read 2026-12-17T21:30Z.
-- [Janus Henderson JTRSY](https://tiesonchain.com/f/jtrsy.html): Janus Henderson Anemoy Treasury Fund. Issuer: Janus Henderson, via Centrifuge. 10 contracts on 10 chains. Latest read 2026-12-17T21:30Z.
-- [Franklin gBENJI](https://tiesonchain.com/f/gbenji.html): Franklin OnChain U.S. Government Money Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-17T21:30Z.
-- [Franklin sgBENJI](https://tiesonchain.com/f/sgbenji.html): Franklin OnChain U.S. Dollar Short-Term Money Market Fund. Issuer: Franklin Templeton. 2 contracts on 2 chains. Latest read 2026-12-17T21:30Z.
-- [Franklin eBENJI](https://tiesonchain.com/f/ebenji.html): Franklin OnChain Euro Liquidity Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-17T21:30Z.
-- [Spiko USTBL](https://tiesonchain.com/f/ustbl.html): Spiko US T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-17T21:30Z.
-- [Spiko UKTBL](https://tiesonchain.com/f/uktbl.html): Spiko UK T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-17T21:30Z.
-- [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 30 contracts on 7 chains. Latest read 2026-12-17T21:30Z.
+- [BlackRock BUIDL](https://tiesonchain.com/f/buidl.html): BlackRock USD Institutional Digital Liquidity Fund. Issuer: BlackRock, via Securitize. 10 contracts on 9 chains. Latest read 2026-12-18T21:30Z.
+- [Franklin BENJI](https://tiesonchain.com/f/benji.html): Franklin OnChain U.S. Government Money Fund. Issuer: Franklin Templeton. 8 contracts on 8 chains. Latest read 2026-12-18T21:30Z.
+- [Spiko EUTBL](https://tiesonchain.com/f/eutbl.html): Spiko EU T-Bills Money Market Fund. Issuer: Spiko. 7 contracts on 7 chains. Latest read 2026-12-18T21:30Z.
+- [Ondo USDY](https://tiesonchain.com/f/usdy.html): Ondo US Dollar Yield. Issuer: Ondo Finance. 12 contracts on 12 chains. Latest read 2026-12-18T21:30Z.
+- [Circle USYC](https://tiesonchain.com/f/usyc.html): Circle US Yield Coin. Issuer: Circle. 5 contracts on 5 chains. Latest read 2026-12-18T21:30Z.
+- [Ondo OUSG](https://tiesonchain.com/f/ousg.html): Ondo Short-Term U.S. Government Bond Fund. Issuer: Ondo Finance. 4 contracts on 4 chains. Latest read 2026-12-18T21:30Z.
+- [Janus Henderson JTRSY](https://tiesonchain.com/f/jtrsy.html): Janus Henderson Anemoy Treasury Fund. Issuer: Janus Henderson, via Centrifuge. 10 contracts on 10 chains. Latest read 2026-12-18T21:30Z.
+- [Franklin gBENJI](https://tiesonchain.com/f/gbenji.html): Franklin OnChain U.S. Government Money Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-18T21:30Z.
+- [Franklin sgBENJI](https://tiesonchain.com/f/sgbenji.html): Franklin OnChain U.S. Dollar Short-Term Money Market Fund. Issuer: Franklin Templeton. 2 contracts on 2 chains. Latest read 2026-12-18T21:30Z.
+- [Franklin eBENJI](https://tiesonchain.com/f/ebenji.html): Franklin OnChain Euro Liquidity Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts on 1 chain. Latest read 2026-12-18T21:30Z.
+- [Spiko USTBL](https://tiesonchain.com/f/ustbl.html): Spiko US T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-18T21:30Z.
+- [Spiko UKTBL](https://tiesonchain.com/f/uktbl.html): Spiko UK T-Bills Money Market Fund. Issuer: Spiko. 14 contracts on 7 chains. Latest read 2026-12-18T21:30Z.
+- [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 30 contracts on 7 chains. Latest read 2026-12-18T21:30Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
