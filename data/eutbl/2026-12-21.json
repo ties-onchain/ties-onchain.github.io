@@ -1,0 +1,139 @@
+{
+ "fund": "EUTBL",
+ "taken": "2026-12-21T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "EUTBL",
+   "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
+   "supply": "23397214.11722",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26681394",
+     "supply": "23397214.11722"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26681394",
+     "supply": "23397214.11722"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "EUTBL",
+   "address": "0xcbeb19549054cc0a6257a77736fc78c367216ce7",
+   "supply": "170561066.88730",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 535474475",
+     "supply": "170561066.88730"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 535474475",
+     "supply": "170561066.88730"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "EUTBL",
+   "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
+   "supply": "808406.21653",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 73487108",
+     "supply": "808406.21653"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 73487108",
+     "supply": "808406.21653"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "EUTBL",
+   "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
+   "supply": "2168615.44690",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon.publicnode.com",
+     "as_of": "finalized block 99455537",
+     "supply": "2168615.44690"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 99455537",
+     "supply": "2168615.44690"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "EUTBL",
+   "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
+   "supply": "1206741.79688",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "finalized block 60981610",
+     "supply": "1206741.79688"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "finalized block 60981610",
+     "supply": "1206741.79688"
+    }
+   ]
+  },
+  {
+   "chain": "starknet",
+   "class": "EUTBL",
+   "address": "0x04f5e0de717daa6aa8de63b1bf2e8d7823ec5b21a88461b1519d9dbc956fb7f2",
+   "supply": "75033.65977",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "starknet-rpc.publicnode.com",
+     "as_of": "block 19870914",
+     "supply": "75033.65977"
+    },
+    {
+     "provider": "api.zan.top",
+     "as_of": "block 19870914",
+     "supply": "75033.65977"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "EUTBL",
+   "address": "CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF",
+   "supply": "213284219.68934",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
+     "as_of": "ledger 66119490",
+     "supply": "213284219.68934"
+    },
+    {
+     "provider": "rpc.lightsail.network",
+     "as_of": "ledger 66119490",
+     "supply": "213284219.68934"
+    }
+   ]
+  }
+ ]
+}
