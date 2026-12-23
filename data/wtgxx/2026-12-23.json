@@ -1,0 +1,158 @@
+{
+ "fund": "WTGXX",
+ "taken": "2026-12-23T01:47Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "WTGXX",
+   "address": "0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179",
+   "supply": "676389034.735982684274778529",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26689848",
+     "supply": "676389034.735982684274778529"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26689848",
+     "supply": "676389034.735982684274778529"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "WTGXX",
+   "address": "0xfeb26f0943c3885b2cb85a9f933975356c81c33d",
+   "supply": "13468995.297090870553881051",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "finalized block 535837887",
+     "supply": "13468995.297090870553881051"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "finalized block 535837887",
+     "supply": "13468995.297090870553881051"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "WTGXX",
+   "address": "Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm",
+   "supply": "11765134.726825716",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 484821368",
+     "supply": "11765134.726825716"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 484821369",
+     "supply": "11765134.726825716"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "WTGXX",
+   "address": "WTGX-GDMBNMFJ3TRFLASJ6UGETFME3PJPNKPU24C7KFDBEBPQFG2CI6UC3JG6",
+   "supply": "1453708.0944381",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "horizon.stellar.org",
+     "as_of": "ledger 66139827",
+     "supply": "1453708.0944381"
+    },
+    {
+     "provider": "horizon.stellar.lobstr.co",
+     "as_of": "ledger 66139827",
+     "supply": "1453708.0944381"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "WTGXX",
+   "address": "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d",
+   "supply": "767632.926059755905235501",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.avax.network",
+     "as_of": "finalized block 103851070",
+     "supply": "767632.926059755905235501"
+    },
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "finalized block 103851070",
+     "supply": "767632.926059755905235501"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "WTGXX",
+   "address": "0x5096b85Ed11798fDdCB8b5CB27C399c04689c435",
+   "supply": "154334.941415497279836777",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "finalized block 73996039",
+     "supply": "154334.941415497279836777"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "finalized block 73996039",
+     "supply": "154334.941415497279836777"
+    }
+   ]
+  },
+  {
+   "chain": "plume",
+   "class": "WTGXX",
+   "address": "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a",
+   "supply": "1.082345885351999229",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.plume.org",
+     "as_of": "finalized block 114119229",
+     "supply": "1.082345885351999229"
+    },
+    {
+     "provider": "plume.drpc.org",
+     "as_of": "finalized block 114119229",
+     "supply": "1.082345885351999229"
+    }
+   ]
+  },
+  {
+   "chain": "optimism",
+   "class": "WTGXX",
+   "address": "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d",
+   "supply": "1.001452238000000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.optimism.io",
+     "as_of": "finalized block 161195324",
+     "supply": "1.001452238000000000"
+    },
+    {
+     "provider": "optimism.drpc.org",
+     "as_of": "finalized block 161195324",
+     "supply": "1.001452238000000000"
+    }
+   ]
+  }
+ ]
+}

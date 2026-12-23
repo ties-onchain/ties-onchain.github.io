@@ -173,6 +173,7 @@ thead th { font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; padding-b
 tbody tr { transition: background-color 150ms ease; }
 @media (hover: hover) and (pointer: fine) { tbody tr:hover { background: var(--wash); } }
 .num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.unit.num { white-space: normal; }  /* four currencies on one line pushed the page past a phone's edge */
 td.num { font-weight: 600; }
 .summary th[scope="row"] { font-weight: 600; }
 
@@ -325,15 +326,24 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-22T21:30:00+00:00" data-read="2026-12-22T21:30:00+00:00">22 Dec 2026, 21:30 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-23T01:55:00+00:00" data-read="2026-12-23T01:55:00+00:00">23 Dec 2026, 01:55 UTC</time></p></header>
   <section class="intro" aria-labelledby="q">
     <h1 id="q">Findings</h1>
-    <p class="lede">What the nightly reads turned up, newest first. Each one is checked against the chain and, where there is one, the official record before it goes here, with links to the transactions or filings behind it.</p>
+    <p class="lede">What the nightly reads turned up, newest first. Each one is checked against the chain and, where there is one, the official record before it goes here, with links to the transactions or filings behind it. Free to quote with a link to the finding.</p>
   </section>
   
   <section class="findings" aria-labelledby="latest-h">
     <div class="sec-head"><h2 id="latest-h">Findings</h2></div>
-    <article class="finding" id="jtrsy-allowlist">
+    <article class="finding" id="ustb-book-entry">
+      <div class="f-text">
+        <p class="when">2026-12-23 · <a href="f/ustb.html">USTB</a> · verified</p>
+        <h3>One in four of CoinGecko&#x27;s USTB is on no chain</h3>
+        <p>CoinGecko&#x27;s supply for Superstate&#x27;s USTB is 65,610,084.58. Ethereum, Plume and Solana together hold 48,596,821.74. The other 17.01M match, to within a token, the 17,013,262.74 book-entry shares Superstate lists on its own page (21 Dec): shares of the same fund, kept in a register instead of a wallet.</p>
+        <p class="why"><strong>Why it matters.</strong> The fund really is that large, the token supply is not. Shares in a register cannot be sent, lent or posted as collateral on a chain, so anyone sizing the USTB market from CoinGecko&#x27;s number starts 35% too high.</p>
+        <p class="links"><a href="https://superstate.com/assets/ustb" rel="noopener">USTB at Superstate</a> · <a href="https://www.coingecko.com/en/coins/superstate-short-duration-us-government-securities-fund-ustb" rel="noopener">CoinGecko USTB</a></p>
+      </div>
+      
+    </article><article class="finding" id="jtrsy-allowlist">
       <div class="f-text">
         <p class="when">2026-12-01 · <a href="f/jtrsy.html">JTRSY</a> · verified</p>
         <h3>JTRSY only moves to issuer-approved addresses; deJTRSY moves to anyone</h3>
@@ -346,8 +356,8 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <div class="f-text">
         <p class="when">2026-11-26 · <a href="f/jtrsy.html">JTRSY</a> · verified</p>
         <h3>CoinGecko&#x27;s JTRSY supply is the Ethereum part alone, and Pharos is not listed</h3>
-        <p>CoinGecko lists JTRSY on five chains: Ethereum, Base, Plume, Monad and Avalanche. Its total supply, 21,309,266.13 on the 30 Nov read, equals the Ethereum contract to the hundredth: 58% of the 36.98M tokens on the chains. Pharos holds 2,220,918.06 JTRSY (6%) and is not on CoinGecko&#x27;s list, nor are BNB Chain and Stellar.</p>
-        <p class="why"><strong>Why it matters.</strong> Same pattern as BENJI: listed chains are not added up, and newer chains are not listed at all. The number most dashboards quote is a little over half the fund.</p>
+        <p>CoinGecko lists JTRSY on five chains: Ethereum, Base, Plume, Monad and Avalanche. Its total supply, 14,024,799.64 on 22 Dec, equals the Ethereum contract to the hundredth: 50% of the 27.86M tokens on the chains. Stellar (16%), Pharos (3%) and BNB Chain (2%) are not on its list. First seen on 26 Nov, when Ethereum was 58%.</p>
+        <p class="why"><strong>Why it matters.</strong> Same pattern as BENJI: listed chains are not added up, and newer chains are not listed at all. The number most dashboards quote is about half the fund.</p>
         <p class="links"><a href="https://www.coingecko.com/en/coins/janus-henderson-anemoy-treasury-fund" rel="noopener">CoinGecko JTRSY</a></p>
       </div>
       
@@ -355,16 +365,16 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <div class="f-text">
         <p class="when">2026-11-25 · <a href="f/benji.html">BENJI</a> · verified</p>
         <h3>CoinGecko lists BENJI&#x27;s Stellar contract, then leaves it out of the total</h3>
-        <p>CoinGecko&#x27;s BENJI page lists eight contracts, Stellar and Aptos included. Its total supply, 67,365,884.49 on the 30 Nov read, is the other six chains added up, to the hundredth of a token. Stellar holds 1.30B of the 1.38B tokens on the chains (94%). Its circulating supply field is empty.</p>
-        <p class="why"><strong>Why it matters.</strong> So these are not chains CoinGecko failed to find: the contracts are listed and the supply setting skips them. Anyone who pulls BENJI&#x27;s supply from CoinGecko into a dashboard, a risk model or a collateral screen sees about 5% of the fund.</p>
+        <p>CoinGecko&#x27;s BENJI page lists eight contracts, Stellar included. Its total supply was 67,528,656.95 on 22 Dec, about 6% of the fund: the chains outside Stellar and Aptos added up. Stellar holds 1.05B of the 1.13B tokens (93%). The address it lists for Aptos is not the live token. Its circulating supply field says 0. First seen on 25 Nov, same pattern since.</p>
+        <p class="why"><strong>Why it matters.</strong> So these are not chains CoinGecko failed to find: the contracts are listed and the supply setting skips them. Anyone who pulls BENJI&#x27;s supply from CoinGecko into a dashboard, a risk model or a collateral screen sees about 6% of the fund.</p>
         <p class="links"><a href="https://www.coingecko.com/en/coins/franklin-templeton-benji" rel="noopener">CoinGecko BENJI</a></p>
       </div>
       
     </article><article class="finding" id="benji-same-keys">
       <div class="f-text">
         <p class="when">2026-11-24 · <a href="f/benji.html">BENJI</a> · verified</p>
-        <h3>About 89% of BENJI sits in ten Stellar accounts signed by the same keys</h3>
-        <p>BENJI on Stellar has 1,018 accounts with a balance. The ten largest hold 1.22B tokens: 94% of the Stellar supply and about 89% of the whole fund. All ten are signed by the same 14 keys with the same thresholds, and none can sign for itself (master key weight 0). Re-read on 1 Dec.</p>
+        <h3>Ten Stellar accounts signed by the same keys hold about 86% of BENJI</h3>
+        <p>On 23 Dec, 1,020 Stellar accounts held BENJI. The ten largest hold 967.9M tokens: 93% of the Stellar supply and 86% of the whole fund. On 1 Dec it was 1.22B and 89%. All ten are signed by the same 14 keys with the same thresholds, and none can sign for itself (master key weight 0).</p>
         <p class="why"><strong>Why it matters.</strong> A thousand holders on an explorer says little about who holds the fund: in supply terms, most of BENJI moves when one set of keys signs. Who holds those keys is not public, so ties does not say.</p>
         <p class="links"><a href="https://horizon.stellar.org/accounts?asset=BENJI:GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5&amp;limit=200" rel="noopener">BENJI holders on Stellar (Horizon)</a> · <a href="https://stellar.expert/explorer/public/asset/BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5" rel="noopener">BENJI on Stellar Expert</a></p>
       </div>
@@ -382,7 +392,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <div class="f-text">
         <p class="when">2026-11-06 · <a href="f/benji.html">BENJI</a> · verified</p>
         <h3>BENJI on-chain matches its SEC filing to within 0.05%</h3>
-        <p>Shares outstanding reported to the SEC (N-MFP3): 667,967,346.67 on 30 Sep and 833,590,155.07 on 31 Oct. Tokens on-chain at the same dates, rebuilt from chain history across 8 chains: about 0.04% and 0.03%. Both dates are rebuilt after the fact and Solana (about 0.04% of the fund) comes from a later read, so the honest claim is within 0.05%. The token register and the fund&#x27;s official figure agree.</p>
+        <p>Shares outstanding reported to the SEC (N-MFP3): 667,967,346.67 on 30 Sep and 833,590,155.07 on 31 Oct. Tokens on-chain at the same dates, rebuilt from chain history across 8 chains: about 0.03% more on both dates. Both dates are rebuilt after the fact and Solana (about 0.04% of the fund) comes from a later read, so the honest claim is within 0.05%. The token register and the fund&#x27;s official figure agree.</p>
         
         <p class="links"><a href="https://www.sec.gov/Archives/edgar/data/1786958/000207169126025490/primary_doc.xml" rel="noopener">N-MFP3, 31 Oct 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/1786958/000207169126023634/primary_doc.xml" rel="noopener">N-MFP3, 30 Sep 2026</a></p>
       </div>

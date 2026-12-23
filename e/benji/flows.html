@@ -173,6 +173,7 @@ thead th { font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; padding-b
 tbody tr { transition: background-color 150ms ease; }
 @media (hover: hover) and (pointer: fine) { tbody tr:hover { background: var(--wash); } }
 .num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.unit.num { white-space: normal; }  /* four currencies on one line pushed the page past a phone's edge */
 td.num { font-weight: 600; }
 .summary th[scope="row"] { font-weight: 600; }
 
