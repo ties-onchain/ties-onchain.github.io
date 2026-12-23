@@ -50,6 +50,9 @@
   "data/benji/2026-12-21.json",
   "data/benji/2026-12-22.json"
  ],
+ "BRSRV": [
+  "data/brsrv/2026-12-23.json"
+ ],
  "BUIDL": [
   "data/buidl/2026-11-04.json",
   "data/buidl/2026-11-05.json",
@@ -208,6 +211,9 @@
   "data/gbenji/2026-12-20.json",
   "data/gbenji/2026-12-21.json",
   "data/gbenji/2026-12-22.json"
+ ],
+ "JLTXX": [
+  "data/jltxx/2026-12-23.json"
  ],
  "JTRSY": [
   "data/jtrsy/2026-11-20.json",

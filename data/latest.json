@@ -92,6 +92,44 @@
    }
   ]
  },
+ "BRSRV": {
+  "taken": "2026-12-23T02:12Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "BRSRV",
+    "address": "0x3078bcf707e457d3af2f938a2a478bbeea50a942",
+    "supply": "50723075.250000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26689974",
+     "finalized block 26689974"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "BRSRV",
+    "address": "9rX4yuAirQkm5JC26v3oSfGencsxwjB8kkmgf2dwWe9N",
+    "supply": "333023687.52",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484827919",
+     "finalized slot 484827920"
+    ]
+   },
+   {
+    "chain": "tempo",
+    "class": "BRSRV",
+    "address": "0xe36e2e79beb1b7f618201eead6106a7d737695e3",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 55186423",
+     "finalized block 55186423"
+    ]
+   }
+  ]
+ },
  "BUIDL": {
   "taken": "2026-12-23T01:46Z",
   "rows": [
@@ -361,6 +399,33 @@
     "as_of": [
      "ledger 66136809",
      "ledger 66136810"
+    ]
+   }
+  ]
+ },
+ "JLTXX": {
+  "taken": "2026-12-23T02:12Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "JLTXX",
+    "address": "0x09864f52b035ae22ee739dfa5c748fa080d07bd8",
+    "supply": "29605443.63",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26689974",
+     "finalized block 26689974"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "JLTXX",
+    "address": "J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+    "supply": "579026613.6",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484828211",
+     "finalized slot 484828212"
     ]
    }
   ]

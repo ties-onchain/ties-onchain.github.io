@@ -10,5 +10,22 @@
    "approx": true,
    "how": "Rebuilt after the fact: Stellar by replaying issuer operations, EVM chains and Aptos read at their last block of the day, Solana from a later read."
   }
+ },
+ "BRSRV": {
+  "2026-09-30": {
+   "onchain": "50283481.56",
+   "approx": false,
+   "how": "Read after the fact at the last Ethereum block of the day (UTC). Nothing was issued on Solana or Tempo before 17 December 2026."
+  },
+  "2026-10-31": {
+   "onchain": "50438718.53",
+   "approx": false,
+   "how": "Read after the fact at the last Ethereum block of the day (UTC). Nothing was issued on Solana or Tempo before 17 December 2026."
+  },
+  "2026-11-30": {
+   "onchain": "50602921.35",
+   "approx": false,
+   "how": "Read after the fact at the last Ethereum block of the day (UTC). Nothing was issued on Solana or Tempo before 17 December 2026."
+  }
  }
 }

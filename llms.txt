@@ -1,8 +1,8 @@
 # ties
 
-> Independent nightly on-chain supply readings for 15 tokenized funds from 8 issuers, across 24 chains and 139 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 17 tokenized funds from 9 issuers, across 24 chains and 144 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-23T01:55Z. Site: https://tiesonchain.com
+Latest read: 2026-12-23T02:12Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -29,6 +29,8 @@ Latest read: 2026-12-23T01:55Z. Site: https://tiesonchain.com
 - [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 34 contracts, on 8 chains. Latest read 2026-12-23T01:47Z.
 - [WisdomTree WTGXX](https://tiesonchain.com/f/wtgxx.html): WisdomTree Treasury Money Market Digital Fund. Issuer: WisdomTree. 8 contracts, on 8 chains. Latest read 2026-12-23T01:47Z.
 - [Superstate USTB](https://tiesonchain.com/f/ustb.html): Invesco Short Duration US Government Securities Fund. Issuer: Superstate. 3 contracts, on 3 chains. Latest read 2026-12-23T01:49Z.
+- [BlackRock BRSRV](https://tiesonchain.com/f/brsrv.html): BlackRock Daily Reinvestment Stablecoin Reserve Vehicle. Issuer: BlackRock. 3 contracts, on 2 chains · 3 monitored. Latest read 2026-12-23T02:12Z.
+- [JPMorgan JLTXX](https://tiesonchain.com/f/jltxx.html): JPMorgan OnChain Liquidity-Token Money Market Fund. Issuer: JPMorgan. 2 contracts, on 2 chains. Latest read 2026-12-23T02:12Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.

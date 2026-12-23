@@ -1,13 +1,13 @@
 # ties (full)
 
-> Independent nightly on-chain supply readings for 15 tokenized funds from 8 issuers, across 24 chains and 139 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 17 tokenized funds from 9 issuers, across 24 chains and 144 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
 ## Summary
-- Funds: 15
-- Issuers: 8 (BlackRock, via Securitize; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson, via Centrifuge; WisdomTree; Superstate)
+- Funds: 17
+- Issuers: 9 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan)
 - Chains: 24 (adi, aptos, arbitrum, avalanche, base, bsc, celo, ethereum, etherlink, mantle, monad, near, noble, optimism, pharos, plume, polygon, sei, solana, starknet, stellar, sui, tempo, xrpl)
-- Contracts: 139
-- Latest read: 2026-12-23T01:55Z (UTC)
+- Contracts: 144
+- Latest read: 2026-12-23T02:12Z (UTC)
 - Site: https://tiesonchain.com
 - Contact: hello@tiesonchain.com
 
@@ -392,3 +392,36 @@ Note: Issued by WisdomTree. Its contracts still carry the fund's former name, Wi
 | solana | USTB | CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2 | 58289.064185 | ok | finalized slot 484821924; finalized slot 484821925 |
 
 Note: Issued by Superstate. Part of the fund is held as book-entry shares that are on no chain, so the tokens are not the whole fund. Not the same as Spiko USTBL
+
+### BlackRock BRSRV (BRSRV)
+- Page: https://tiesonchain.com/f/brsrv.html
+- Full name: BlackRock Daily Reinvestment Stablecoin Reserve Vehicle
+- Issuer: BlackRock
+- Latest read: 2026-12-23T02:12Z (UTC)
+- Contracts: 3 on 3 chains (ethereum, solana, tempo)
+- Daily archive: https://tiesonchain.com/data/brsrv/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | BRSRV | 0x3078bcf707e457d3af2f938a2a478bbeea50a942 | 50723075.250000 | ok | finalized block 26689974; finalized block 26689974 |
+| solana | BRSRV | 9rX4yuAirQkm5JC26v3oSfGencsxwjB8kkmgf2dwWe9N | 333023687.52 | ok | finalized slot 484827919; finalized slot 484827920 |
+| tempo | BRSRV | 0xe36e2e79beb1b7f618201eead6106a7d737695e3 | 0.000000 | ok | finalized block 55186423; finalized block 55186423 |
+
+Note: A series of BlackRock Funds, registered with the SEC, made for companies that hold the reserves of a stablecoin
+
+### JPMorgan JLTXX (JLTXX)
+- Page: https://tiesonchain.com/f/jltxx.html
+- Full name: JPMorgan OnChain Liquidity-Token Money Market Fund
+- Issuer: JPMorgan
+- Latest read: 2026-12-23T02:12Z (UTC)
+- Contracts: 2 on 2 chains (ethereum, solana)
+- Daily archive: https://tiesonchain.com/data/jltxx/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | JLTXX | 0x09864f52b035ae22ee739dfa5c748fa080d07bd8 | 29605443.63 | ok | finalized block 26689974; finalized block 26689974 |
+| solana | JLTXX | J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz | 579026613.6 | ok | finalized slot 484828211; finalized slot 484828212 |
+
+Note: A series of JPMorgan Trust IV, registered with the SEC
