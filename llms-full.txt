@@ -15,7 +15,7 @@
 - Latest snapshot: https://tiesonchain.com/data/latest.json. JSON object keyed by fund symbol. Each fund has taken (UTC timestamp) and rows; each row has chain, class, address, supply (decimal string in tokens), status and as_of (provider block or ledger references).
 - Daily archive index: https://tiesonchain.com/data/index.json. Per-day files follow https://tiesonchain.com/data/{fund}/{day}.json, where fund is the lowercase symbol and day is YYYY-MM-DD.
 - Daily pages: https://tiesonchain.com/f/{fund}.html for each fund; https://tiesonchain.com/method.html for method; https://tiesonchain.com/findings.html for findings; https://tiesonchain.com/e/{fund}/{day}.html for event days.
-- Year page: https://tiesonchain.com/2026/ with the same 20 funds month by month. Downloads: https://tiesonchain.com/2026/tokens.csv and https://tiesonchain.com/2026/tokens.json with fund, chain, class, date, tokens, price, price source, dollars, block and status.
+- Year page: https://tiesonchain.com/2026/ with the same funds month by month. Downloads: https://tiesonchain.com/2026/tokens.csv and https://tiesonchain.com/2026/tokens.json with fund, chain, class, date, tokens, price, price source, dollars, block and status.
 - Records: https://tiesonchain.com/data/bridges.json, https://tiesonchain.com/data/rebuilt.json, https://tiesonchain.com/data/changes.json.
 - Feed: https://tiesonchain.com/feed.xml. Sitemap: https://tiesonchain.com/sitemap.xml. Robots: https://tiesonchain.com/robots.txt. Source: https://github.com/ties-onchain/ties-model.
 
