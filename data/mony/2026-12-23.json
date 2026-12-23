@@ -1,23 +1,23 @@
 {
  "fund": "MONY",
- "taken": "2026-12-23T03:07Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
    "class": "MONY",
    "address": "0x6a7c6aa2b8b8a6a891de552bdeffa87c3f53bd46",
-   "supply": "53513131.6600",
+   "supply": "53519029.9800",
    "status": "ok",
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26690225",
-     "supply": "53513131.6600"
+     "as_of": "finalized block 26695802",
+     "supply": "53519029.9800"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26690225",
-     "supply": "53513131.6600"
+     "as_of": "finalized block 26695833",
+     "supply": "53519029.9800"
     }
    ]
   },
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 484843300",
+     "as_of": "finalized slot 485156131",
      "supply": "6"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 484843301",
+     "as_of": "finalized slot 485156132",
      "supply": "6"
     }
    ]

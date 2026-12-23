@@ -1,6 +1,6 @@
 {
  "fund": "TBILL",
- "taken": "2026-12-23T06:25Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26691208",
+     "as_of": "block 26695833",
      "supply": "16327013.189864"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26691208",
+     "as_of": "block 26695833",
      "supply": "16327013.189864"
     }
    ]
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "bsc-dataseed.bnbchain.org",
-     "as_of": "block 140976675",
+     "as_of": "block 141101256",
      "supply": "217941772.693685289576077342"
     },
     {
      "provider": "bsc-dataseed1.defibit.io",
-     "as_of": "block 140976675",
+     "as_of": "block 141101256",
      "supply": "217941772.693685289576077342"
     }
    ]
@@ -49,12 +49,12 @@
    "reads": [
     {
      "provider": "arb1.arbitrum.io",
-     "as_of": "block 535894947",
+     "as_of": "block 536096430",
      "supply": "0.000000"
     },
     {
      "provider": "arb-pokt.nodies.app",
-     "as_of": "block 535894947",
+     "as_of": "block 536096430",
      "supply": "0.000000"
     }
    ]
@@ -68,12 +68,12 @@
    "reads": [
     {
      "provider": "xrplcluster.com",
-     "as_of": "validated ledger 109178426",
+     "as_of": "validated ledger 109192860",
      "supply": "9890971.837514543"
     },
     {
      "provider": "s1.ripple.com:51234",
-     "as_of": "validated ledger 109178426",
+     "as_of": "validated ledger 109192860",
      "supply": "9890971.837514543"
     }
    ]

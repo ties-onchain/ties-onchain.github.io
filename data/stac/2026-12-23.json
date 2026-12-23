@@ -1,6 +1,6 @@
 {
  "fund": "STAC",
- "taken": "2026-12-23T03:06Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26690225",
+     "as_of": "block 26695833",
      "supply": "102224.381708"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26690225",
+     "as_of": "block 26695833",
      "supply": "102224.381708"
     }
    ]
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 484843033",
+     "as_of": "finalized slot 485157007",
      "supply": "205905.227108"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 484843033",
+     "as_of": "finalized slot 485157007",
      "supply": "205905.227108"
     }
    ]

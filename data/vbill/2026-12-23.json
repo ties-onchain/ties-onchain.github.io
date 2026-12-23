@@ -1,23 +1,23 @@
 {
  "fund": "VBILL",
- "taken": "2026-12-23T03:08Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
    "class": "VBILL",
    "address": "0x2255718832bc9fd3be1caf75084f4803da14ff01",
-   "supply": "33736216.169655",
+   "supply": "33739859.679655",
    "status": "ok",
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26690225",
-     "supply": "33736216.169655"
+     "as_of": "finalized block 26695802",
+     "supply": "33739859.679655"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26690225",
-     "supply": "33736216.169655"
+     "as_of": "finalized block 26695802",
+     "supply": "33739859.679655"
     }
    ]
   },
@@ -25,18 +25,18 @@
    "chain": "bsc",
    "class": "VBILL",
    "address": "0x14d72634328c4d03bba184a48081df65f1911279",
-   "supply": "21778259.810000",
+   "supply": "21780611.860000",
    "status": "ok",
    "reads": [
     {
      "provider": "bsc-dataseed.bnbchain.org",
-     "as_of": "finalized block 140950101",
-     "supply": "21778259.810000"
+     "as_of": "block 141100224",
+     "supply": "21780611.860000"
     },
     {
      "provider": "bsc-dataseed1.defibit.io",
-     "as_of": "finalized block 140950101",
-     "supply": "21778259.810000"
+     "as_of": "block 141100224",
+     "supply": "21780611.860000"
     }
    ]
   },
@@ -44,18 +44,18 @@
    "chain": "avalanche",
    "class": "VBILL",
    "address": "0x7f4546ef315efc65336187fe3765ea779ac90183",
-   "supply": "711833.190000",
+   "supply": "711910.070000",
    "status": "ok",
    "reads": [
     {
      "provider": "avalanche-c-chain-rpc.publicnode.com",
-     "as_of": "finalized block 103855975",
-     "supply": "711833.190000"
+     "as_of": "block 103921961",
+     "supply": "711910.070000"
     },
     {
      "provider": "api.avax.network",
-     "as_of": "finalized block 103855975",
-     "supply": "711833.190000"
+     "as_of": "block 103921961",
+     "supply": "711910.070000"
     }
    ]
   },
@@ -63,18 +63,18 @@
    "chain": "solana",
    "class": "VBILL",
    "address": "34mJztT9am2jybSukvjNqRjgJBZqHJsHnivArx1P4xy1",
-   "supply": "3292216.79",
+   "supply": "3292572.35",
    "status": "ok",
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 484843345",
-     "supply": "3292216.79"
+     "as_of": "finalized slot 485155852",
+     "supply": "3292572.35"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 484843346",
-     "supply": "3292216.79"
+     "as_of": "finalized slot 485155854",
+     "supply": "3292572.35"
     }
    ]
   }

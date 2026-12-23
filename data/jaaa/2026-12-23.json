@@ -1,6 +1,6 @@
 {
  "fund": "JAAA",
- "taken": "2026-12-23T03:08Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26690225",
+     "as_of": "finalized block 26695833",
      "supply": "334127525.681316"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26690225",
+     "as_of": "finalized block 26695833",
      "supply": "334127525.681316"
     }
    ]
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "avalanche-c-chain-rpc.publicnode.com",
-     "as_of": "finalized block 103855986",
+     "as_of": "block 103922127",
      "supply": "250000001.000000"
     },
     {
      "provider": "api.avax.network",
-     "as_of": "finalized block 103855986",
+     "as_of": "block 103922127",
      "supply": "250000001.000000"
     }
    ]
@@ -49,12 +49,12 @@
    "reads": [
     {
      "provider": "mainnet.base.org",
-     "as_of": "finalized block 74018924",
+     "as_of": "block 74358877",
      "supply": "28150986.663944"
     },
     {
      "provider": "base.drpc.org",
-     "as_of": "finalized block 74018924",
+     "as_of": "block 74358877",
      "supply": "28150986.663944"
     }
    ]
@@ -68,12 +68,12 @@
    "reads": [
     {
      "provider": "bsc-dataseed.bnbchain.org",
-     "as_of": "finalized block 140950139",
+     "as_of": "block 141100650",
      "supply": "711110.333997"
     },
     {
      "provider": "bsc-dataseed1.defibit.io",
-     "as_of": "finalized block 140950139",
+     "as_of": "block 141100650",
      "supply": "711110.333997"
     }
    ]
@@ -87,12 +87,12 @@
    "reads": [
     {
      "provider": "rpc.monad.xyz",
-     "as_of": "finalized block 133189187",
+     "as_of": "block 133413866",
      "supply": "483418.078659"
     },
     {
      "provider": "monad-mainnet.drpc.org",
-     "as_of": "finalized block 133189187",
+     "as_of": "block 133413866",
      "supply": "483418.078659"
     }
    ]
@@ -106,12 +106,12 @@
    "reads": [
     {
      "provider": "arb1.arbitrum.io",
-     "as_of": "finalized block 535854347",
+     "as_of": "block 536094664",
      "supply": "0.000000"
     },
     {
      "provider": "arb-pokt.nodies.app",
-     "as_of": "finalized block 535854347",
+     "as_of": "block 536094664",
      "supply": "0.000000"
     }
    ]
@@ -125,12 +125,12 @@
    "reads": [
     {
      "provider": "rpc.pharos.xyz",
-     "as_of": "finalized block 26324353",
+     "as_of": "block 26393584",
      "supply": "0.000000"
     },
     {
      "provider": "pharos.drpc.org",
-     "as_of": "finalized block 26324353",
+     "as_of": "block 26393584",
      "supply": "0.000000"
     }
    ]
@@ -144,12 +144,12 @@
    "reads": [
     {
      "provider": "rpc.xlayer.tech",
-     "as_of": "finalized block 79225094",
+     "as_of": "block 79292676",
      "supply": "0.000000"
     },
     {
      "provider": "xlayer.drpc.org",
-     "as_of": "finalized block 79225094",
+     "as_of": "block 79292676",
      "supply": "0.000000"
     }
    ]
@@ -163,12 +163,12 @@
    "reads": [
     {
      "provider": "rpc.mainnet.arc.io",
-     "as_of": "finalized block 37804342",
+     "as_of": "block 37939882",
      "supply": "0.000000"
     },
     {
      "provider": "rpc.drpc.mainnet.arc.io",
-     "as_of": "finalized block 37804342",
+     "as_of": "block 37939882",
      "supply": "0.000000"
     }
    ]

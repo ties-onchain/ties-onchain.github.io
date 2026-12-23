@@ -1,23 +1,23 @@
 {
  "fund": "EUTBL",
- "taken": "2026-12-23T01:54Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
    "class": "EUTBL",
    "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-   "supply": "23413911.20030",
+   "supply": "24915383.11198",
    "status": "ok",
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26689880",
-     "supply": "23413911.20030"
+     "as_of": "finalized block 26695709",
+     "supply": "24915383.11198"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26689880",
-     "supply": "23413911.20030"
+     "as_of": "finalized block 26695709",
+     "supply": "24915383.11198"
     }
    ]
   },
@@ -25,18 +25,18 @@
    "chain": "arbitrum",
    "class": "EUTBL",
    "address": "0xcbeb19549054cc0a6257a77736fc78c367216ce7",
-   "supply": "170512311.44036",
+   "supply": "169173004.22279",
    "status": "ok",
    "reads": [
     {
      "provider": "arb1.arbitrum.io",
-     "as_of": "finalized block 535839477",
-     "supply": "170512311.44036"
+     "as_of": "block 536089873",
+     "supply": "169173004.22279"
     },
     {
      "provider": "arb-pokt.nodies.app",
-     "as_of": "finalized block 535839477",
-     "supply": "170512311.44036"
+     "as_of": "block 536089873",
+     "supply": "169173004.22279"
     }
    ]
   },
@@ -44,18 +44,18 @@
    "chain": "base",
    "class": "EUTBL",
    "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-   "supply": "808406.21653",
+   "supply": "817527.69592",
    "status": "ok",
    "reads": [
     {
      "provider": "mainnet.base.org",
-     "as_of": "finalized block 73997922",
-     "supply": "808406.21653"
+     "as_of": "block 74351139",
+     "supply": "817527.69592"
     },
     {
      "provider": "base.drpc.org",
-     "as_of": "finalized block 73997922",
-     "supply": "808406.21653"
+     "as_of": "block 74351139",
+     "supply": "817527.69592"
     }
    ]
   },
@@ -63,18 +63,18 @@
    "chain": "polygon",
    "class": "EUTBL",
    "address": "0xa0769f7a8fc65e47de93797b4e21c073c117fc80",
-   "supply": "2168615.44690",
+   "supply": "3579060.62393",
    "status": "ok",
    "reads": [
     {
      "provider": "polygon.publicnode.com",
-     "as_of": "finalized block 99523581",
-     "supply": "2168615.44690"
+     "as_of": "block 99570738",
+     "supply": "3579060.62393"
     },
     {
      "provider": "polygon.drpc.org",
-     "as_of": "finalized block 99523581",
-     "supply": "2168615.44690"
+     "as_of": "block 99570738",
+     "supply": "3579060.62393"
     }
    ]
   },
@@ -87,12 +87,12 @@
    "reads": [
     {
      "provider": "node.mainnet.etherlink.com",
-     "as_of": "finalized block 61052221",
+     "as_of": "block 61123349",
      "supply": "737497.47732"
     },
     {
      "provider": "rpc.ankr.com",
-     "as_of": "finalized block 61052221",
+     "as_of": "block 61123349",
      "supply": "737497.47732"
     }
    ]
@@ -106,12 +106,12 @@
    "reads": [
     {
      "provider": "starknet-rpc.publicnode.com",
-     "as_of": "block 19931607",
+     "as_of": "block 19973543",
      "supply": "75033.65977"
     },
     {
      "provider": "api.zan.top",
-     "as_of": "block 19931607",
+     "as_of": "block 19973543",
      "supply": "75033.65977"
     }
    ]
@@ -120,18 +120,18 @@
    "chain": "stellar",
    "class": "EUTBL",
    "address": "CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF",
-   "supply": "213745254.51822",
+   "supply": "216678011.28071",
    "status": "ok",
    "reads": [
     {
      "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
-     "as_of": "ledger 66139899",
-     "supply": "213745254.51822"
+     "as_of": "ledger 66154045",
+     "supply": "216678011.28071"
     },
     {
      "provider": "rpc.lightsail.network",
-     "as_of": "ledger 66139899",
-     "supply": "213745254.51822"
+     "as_of": "ledger 66154045",
+     "supply": "216678011.28071"
     }
    ]
   },
@@ -144,12 +144,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 484823043",
+     "as_of": "finalized slot 485150128",
      "supply": "0"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 484823044",
+     "as_of": "finalized slot 485150129",
      "supply": "0"
     }
    ]

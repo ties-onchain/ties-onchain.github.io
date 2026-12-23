@@ -1,23 +1,23 @@
 {
  "fund": "mTBILL",
- "taken": "2026-12-23T06:29Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
    "class": "mTBILL",
    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
-   "supply": "46508049.537189492285130623",
+   "supply": "46601289.685810938961468818",
    "status": "ok",
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26691239",
-     "supply": "46508049.537189492285130623"
+     "as_of": "finalized block 26695833",
+     "supply": "46601289.685810938961468818"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26691239",
-     "supply": "46508049.537189492285130623"
+     "as_of": "finalized block 26695833",
+     "supply": "46601289.685810938961468818"
     }
    ]
   },
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "mainnet.base.org",
-     "as_of": "block 74080296",
+     "as_of": "block 74358877",
      "supply": "325020.566005658348228952"
     },
     {
      "provider": "base.drpc.org",
-     "as_of": "block 74080296",
+     "as_of": "block 74358877",
      "supply": "325020.566005658348228952"
     }
    ]
@@ -49,12 +49,12 @@
    "reads": [
     {
      "provider": "sapphire.oasis.io",
-     "as_of": "block 17211243",
+     "as_of": "block 17220866",
      "supply": "260.923297418700220897"
     },
     {
      "provider": "23294.rpc.thirdweb.com",
-     "as_of": "block 17211243",
+     "as_of": "block 17220866",
      "supply": "260.923297418700220897"
     }
    ]
@@ -68,12 +68,12 @@
    "reads": [
     {
      "provider": "rpc.plume.org",
-     "as_of": "block 114162062",
+     "as_of": "block 114302911",
      "supply": "374.191048666952165262"
     },
     {
      "provider": "plume.drpc.org",
-     "as_of": "block 114162062",
+     "as_of": "block 114302911",
      "supply": "374.191048666952165262"
     }
    ]
@@ -87,12 +87,12 @@
    "reads": [
     {
      "provider": "public-node.rsk.co",
-     "as_of": "block 9520280",
+     "as_of": "block 9522128",
      "supply": "0.034189115060274052"
     },
     {
      "provider": "rootstock.drpc.org",
-     "as_of": "block 9520280",
+     "as_of": "block 9522128",
      "supply": "0.034189115060274052"
     }
    ]
@@ -106,12 +106,12 @@
    "reads": [
     {
      "provider": "node.mainnet.etherlink.com",
-     "as_of": "block 61070500",
+     "as_of": "block 61124649",
      "supply": "1132680.959387848731781357"
     },
     {
      "provider": "rpc.ankr.com",
-     "as_of": "block 61070500",
+     "as_of": "block 61124649",
      "supply": "1132680.959387848731781357"
     }
    ]

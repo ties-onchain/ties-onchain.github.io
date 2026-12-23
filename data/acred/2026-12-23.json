@@ -1,6 +1,6 @@
 {
  "fund": "ACRED",
- "taken": "2026-12-23T03:06Z",
+ "taken": "2026-12-23T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "finalized block 26690225",
+     "as_of": "finalized block 26695833",
      "supply": "19547.477153"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "finalized block 26690225",
+     "as_of": "finalized block 26695833",
      "supply": "19547.477153"
     }
    ]
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "evm-rpc.sei-apis.com",
-     "as_of": "finalized block 250321899",
+     "as_of": "block 250466307",
      "supply": "14096.732653"
     },
     {
      "provider": "sei-evm-rpc.publicnode.com",
-     "as_of": "finalized block 250321899",
+     "as_of": "block 250466307",
      "supply": "14096.732653"
     }
    ]
@@ -49,12 +49,12 @@
    "reads": [
     {
      "provider": "rpc-gel.inkonchain.com",
-     "as_of": "finalized block 64495730",
+     "as_of": "block 64563699",
      "supply": "7189.617828"
     },
     {
      "provider": "ink.drpc.org",
-     "as_of": "finalized block 64495730",
+     "as_of": "block 64563699",
      "supply": "7189.617828"
     }
    ]
@@ -68,12 +68,12 @@
    "reads": [
     {
      "provider": "avalanche-c-chain-rpc.publicnode.com",
-     "as_of": "finalized block 103855850",
+     "as_of": "block 103922081",
      "supply": "3390.451304"
     },
     {
      "provider": "api.avax.network",
-     "as_of": "finalized block 103855850",
+     "as_of": "block 103922081",
      "supply": "3390.451304"
     }
    ]
@@ -87,12 +87,12 @@
    "reads": [
     {
      "provider": "polygon.publicnode.com",
-     "as_of": "finalized block 99526431",
+     "as_of": "block 99571655",
      "supply": "818.632417"
     },
     {
      "provider": "polygon.drpc.org",
-     "as_of": "finalized block 99526431",
+     "as_of": "block 99571655",
      "supply": "818.632417"
     }
    ]
@@ -106,12 +106,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 484842786",
+     "as_of": "finalized slot 485156453",
      "supply": "12261.993532"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 484842787",
+     "as_of": "finalized slot 485156455",
      "supply": "12261.993532"
     }
    ]
@@ -125,12 +125,12 @@
    "reads": [
     {
      "provider": "fullnode.mainnet.aptoslabs.com",
-     "as_of": "ledger version 8618433853",
+     "as_of": "ledger version 8629139371",
      "supply": "11615.869031"
     },
     {
      "provider": "aptos-rest.publicnode.com",
-     "as_of": "ledger version 8618433853",
+     "as_of": "ledger version 8629139371",
      "supply": "11615.869031"
     }
    ]
