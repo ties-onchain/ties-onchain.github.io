@@ -1,0 +1,120 @@
+{
+ "fund": "mTBILL",
+ "taken": "2026-12-23T06:29Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "mTBILL",
+   "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "supply": "46508049.537189492285130623",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "block 26691239",
+     "supply": "46508049.537189492285130623"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "block 26691239",
+     "supply": "46508049.537189492285130623"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "mTBILL",
+   "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "supply": "325020.566005658348228952",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "block 74080296",
+     "supply": "325020.566005658348228952"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "block 74080296",
+     "supply": "325020.566005658348228952"
+    }
+   ]
+  },
+  {
+   "chain": "oasis",
+   "class": "mTBILL",
+   "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "supply": "260.923297418700220897",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "sapphire.oasis.io",
+     "as_of": "block 17211243",
+     "supply": "260.923297418700220897"
+    },
+    {
+     "provider": "23294.rpc.thirdweb.com",
+     "as_of": "block 17211243",
+     "supply": "260.923297418700220897"
+    }
+   ]
+  },
+  {
+   "chain": "plume",
+   "class": "mTBILL",
+   "address": "0xe85f2b707ec5ae8e07238f99562264f304e30109",
+   "supply": "374.191048666952165262",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.plume.org",
+     "as_of": "block 114162062",
+     "supply": "374.191048666952165262"
+    },
+    {
+     "provider": "plume.drpc.org",
+     "as_of": "block 114162062",
+     "supply": "374.191048666952165262"
+    }
+   ]
+  },
+  {
+   "chain": "rootstock",
+   "class": "mTBILL",
+   "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "supply": "0.034189115060274052",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "public-node.rsk.co",
+     "as_of": "block 9520280",
+     "supply": "0.034189115060274052"
+    },
+    {
+     "provider": "rootstock.drpc.org",
+     "as_of": "block 9520280",
+     "supply": "0.034189115060274052"
+    }
+   ]
+  },
+  {
+   "chain": "etherlink",
+   "class": "mTBILL",
+   "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+   "supply": "1132680.959387848731781357",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "node.mainnet.etherlink.com",
+     "as_of": "block 61070500",
+     "supply": "1132680.959387848731781357"
+    },
+    {
+     "provider": "rpc.ankr.com",
+     "as_of": "block 61070500",
+     "supply": "1132680.959387848731781357"
+    }
+   ]
+  }
+ ]
+}

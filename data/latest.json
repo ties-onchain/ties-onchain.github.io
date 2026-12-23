@@ -1282,6 +1282,55 @@
    }
   ]
  },
+ "TBILL": {
+  "taken": "2026-12-23T06:25Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "TBILL",
+    "address": "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+    "supply": "16327013.189864",
+    "status": "ok",
+    "as_of": [
+     "block 26691208",
+     "block 26691208"
+    ]
+   },
+   {
+    "chain": "bsc",
+    "class": "TBILL",
+    "address": "0x5b4681f0d7a01b817675f25892d3ad73572fd1d9",
+    "supply": "217941772.693685289576077342",
+    "status": "ok",
+    "as_of": [
+     "block 140976675",
+     "block 140976675"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "TBILL",
+    "address": "0xf84d28a8d28292842dd73d1c5f99476a80b6666a",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "block 535894947",
+     "block 535894947"
+    ]
+   },
+   {
+    "chain": "xrpl",
+    "class": "TBILL",
+    "address": "TBL-rJNE2NNz83GJYtWVLwMvchDWEon3huWnFn",
+    "supply": "9890971.837514543",
+    "status": "ok",
+    "as_of": [
+     "validated ledger 109178426",
+     "validated ledger 109178426"
+    ]
+   }
+  ]
+ },
  "UKTBL": {
   "taken": "2026-12-23T01:51Z",
   "rows": [
@@ -1988,6 +2037,77 @@
     "as_of": [
      "finalized block 161195324",
      "finalized block 161195324"
+    ]
+   }
+  ]
+ },
+ "mTBILL": {
+  "taken": "2026-12-23T06:29Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "mTBILL",
+    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+    "supply": "46508049.537189492285130623",
+    "status": "ok",
+    "as_of": [
+     "block 26691239",
+     "block 26691239"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "mTBILL",
+    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+    "supply": "325020.566005658348228952",
+    "status": "ok",
+    "as_of": [
+     "block 74080296",
+     "block 74080296"
+    ]
+   },
+   {
+    "chain": "oasis",
+    "class": "mTBILL",
+    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+    "supply": "260.923297418700220897",
+    "status": "ok",
+    "as_of": [
+     "block 17211243",
+     "block 17211243"
+    ]
+   },
+   {
+    "chain": "plume",
+    "class": "mTBILL",
+    "address": "0xe85f2b707ec5ae8e07238f99562264f304e30109",
+    "supply": "374.191048666952165262",
+    "status": "ok",
+    "as_of": [
+     "block 114162062",
+     "block 114162062"
+    ]
+   },
+   {
+    "chain": "rootstock",
+    "class": "mTBILL",
+    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+    "supply": "0.034189115060274052",
+    "status": "ok",
+    "as_of": [
+     "block 9520280",
+     "block 9520280"
+    ]
+   },
+   {
+    "chain": "etherlink",
+    "class": "mTBILL",
+    "address": "0xdd629e5241cbc5919847783e6c96b2de4754e438",
+    "supply": "1132680.959387848731781357",
+    "status": "ok",
+    "as_of": [
+     "block 61070500",
+     "block 61070500"
     ]
    }
   ]

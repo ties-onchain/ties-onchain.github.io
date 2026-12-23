@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Every fund read in the last 26 hours, as served
         env:
-          FUNDS: "13"
+          FUNDS: "26"
         run: |
           python3 - <<'PY'
           import json, sys, time, urllib.request

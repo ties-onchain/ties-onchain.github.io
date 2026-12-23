@@ -1,8 +1,8 @@
 # ties
 
-> Independent nightly on-chain supply readings for 24 tokenized funds from 13 issuers, across 27 chains and 171 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 26 tokenized funds from 15 issuers, across 29 chains and 181 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-23T03:08Z. Site: https://tiesonchain.com
+Latest read: 2026-12-23T06:29Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -38,17 +38,19 @@ Latest read: 2026-12-23T03:08Z. Site: https://tiesonchain.com
 - [Janus Henderson JAAA](https://tiesonchain.com/f/jaaa.html): Janus Henderson Anemoy AAA CLO Fund. Issuer: Janus Henderson, via Centrifuge. 9 contracts, on 5 chains · 9 monitored. Latest read 2026-12-23T03:08Z.
 - [Securitize STAC](https://tiesonchain.com/f/stac.html): Securitize Tokenized AAA CLO Fund. Issuer: Securitize. 2 contracts, on 2 chains. Latest read 2026-12-23T03:06Z.
 - [Fidelity FDIT](https://tiesonchain.com/f/fdit.html): Fidelity Treasury Digital Fund. Issuer: Fidelity. 1 contract, on 1 chain. Latest read 2026-12-23T03:06Z.
+- [Midas mTBILL](https://tiesonchain.com/f/mtbill.html): Midas US Treasury Bill Token. Issuer: Midas. 6 contracts, on 6 chains. Latest read 2026-12-23T06:29Z.
+- [OpenEden TBILL](https://tiesonchain.com/f/tbill.html): Treasury Bills Institutional Liquidity Limited. Issuer: OpenEden. 4 contracts, on 3 chains · 4 monitored. Latest read 2026-12-23T06:25Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
-- EVM chains, including Ethereum: totalSupply() at the finalized block.
+- EVM chains, including Ethereum: totalSupply() at the finalized block, or 100 confirmations behind the latest head where a chain rejects the finalized tag.
 - Solana: mint supply at finalized commitment.
 - Aptos: fungible asset supply, pinned to one ledger version.
-- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply from the token contract's own storage, via Soroban RPC.
+- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply and metadata from the token contract's own storage, via Soroban RPC.
 - Starknet: total_supply() at one block.
 - Sui, Noble and NEAR: coin supply, bank supply and ft_total_supply(), at the latest final state.
-- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger.
-A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads. Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
+- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger; token scale where 1000 ledger units = 1 token (OpenEden TBL).
+A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads (on EVM chains without a finalized tag, the lower of the two latest heads minus 100 confirmations). Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
 
 Comparisons and records
 CoinGecko's figure is shown next to the chains as matches when it is within 0.1% of them; a gap means the counts differ, not which one is right. Where a fund files shares outstanding with the SEC, ties compares them with the tokens on-chain at the same month-end. Mints and burns are classified as subscription, redemption, dividend, migration or unknown, and daily flows are compared with SEC N-MFP3 filings where they exist. Nightly holder checks on Ethereum (Blockscout), Stellar (Horizon) and Solana (largest accounts) flag balances that equal another chain's supply as possible bridge mirrors, in data/bridges.json. Month-ends before ties started reading are rebuilt from chain history, marked approximate in data/rebuilt.json. Every change to an already published figure is listed with its date in data/changes.json.

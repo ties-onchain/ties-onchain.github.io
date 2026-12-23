@@ -326,11 +326,11 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html">Findings</a><a href="method.html" aria-current="page">Method</a></nav><p class="stamp">Read <time datetime="2026-12-23T03:08:00+00:00" data-read="2026-12-23T03:08:00+00:00">23 Dec 2026, 03:08 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html">Findings</a><a href="method.html" aria-current="page">Method</a></nav><p class="stamp">Read <time datetime="2026-12-23T06:29:00+00:00" data-read="2026-12-23T06:29:00+00:00">23 Dec 2026, 06:29 UTC</time></p></header>
   <section class="method" aria-labelledby="method-h">
     <h1 id="method-h">How it is read</h1>
     <dl>
-      <dt>EVM chains</dt><dd>totalSupply() at the finalized block.</dd>
+      <dt>EVM chains</dt><dd>totalSupply() at the finalized block, or 100 confirmations behind the latest head where a chain rejects the finalized tag.</dd>
       <dt>Solana</dt><dd>Mint supply at finalized commitment.</dd>
       <dt>Aptos</dt><dd>Fungible asset supply, pinned to one ledger version.</dd>
       <dt>Stellar</dt><dd>Every trustline, claimable balance, pool and contract amount of the asset, from Horizon.</dd>
@@ -339,7 +339,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
       <dt>Sui, Noble, NEAR</dt><dd>Coin supply, bank supply and ft_total_supply(), at the latest final state.</dd>
       <dt>XRP Ledger</dt><dd>The issuer's obligations (everything held on trustlines) at a validated ledger.</dd>
     </dl>
-    <p>A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads. Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block, which can be a few seconds apart; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Anything else is shown as it is, never smoothed over. Contract addresses come from public token lists and are checked against the name each contract reports on-chain.</p>
+    <p>A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads (on EVM chains without a finalized tag, the lower of the two latest heads minus 100 confirmations). Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block, which can be a few seconds apart; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Anything else is shown as it is, never smoothed over. Contract addresses come from public token lists and are checked against the name each contract reports on-chain.</p>
     <p>CoinGecko's figure is shown next to the chains as "matches" when it is within 0.1% of them. When it is not, ties looks for the one set of chains that adds up to it to the hundredth of a token and names the chains left out. A gap means the counts differ, not which one is right.</p>
     <p>Where a fund files its shares outstanding with the SEC, ties compares them with the tokens on-chain at the same month-end. Dates before ties started reading are rebuilt from chain history.</p>
     <p>Every daily read is archived at a permanent address (data/&lt;fund&gt;/&lt;day&gt;.json) with each provider's figure and the block or ledger it was read at, so a number can be cited and checked later. Every change to an already published figure is listed with its date in <a href="data/changes.json">changes.json</a>.</p>

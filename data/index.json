@@ -352,6 +352,9 @@
  "STAC": [
   "data/stac/2026-12-23.json"
  ],
+ "TBILL": [
+  "data/tbill/2026-12-23.json"
+ ],
  "UKTBL": [
   "data/uktbl/2026-12-08.json",
   "data/uktbl/2026-12-09.json",
@@ -470,5 +473,8 @@
  ],
  "WTGXX": [
   "data/wtgxx/2026-12-23.json"
+ ],
+ "mTBILL": [
+  "data/mtbill/2026-12-23.json"
  ]
 }

@@ -1,13 +1,13 @@
 # ties (full)
 
-> Independent nightly on-chain supply readings for 24 tokenized funds from 13 issuers, across 27 chains and 171 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 26 tokenized funds from 15 issuers, across 29 chains and 181 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
 ## Summary
-- Funds: 24
-- Issuers: 13 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan; VanEck; Apollo; Securitize; Fidelity)
-- Chains: 27 (adi, aptos, arbitrum, arc, avalanche, base, bsc, celo, ethereum, etherlink, ink, mantle, monad, near, noble, optimism, pharos, plume, polygon, sei, solana, starknet, stellar, sui, tempo, xlayer, xrpl)
-- Contracts: 171
-- Latest read: 2026-12-23T03:08Z (UTC)
+- Funds: 26
+- Issuers: 15 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan; VanEck; Apollo; Securitize; Fidelity; Midas; OpenEden)
+- Chains: 29 (adi, aptos, arbitrum, arc, avalanche, base, bsc, celo, ethereum, etherlink, ink, mantle, monad, near, noble, oasis, optimism, pharos, plume, polygon, rootstock, sei, solana, starknet, stellar, sui, tempo, xlayer, xrpl)
+- Contracts: 181
+- Latest read: 2026-12-23T06:29Z (UTC)
 - Site: https://tiesonchain.com
 - Contact: hello@tiesonchain.com
 
@@ -20,14 +20,14 @@
 
 ## Methodology
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
-- EVM chains, including Ethereum: totalSupply() at the finalized block.
+- EVM chains, including Ethereum: totalSupply() at the finalized block, or 100 confirmations behind the latest head where a chain rejects the finalized tag.
 - Solana: mint supply at finalized commitment.
 - Aptos: fungible asset supply, pinned to one ledger version.
-- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply from the token contract's own storage, via Soroban RPC.
+- Stellar: every trustline, claimable balance, pool and contract amount of the asset, from Horizon. Stellar contracts: TotalSupply and metadata from the token contract's own storage, via Soroban RPC.
 - Starknet: total_supply() at one block.
 - Sui, Noble and NEAR: coin supply, bank supply and ft_total_supply(), at the latest final state.
-- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger.
-A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads. Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
+- XRP Ledger: the issuer's obligations (everything held on trustlines) at a validated ledger; token scale where 1000 ledger units = 1 token (OpenEden TBL).
+A contract counts as confirmed only when two independent providers return the same figure to the cent. Since 24 November 2026, on EVM chains, Aptos, Starknet, the XRP Ledger and NEAR, both providers are read at the same block: the lower of their two finalized heads (on EVM chains without a finalized tag, the lower of the two latest heads minus 100 confirmations). Solana, Stellar, Sui and Noble's free endpoints only answer for their latest state, so there each provider reads its own latest final block; a supply change in between shows up as a disagreement, never as a silent average. Each row names the block or ledger it was read at. Contract addresses come from public token lists and issuer documents and are checked against the name each contract reports on-chain.
 
 ## Comparisons and records
 CoinGecko's figure is shown next to the chains as matches when it is within 0.1% of them; a gap means the counts differ, not which one is right. Where a fund files shares outstanding with the SEC, ties compares them with the tokens on-chain at the same month-end. Mints and burns are classified as subscription, redemption, dividend, migration or unknown, and daily flows are compared with SEC N-MFP3 filings where they exist. Nightly holder checks on Ethereum (Blockscout), Stellar (Horizon) and Solana (largest accounts) flag balances that equal another chain's supply as possible bridge mirrors, in data/bridges.json. Month-ends before ties started reading are rebuilt from chain history, marked approximate in data/rebuilt.json. Every change to an already published figure is listed with its date in data/changes.json.
@@ -550,3 +550,41 @@ Note: A fund of AAA rated loans, not a money market fund. Securitize names both 
 | ethereum | FDIT | 0x48ab4e39ac59f4e88974804b04a991b3a402717f | 21920094.170000000000000000 | ok | finalized block 26690225; finalized block 26690225 |
 
 Note: The on-chain share class of Fidelity Treasury Digital Fund. At the last three month ends the SEC filing gave that class 0.3 to 0.4% more shares than the tokens on Ethereum, and we do not know why
+
+### Midas mTBILL (mTBILL)
+- Page: https://tiesonchain.com/f/mtbill.html
+- Full name: Midas US Treasury Bill Token
+- Issuer: Midas
+- Latest read: 2026-12-23T06:29Z (UTC)
+- Contracts: 6 on 6 chains (base, ethereum, etherlink, oasis, plume, rootstock)
+- Daily archive: https://tiesonchain.com/data/mtbill/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | mTBILL | 0xdd629e5241cbc5919847783e6c96b2de4754e438 | 46508049.537189492285130623 | ok | block 26691239; block 26691239 |
+| base | mTBILL | 0xdd629e5241cbc5919847783e6c96b2de4754e438 | 325020.566005658348228952 | ok | block 74080296; block 74080296 |
+| oasis | mTBILL | 0xdd629e5241cbc5919847783e6c96b2de4754e438 | 260.923297418700220897 | ok | block 17211243; block 17211243 |
+| plume | mTBILL | 0xe85f2b707ec5ae8e07238f99562264f304e30109 | 374.191048666952165262 | ok | block 114162062; block 114162062 |
+| rootstock | mTBILL | 0xdd629e5241cbc5919847783e6c96b2de4754e438 | 0.034189115060274052 | ok | block 9520280; block 9520280 |
+| etherlink | mTBILL | 0xdd629e5241cbc5919847783e6c96b2de4754e438 | 1132680.959387848731781357 | ok | block 61070500; block 61070500 |
+
+Note: Issued by Midas Software GmbH in Germany. Midas's smart contracts registry prints all six addresses. Oasis Sapphire and Rootstock have no finalized block tag, so ties reads them 100 confirmations behind the head
+
+### OpenEden TBILL (TBILL)
+- Page: https://tiesonchain.com/f/tbill.html
+- Full name: Treasury Bills Institutional Liquidity Limited
+- Issuer: OpenEden
+- Latest read: 2026-12-23T06:25Z (UTC)
+- Contracts: 4 on 4 chains (arbitrum, bsc, ethereum, xrpl)
+- Daily archive: https://tiesonchain.com/data/tbill/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | TBILL | 0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a | 16327013.189864 | ok | block 26691208; block 26691208 |
+| bsc | TBILL | 0x5b4681f0d7a01b817675f25892d3ad73572fd1d9 | 217941772.693685289576077342 | ok | block 140976675; block 140976675 |
+| arbitrum | TBILL | 0xf84d28a8d28292842dd73d1c5f99476a80b6666a | 0.000000 | ok | block 535894947; block 535894947 |
+| xrpl | TBILL | TBL-rJNE2NNz83GJYtWVLwMvchDWEon3huWnFn | 9890971.837514543 | ok | validated ledger 109178426; validated ledger 109178426 |
+
+Note: A British Virgin Islands fund, invested by BNY. On the XRP Ledger 1000 units of TBL are one TBILL. There is also an empty Solana contract that OpenEden doesn't list, so it isn't read here
