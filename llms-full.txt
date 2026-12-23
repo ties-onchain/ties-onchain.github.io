@@ -1,13 +1,13 @@
 # ties (full)
 
-> Independent nightly on-chain supply readings for 17 tokenized funds from 9 issuers, across 24 chains and 144 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 24 tokenized funds from 13 issuers, across 27 chains and 171 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
 ## Summary
-- Funds: 17
-- Issuers: 9 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan)
-- Chains: 24 (adi, aptos, arbitrum, avalanche, base, bsc, celo, ethereum, etherlink, mantle, monad, near, noble, optimism, pharos, plume, polygon, sei, solana, starknet, stellar, sui, tempo, xrpl)
-- Contracts: 144
-- Latest read: 2026-12-23T02:12Z (UTC)
+- Funds: 24
+- Issuers: 13 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan; VanEck; Apollo; Securitize; Fidelity)
+- Chains: 27 (adi, aptos, arbitrum, arc, avalanche, base, bsc, celo, ethereum, etherlink, ink, mantle, monad, near, noble, optimism, pharos, plume, polygon, sei, solana, starknet, stellar, sui, tempo, xlayer, xrpl)
+- Contracts: 171
+- Latest read: 2026-12-23T03:08Z (UTC)
 - Site: https://tiesonchain.com
 - Contact: hello@tiesonchain.com
 
@@ -425,3 +425,128 @@ Note: A series of BlackRock Funds, registered with the SEC, made for companies t
 | solana | JLTXX | J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz | 579026613.6 | ok | finalized slot 484828211; finalized slot 484828212 |
 
 Note: A series of JPMorgan Trust IV, registered with the SEC
+
+### Franklin iBENJI (IBENJI)
+- Page: https://tiesonchain.com/f/ibenji.html
+- Full name: Franklin OnChain Institutional Liquidity Fund Ltd.
+- Issuer: Franklin Templeton
+- Latest read: 2026-12-23T03:07Z (UTC)
+- Contracts: 2 on 2 chains (bsc, ethereum)
+- Daily archive: https://tiesonchain.com/data/ibenji/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | iBENJI | 0x90276e9d4a023b5229e0c2e9d4b2a83fe3a2b48c | 431006743.630240188378765655 | ok | finalized block 26690225; finalized block 26690225 |
+| bsc | iBENJI | 0x3d0a2a3a30a43a2c1c4b92033609245e819ae6a6 | 1537144489.205985541387732165 | ok | finalized block 140950079; finalized block 140950079 |
+
+Note: Franklin's fund for institutions, separate from BENJI, gBENJI, sgBENJI and eBENJI. Franklin prints both addresses on its contracts page
+
+### VanEck VBILL (VBILL)
+- Page: https://tiesonchain.com/f/vbill.html
+- Full name: VanEck Treasury Fund, Ltd
+- Issuer: VanEck, via Securitize
+- Latest read: 2026-12-23T03:08Z (UTC)
+- Contracts: 4 on 4 chains (avalanche, bsc, ethereum, solana)
+- Daily archive: https://tiesonchain.com/data/vbill/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | VBILL | 0x2255718832bc9fd3be1caf75084f4803da14ff01 | 33736216.169655 | ok | finalized block 26690225; finalized block 26690225 |
+| bsc | VBILL | 0x14d72634328c4d03bba184a48081df65f1911279 | 21778259.810000 | ok | finalized block 140950101; finalized block 140950101 |
+| avalanche | VBILL | 0x7f4546ef315efc65336187fe3765ea779ac90183 | 711833.190000 | ok | finalized block 103855975; finalized block 103855975 |
+| solana | VBILL | 34mJztT9am2jybSukvjNqRjgJBZqHJsHnivArx1P4xy1 | 3292216.79 | ok | finalized slot 484843345; finalized slot 484843346 |
+
+Note: Tokenized by Securitize, whose public asset feed prints all four addresses
+
+### JPMorgan MONY (MONY)
+- Page: https://tiesonchain.com/f/mony.html
+- Full name: My OnChain Net Yield Fund LTD
+- Issuer: JPMorgan
+- Latest read: 2026-12-23T03:07Z (UTC)
+- Contracts: 2 on 2 chains (ethereum, solana)
+- Daily archive: https://tiesonchain.com/data/mony/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | MONY | 0x6a7c6aa2b8b8a6a891de552bdeffa87c3f53bd46 | 53513131.6600 | ok | finalized block 26690225; finalized block 26690225 |
+| solana | MONY | EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY | 6 | ok | finalized slot 484843300; finalized slot 484843301 |
+
+Note: Not the same fund as JLTXX. JPMorgan printed both addresses in its press releases, and we found no monthly filing with the SEC for it
+
+### Apollo ACRED (ACRED)
+- Page: https://tiesonchain.com/f/acred.html
+- Full name: Apollo Diversified Credit Securitize Fund
+- Issuer: Apollo, via Securitize
+- Latest read: 2026-12-23T03:06Z (UTC)
+- Contracts: 7 on 7 chains (aptos, avalanche, ethereum, ink, polygon, sei, solana)
+- Daily archive: https://tiesonchain.com/data/acred/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | ACRED | 0x17418038ecf73ba4026c4f428547bf099706f27b | 19547.477153 | ok | finalized block 26690225; finalized block 26690225 |
+| sei | ACRED | 0xf7fa6725183e603059fc23d95735bf67f72b2d78 | 14096.732653 | ok | finalized block 250321899; finalized block 250321899 |
+| ink | ACRED | 0x53ad50d3b6fcacb8965d3a49cb722917c7dae1f3 | 7189.617828 | ok | finalized block 64495730; finalized block 64495730 |
+| avalanche | ACRED | 0x7c64925002bfa705834b118a923e9911bee32875 | 3390.451304 | ok | finalized block 103855850; finalized block 103855850 |
+| polygon | ACRED | 0xfce60bbc52a5705cec5b445501fbaf3274dc43d0 | 818.632417 | ok | finalized block 99526431; finalized block 99526431 |
+| solana | ACRED | FubtUcvhSCr3VPXEcxouoQjKQ7NWTCzXyECe76B7L3f8 | 12261.993532 | ok | finalized slot 484842786; finalized slot 484842787 |
+| aptos | ACRED | 0xe528f4df568eb9fff6398adc514bc9585fab397f478972bcbebf1e75dee40a88 | 11615.869031 | ok | ledger version 8618433853; ledger version 8618433853 |
+
+Note: A private credit fund, not a money market fund, tokenized by Securitize
+
+### Janus Henderson JAAA (JAAA)
+- Page: https://tiesonchain.com/f/jaaa.html
+- Full name: Janus Henderson Anemoy AAA CLO Fund
+- Issuer: Janus Henderson, via Centrifuge
+- Latest read: 2026-12-23T03:08Z (UTC)
+- Contracts: 9 on 9 chains (arbitrum, arc, avalanche, base, bsc, ethereum, monad, pharos, xlayer)
+- Daily archive: https://tiesonchain.com/data/jaaa/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | JAAA | 0x5a0f93d040de44e78f251b03c43be9cf317dcf64 | 334127525.681316 | ok | finalized block 26690225; finalized block 26690225 |
+| avalanche | JAAA | 0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b | 250000001.000000 | ok | finalized block 103855986; finalized block 103855986 |
+| base | JAAA | 0x5a0f93d040de44e78f251b03c43be9cf317dcf64 | 28150986.663944 | ok | finalized block 74018924; finalized block 74018924 |
+| bsc | JAAA | 0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b | 711110.333997 | ok | finalized block 140950139; finalized block 140950139 |
+| monad | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 483418.078659 | ok | finalized block 133189187; finalized block 133189187 |
+| arbitrum | JAAA | 0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b | 0.000000 | ok | finalized block 535854347; finalized block 535854347 |
+| pharos | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 0.000000 | ok | finalized block 26324353; finalized block 26324353 |
+| xlayer | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 0.000000 | ok | finalized block 79225094; finalized block 79225094 |
+| arc | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 0.000000 | ok | finalized block 37804342; finalized block 37804342 |
+
+Note: A fund of AAA rated loans, not a money market fund, issued through Centrifuge. The tokens shown on Solana and Stellar are locked in two Ethereum accounts, so ties leaves those two chains out of the count: adding them would count 109.9M tokens twice
+
+### Securitize STAC (STAC)
+- Page: https://tiesonchain.com/f/stac.html
+- Full name: Securitize Tokenized AAA CLO Fund
+- Issuer: Securitize
+- Latest read: 2026-12-23T03:06Z (UTC)
+- Contracts: 2 on 2 chains (ethereum, solana)
+- Daily archive: https://tiesonchain.com/data/stac/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | STAC | 0x51c2d74017390cbbd30550179a16a1c28f7210fc | 102224.381708 | ok | finalized block 26690225; finalized block 26690225 |
+| solana | STAC | u49MwZqu4bHRHRsciaBarHK7JZDYGxuaNnwyMBdEKYk | 205905.227108 | ok | finalized slot 484843033; finalized slot 484843033 |
+
+Note: A fund of AAA rated loans, not a money market fund. Securitize names both chains on the fund's page
+
+### Fidelity FDIT (FDIT)
+- Page: https://tiesonchain.com/f/fdit.html
+- Full name: Fidelity Treasury Digital Fund
+- Issuer: Fidelity
+- Latest read: 2026-12-23T03:06Z (UTC)
+- Contracts: 1 on 1 chain (ethereum)
+- Daily archive: https://tiesonchain.com/data/fdit/2026-12-23.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | FDIT | 0x48ab4e39ac59f4e88974804b04a991b3a402717f | 21920094.170000000000000000 | ok | finalized block 26690225; finalized block 26690225 |
+
+Note: The on-chain share class of Fidelity Treasury Digital Fund. At the last three month ends the SEC filing gave that class 0.3 to 0.4% more shares than the tokens on Ethereum, and we do not know why

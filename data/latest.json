@@ -1,4 +1,86 @@
 {
+ "ACRED": {
+  "taken": "2026-12-23T03:06Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "ACRED",
+    "address": "0x17418038ecf73ba4026c4f428547bf099706f27b",
+    "supply": "19547.477153",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "sei",
+    "class": "ACRED",
+    "address": "0xf7fa6725183e603059fc23d95735bf67f72b2d78",
+    "supply": "14096.732653",
+    "status": "ok",
+    "as_of": [
+     "finalized block 250321899",
+     "finalized block 250321899"
+    ]
+   },
+   {
+    "chain": "ink",
+    "class": "ACRED",
+    "address": "0x53ad50d3b6fcacb8965d3a49cb722917c7dae1f3",
+    "supply": "7189.617828",
+    "status": "ok",
+    "as_of": [
+     "finalized block 64495730",
+     "finalized block 64495730"
+    ]
+   },
+   {
+    "chain": "avalanche",
+    "class": "ACRED",
+    "address": "0x7c64925002bfa705834b118a923e9911bee32875",
+    "supply": "3390.451304",
+    "status": "ok",
+    "as_of": [
+     "finalized block 103855850",
+     "finalized block 103855850"
+    ]
+   },
+   {
+    "chain": "polygon",
+    "class": "ACRED",
+    "address": "0xfce60bbc52a5705cec5b445501fbaf3274dc43d0",
+    "supply": "818.632417",
+    "status": "ok",
+    "as_of": [
+     "finalized block 99526431",
+     "finalized block 99526431"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "ACRED",
+    "address": "FubtUcvhSCr3VPXEcxouoQjKQ7NWTCzXyECe76B7L3f8",
+    "supply": "12261.993532",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484842786",
+     "finalized slot 484842787"
+    ]
+   },
+   {
+    "chain": "aptos",
+    "class": "ACRED",
+    "address": "0xe528f4df568eb9fff6398adc514bc9585fab397f478972bcbebf1e75dee40a88",
+    "supply": "11615.869031",
+    "status": "ok",
+    "as_of": [
+     "ledger version 8618433853",
+     "ledger version 8618433853"
+    ]
+   }
+  ]
+ },
  "BENJI": {
   "taken": "2026-12-22T21:30Z",
   "rows": [
@@ -376,6 +458,22 @@
    }
   ]
  },
+ "FDIT": {
+  "taken": "2026-12-23T03:06Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "FDIT",
+    "address": "0x48ab4e39ac59f4e88974804b04a991b3a402717f",
+    "supply": "21920094.170000000000000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   }
+  ]
+ },
  "GBENJI": {
   "taken": "2026-12-22T21:30Z",
   "rows": [
@@ -399,6 +497,137 @@
     "as_of": [
      "ledger 66136809",
      "ledger 66136810"
+    ]
+   }
+  ]
+ },
+ "IBENJI": {
+  "taken": "2026-12-23T03:07Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "iBENJI",
+    "address": "0x90276e9d4a023b5229e0c2e9d4b2a83fe3a2b48c",
+    "supply": "431006743.630240188378765655",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "bsc",
+    "class": "iBENJI",
+    "address": "0x3d0a2a3a30a43a2c1c4b92033609245e819ae6a6",
+    "supply": "1537144489.205985541387732165",
+    "status": "ok",
+    "as_of": [
+     "finalized block 140950079",
+     "finalized block 140950079"
+    ]
+   }
+  ]
+ },
+ "JAAA": {
+  "taken": "2026-12-23T03:08Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "JAAA",
+    "address": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+    "supply": "334127525.681316",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "avalanche",
+    "class": "JAAA",
+    "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+    "supply": "250000001.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 103855986",
+     "finalized block 103855986"
+    ]
+   },
+   {
+    "chain": "base",
+    "class": "JAAA",
+    "address": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+    "supply": "28150986.663944",
+    "status": "ok",
+    "as_of": [
+     "finalized block 74018924",
+     "finalized block 74018924"
+    ]
+   },
+   {
+    "chain": "bsc",
+    "class": "JAAA",
+    "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+    "supply": "711110.333997",
+    "status": "ok",
+    "as_of": [
+     "finalized block 140950139",
+     "finalized block 140950139"
+    ]
+   },
+   {
+    "chain": "monad",
+    "class": "JAAA",
+    "address": "0xad48f183e586e92a591a610397ebf534609df797",
+    "supply": "483418.078659",
+    "status": "ok",
+    "as_of": [
+     "finalized block 133189187",
+     "finalized block 133189187"
+    ]
+   },
+   {
+    "chain": "arbitrum",
+    "class": "JAAA",
+    "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 535854347",
+     "finalized block 535854347"
+    ]
+   },
+   {
+    "chain": "pharos",
+    "class": "JAAA",
+    "address": "0xad48f183e586e92a591a610397ebf534609df797",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26324353",
+     "finalized block 26324353"
+    ]
+   },
+   {
+    "chain": "xlayer",
+    "class": "JAAA",
+    "address": "0xad48f183e586e92a591a610397ebf534609df797",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 79225094",
+     "finalized block 79225094"
+    ]
+   },
+   {
+    "chain": "arc",
+    "class": "JAAA",
+    "address": "0xad48f183e586e92a591a610397ebf534609df797",
+    "supply": "0.000000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 37804342",
+     "finalized block 37804342"
     ]
    }
   ]
@@ -540,6 +769,33 @@
     "status": "single provider",
     "as_of": [
      "finalized block 26304333"
+    ]
+   }
+  ]
+ },
+ "MONY": {
+  "taken": "2026-12-23T03:07Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "MONY",
+    "address": "0x6a7c6aa2b8b8a6a891de552bdeffa87c3f53bd46",
+    "supply": "53513131.6600",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "MONY",
+    "address": "EToDtBM2knZ8N1BHyUq2Riq5ngWTcoD3k6qpsgf7CKYY",
+    "supply": "6",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484843300",
+     "finalized slot 484843301"
     ]
    }
   ]
@@ -995,6 +1251,33 @@
     "as_of": [
      "ledger 66136811",
      "ledger 66136811"
+    ]
+   }
+  ]
+ },
+ "STAC": {
+  "taken": "2026-12-23T03:06Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "STAC",
+    "address": "0x51c2d74017390cbbd30550179a16a1c28f7210fc",
+    "supply": "102224.381708",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "STAC",
+    "address": "u49MwZqu4bHRHRsciaBarHK7JZDYGxuaNnwyMBdEKYk",
+    "supply": "205905.227108",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484843033",
+     "finalized slot 484843033"
     ]
    }
   ]
@@ -1563,6 +1846,55 @@
     "as_of": [
      "final block 230235518",
      "final block 230235518"
+    ]
+   }
+  ]
+ },
+ "VBILL": {
+  "taken": "2026-12-23T03:08Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "VBILL",
+    "address": "0x2255718832bc9fd3be1caf75084f4803da14ff01",
+    "supply": "33736216.169655",
+    "status": "ok",
+    "as_of": [
+     "finalized block 26690225",
+     "finalized block 26690225"
+    ]
+   },
+   {
+    "chain": "bsc",
+    "class": "VBILL",
+    "address": "0x14d72634328c4d03bba184a48081df65f1911279",
+    "supply": "21778259.810000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 140950101",
+     "finalized block 140950101"
+    ]
+   },
+   {
+    "chain": "avalanche",
+    "class": "VBILL",
+    "address": "0x7f4546ef315efc65336187fe3765ea779ac90183",
+    "supply": "711833.190000",
+    "status": "ok",
+    "as_of": [
+     "finalized block 103855975",
+     "finalized block 103855975"
+    ]
+   },
+   {
+    "chain": "solana",
+    "class": "VBILL",
+    "address": "34mJztT9am2jybSukvjNqRjgJBZqHJsHnivArx1P4xy1",
+    "supply": "3292216.79",
+    "status": "ok",
+    "as_of": [
+     "finalized slot 484843345",
+     "finalized slot 484843346"
     ]
    }
   ]

@@ -1,0 +1,139 @@
+{
+ "fund": "ACRED",
+ "taken": "2026-12-23T03:06Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "ACRED",
+   "address": "0x17418038ecf73ba4026c4f428547bf099706f27b",
+   "supply": "19547.477153",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26690225",
+     "supply": "19547.477153"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26690225",
+     "supply": "19547.477153"
+    }
+   ]
+  },
+  {
+   "chain": "sei",
+   "class": "ACRED",
+   "address": "0xf7fa6725183e603059fc23d95735bf67f72b2d78",
+   "supply": "14096.732653",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "evm-rpc.sei-apis.com",
+     "as_of": "finalized block 250321899",
+     "supply": "14096.732653"
+    },
+    {
+     "provider": "sei-evm-rpc.publicnode.com",
+     "as_of": "finalized block 250321899",
+     "supply": "14096.732653"
+    }
+   ]
+  },
+  {
+   "chain": "ink",
+   "class": "ACRED",
+   "address": "0x53ad50d3b6fcacb8965d3a49cb722917c7dae1f3",
+   "supply": "7189.617828",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc-gel.inkonchain.com",
+     "as_of": "finalized block 64495730",
+     "supply": "7189.617828"
+    },
+    {
+     "provider": "ink.drpc.org",
+     "as_of": "finalized block 64495730",
+     "supply": "7189.617828"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "ACRED",
+   "address": "0x7c64925002bfa705834b118a923e9911bee32875",
+   "supply": "3390.451304",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "finalized block 103855850",
+     "supply": "3390.451304"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "finalized block 103855850",
+     "supply": "3390.451304"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "ACRED",
+   "address": "0xfce60bbc52a5705cec5b445501fbaf3274dc43d0",
+   "supply": "818.632417",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon.publicnode.com",
+     "as_of": "finalized block 99526431",
+     "supply": "818.632417"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "finalized block 99526431",
+     "supply": "818.632417"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "ACRED",
+   "address": "FubtUcvhSCr3VPXEcxouoQjKQ7NWTCzXyECe76B7L3f8",
+   "supply": "12261.993532",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 484842786",
+     "supply": "12261.993532"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 484842787",
+     "supply": "12261.993532"
+    }
+   ]
+  },
+  {
+   "chain": "aptos",
+   "class": "ACRED",
+   "address": "0xe528f4df568eb9fff6398adc514bc9585fab397f478972bcbebf1e75dee40a88",
+   "supply": "11615.869031",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "fullnode.mainnet.aptoslabs.com",
+     "as_of": "ledger version 8618433853",
+     "supply": "11615.869031"
+    },
+    {
+     "provider": "aptos-rest.publicnode.com",
+     "as_of": "ledger version 8618433853",
+     "supply": "11615.869031"
+    }
+   ]
+  }
+ ]
+}

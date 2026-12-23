@@ -1,8 +1,8 @@
 # ties
 
-> Independent nightly on-chain supply readings for 17 tokenized funds from 9 issuers, across 24 chains and 144 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 24 tokenized funds from 13 issuers, across 27 chains and 171 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-23T02:12Z. Site: https://tiesonchain.com
+Latest read: 2026-12-23T03:08Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -31,6 +31,13 @@ Latest read: 2026-12-23T02:12Z. Site: https://tiesonchain.com
 - [Superstate USTB](https://tiesonchain.com/f/ustb.html): Invesco Short Duration US Government Securities Fund. Issuer: Superstate. 3 contracts, on 3 chains. Latest read 2026-12-23T01:49Z.
 - [BlackRock BRSRV](https://tiesonchain.com/f/brsrv.html): BlackRock Daily Reinvestment Stablecoin Reserve Vehicle. Issuer: BlackRock. 3 contracts, on 2 chains · 3 monitored. Latest read 2026-12-23T02:12Z.
 - [JPMorgan JLTXX](https://tiesonchain.com/f/jltxx.html): JPMorgan OnChain Liquidity-Token Money Market Fund. Issuer: JPMorgan. 2 contracts, on 2 chains. Latest read 2026-12-23T02:12Z.
+- [Franklin iBENJI](https://tiesonchain.com/f/ibenji.html): Franklin OnChain Institutional Liquidity Fund Ltd.. Issuer: Franklin Templeton. 2 contracts, on 2 chains. Latest read 2026-12-23T03:07Z.
+- [VanEck VBILL](https://tiesonchain.com/f/vbill.html): VanEck Treasury Fund, Ltd. Issuer: VanEck, via Securitize. 4 contracts, on 4 chains. Latest read 2026-12-23T03:08Z.
+- [JPMorgan MONY](https://tiesonchain.com/f/mony.html): My OnChain Net Yield Fund LTD. Issuer: JPMorgan. 2 contracts, on 2 chains. Latest read 2026-12-23T03:07Z.
+- [Apollo ACRED](https://tiesonchain.com/f/acred.html): Apollo Diversified Credit Securitize Fund. Issuer: Apollo, via Securitize. 7 contracts, on 7 chains. Latest read 2026-12-23T03:06Z.
+- [Janus Henderson JAAA](https://tiesonchain.com/f/jaaa.html): Janus Henderson Anemoy AAA CLO Fund. Issuer: Janus Henderson, via Centrifuge. 9 contracts, on 5 chains · 9 monitored. Latest read 2026-12-23T03:08Z.
+- [Securitize STAC](https://tiesonchain.com/f/stac.html): Securitize Tokenized AAA CLO Fund. Issuer: Securitize. 2 contracts, on 2 chains. Latest read 2026-12-23T03:06Z.
+- [Fidelity FDIT](https://tiesonchain.com/f/fdit.html): Fidelity Treasury Digital Fund. Issuer: Fidelity. 1 contract, on 1 chain. Latest read 2026-12-23T03:06Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.
