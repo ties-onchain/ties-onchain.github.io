@@ -9,6 +9,7 @@ Latest read: 2026-12-23T06:29Z. Site: https://tiesonchain.com
 - [Daily archive index](https://tiesonchain.com/data/index.json): every archived UTC day, one file per fund at https://tiesonchain.com/data/{fund}/{day}.json.
 - [Method](https://tiesonchain.com/method.html): how each chain is read and what confirmed means.
 - [Findings](https://tiesonchain.com/findings.html): verified findings from nightly reads.
+- [Tokenized funds in 2026](https://tiesonchain.com/2026/): the same 20 funds from 31 December 2025 to 23 December 2026, month by month, with the chart, table, CSV and JSON.
 - [Event pages](https://tiesonchain.com/e/{fund}/{day}.html): mints, burns and moves for one fund and day, where available.
 - [Bridge checks](https://tiesonchain.com/data/bridges.json), [rebuilt month-ends](https://tiesonchain.com/data/rebuilt.json), [changes](https://tiesonchain.com/data/changes.json).
 - [Feed](https://tiesonchain.com/feed.xml), [sitemap](https://tiesonchain.com/sitemap.xml), [robots](https://tiesonchain.com/robots.txt), [source code](https://github.com/ties-onchain/ties-model).

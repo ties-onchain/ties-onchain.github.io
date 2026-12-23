@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Tokenized funds in 2026: the same 20 funds | ties</title>
+<meta name="description" content="The same 20 funds held $6.28B at the end of 2025 and $12.31B on 23 December 2026, counted on every chain.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="alternate" type="application/rss+xml" title="ties: moves and events" href="../feed.xml">
+<link rel="icon" type="image/png" href="/brand/favicon.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Lab-notebook ledger: one column, summary first, then one ledger per fund, method last. Plex Sans + Plex Mono as one instrument family; ink of the post images, one teal for verification. */
+:root {
+  --bg: oklch(0.99 0 0); --fg: oklch(0.18 0 0); --fg-2: oklch(0.43 0.004 200); --rule: oklch(0.905 0.003 200);
+  --wash: oklch(0.962 0.004 200); --ok: oklch(0.47 0.09 185); --warn: oklch(0.55 0.19 32);
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: oklch(0.165 0.003 200); --fg: oklch(0.955 0 0); --fg-2: oklch(0.74 0.006 200); --rule: oklch(0.29 0.004 200);
+  --wash: oklch(0.215 0.004 200); --ok: oklch(0.78 0.1 180); --warn: oklch(0.72 0.16 35); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: oklch(0.165 0.003 200); --fg: oklch(0.955 0 0); --fg-2: oklch(0.74 0.006 200); --rule: oklch(0.29 0.004 200);
+  --wash: oklch(0.215 0.004 200); --ok: oklch(0.78 0.1 180); --warn: oklch(0.72 0.16 35); color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+.page { max-width: 64rem; margin: 0 auto; padding-block: 0 3rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 4rem; }
+a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; transition: text-decoration-color 150ms ease; }
+@media (hover: hover) and (pointer: fine) { a:hover { text-decoration-color: currentColor; } }
+:focus-visible { outline: 2px solid var(--ok); outline-offset: 3px; border-radius: 2px; }
+
+.top { position: sticky; top: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2rem;
+  padding: 0.875rem 0; border-bottom: 1px solid var(--rule); background: color-mix(in oklch, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); }
+.mark { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.03em; margin: 0; }
+.mark a { text-decoration: none; }
+/* Two masks so each strand takes the theme's colours: ink strand = text colour, block strand = accent. */
+.logo { display: inline-block; position: relative; width: 1.5rem; height: 1.5rem; vertical-align: -0.3rem; margin-right: 0.45rem; }
+.logo::before, .logo::after { content: ""; position: absolute; inset: 0; background: var(--fg);
+  -webkit-mask: url(/brand/logo-ink.png) center / contain no-repeat; mask: url(/brand/logo-ink.png) center / contain no-repeat; }
+.logo::after { background: var(--ok); -webkit-mask-image: url(/brand/logo-teal.png); mask-image: url(/brand/logo-teal.png); }
+.nav { display: flex; gap: 1.25rem; font-size: 0.875rem; font-weight: 500; }
+.nav a { color: var(--fg-2); text-decoration: none; padding-block: 0.25rem; }
+.nav a[aria-current] { color: var(--fg); box-shadow: inset 0 -2px 0 var(--fg); }
+@media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--fg); } }
+html { scroll-padding-top: 4.5rem; }
+.stamp { margin: 0 0 0 auto; color: var(--fg-2); font: 400 0.8125rem var(--mono); display: inline-flex; align-items: center; gap: 0.5rem; }
+.fund-head h1 { font-size: 2.25rem; letter-spacing: -0.035em; margin: 0; line-height: 1.1; }
+.crumbs { margin: -2.5rem 0 -2rem; font-size: 0.8125rem; color: var(--fg-2); }
+.crumbs a { color: var(--fg-2); }
+.crumbs-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin-top: -2.5rem; }
+.crumbs-row .crumbs { margin: 0; }
+.eyebrow { margin: 0; font: 500 0.8125rem var(--mono); color: var(--ok); letter-spacing: 0.02em; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1rem 0 0; border-top: 1px solid var(--fg); }
+.stats div { padding: 0.875rem 1rem 0 0; }
+.stats div + div { border-left: 1px solid var(--rule); padding-left: 1rem; }
+.stats dt { font-size: 0.8125rem; color: var(--fg-2); }
+.stats dd { margin: 0.125rem 0 0; font: 500 2rem/1.1 var(--mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 2rem; margin-bottom: 0.75rem; }
+.sec-head h2 { font-size: 1.25rem; }
+.register, .changes { display: grid; gap: 0.75rem; min-width: 0; }
+.reg { min-width: 58rem; }
+.reg thead th { font-size: 0.75rem; text-transform: none; white-space: nowrap; }
+.reg tbody tr { position: relative; }
+.reg th[scope="row"] { font-weight: 600; }
+.fund-link { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.go { display: inline-block; margin-left: 0.4em; color: var(--fg-2); transition: transform 160ms ease-out; }  /* says "opens", on touch too */
+@media (hover: hover) and (pointer: fine) { .reg tbody tr { cursor: pointer; } .reg tbody tr:hover .fund-link { text-decoration-color: currentColor; } .reg tbody tr:hover .go { transform: translateX(3px); color: var(--fg); } }
+@media (prefers-reduced-motion: reduce) { .go { transition: none; } }
+.exc-more summary { cursor: pointer; padding: 0.75rem 0; font-size: 0.875rem; color: var(--muted, inherit); }
+.alt.info { color: var(--fg-2); }
+.alt { display: block; font: 400 0.75rem var(--sans); color: var(--warn); margin-top: 0.15rem; white-space: nowrap; }
+.fund-link::after { content: ""; position: absolute; inset: 0; }  /* the whole row opens the fund */
+.issuer { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--fg-2); max-width: 22ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reg td.tok { font: 500 1rem var(--mono); letter-spacing: -0.02em; }
+.where-c { min-width: 9rem; }
+.strip { display: flex; gap: 1px; height: 0.5rem; width: 8rem; border-radius: 2px; overflow: hidden; }
+.strip i { flex: var(--w) 1 0; min-width: 2px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg)); }
+.where-c .n { display: block; font-size: 0.75rem; color: var(--fg-2); margin-top: 0.3rem; }
+.trend .spark { width: 6rem; height: 1.75rem; }
+.trend .spark circle { r: 2; }
+.chip { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; padding: 0.2rem 0.5rem 0.2rem 0.375rem;
+  border-radius: 4px; font: 500 0.75rem/1.2 var(--mono); position: relative; z-index: 1; vertical-align: middle; }
+.chip .ico { width: 0.875rem; height: 0.875rem; }
+.chip.ok { color: var(--ok); background: color-mix(in oklch, var(--ok) 11%, var(--bg)); }
+.chip.warn { color: var(--warn); background: color-mix(in oklch, var(--warn) 11%, var(--bg)); }
+.chip.quiet { color: var(--fg-2); background: var(--wash); padding-left: 0.5rem; }
+.checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.check { background: var(--bg); padding: 1rem 1.125rem; display: grid; gap: 0.25rem; align-content: start; }
+.check p { margin: 0; }
+.ck { font-size: 0.75rem; color: var(--fg-2); font-weight: 500; }
+.cv { display: flex; align-items: center; gap: 0.375rem; font: 500 1.125rem var(--mono); letter-spacing: -0.02em; }
+.check.ok .cv { color: var(--ok); } .check.warn .cv { color: var(--warn); } .check.quiet .cv { color: var(--fg-2); }
+.cn { font-size: 0.8125rem; color: var(--fg-2); }
+.others-nav { display: grid; gap: 0.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.others-nav p { margin: 0; }
+.others-nav div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.others-nav a { text-decoration: none; font-size: 0.875rem; padding: 0.3rem 0.7rem; border: 1px solid var(--rule); border-radius: 999px; transition: border-color 150ms ease; }
+.others-nav a[aria-current] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+@media (hover: hover) and (pointer: fine) { .others-nav a:hover { border-color: var(--fg-2); } }
+.exceptions, .moves { display: grid; gap: 0.75rem; min-width: 0; }
+.exc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.exc { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr); gap: 0.375rem 1.25rem; padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.exc p { margin: 0; }
+.exc-head { font-weight: 600; text-wrap: pretty; }
+.exc-head a { text-decoration-color: var(--rule); }
+.exc-why { color: var(--fg-2); font-size: 0.875rem; margin-top: 0.25rem; max-width: 72ch; }
+.a-sub { color: var(--fg); font-weight: 500; }
+.finding .why strong { color: var(--fg); font-weight: 600; }
+.exc-body { color: var(--fg-2); font-size: 0.9375rem; max-width: 72ch; text-wrap: pretty; }
+.exc-body, .reconciled { font-variant-numeric: tabular-nums; }
+.reconciled { display: flex; gap: 0.5rem; align-items: start; margin: 0.25rem 0 0; color: var(--ok); font-size: 0.9375rem; font-weight: 500; }
+.reconciled .ico { margin-top: 0.2rem; }
+.fund .exc-list { border-top: 0; }
+.movt { min-width: 40rem; }
+.movt .k-redemption { color: var(--fg); }
+.alerts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 3rem; align-items: center;
+  border: 1px solid var(--rule); border-radius: 12px; padding: 2rem; background: var(--wash); }
+.a-copy { display: grid; gap: 0.75rem; }
+.a-copy h2 { font-size: 1.5rem; letter-spacing: -0.025em; }
+.a-copy p { margin: 0; color: var(--fg-2); max-width: 52ch; text-wrap: pretty; }
+.a-copy .a-contact { color: var(--fg); font-weight: 500; }
+.cta { display: inline-block; margin-top: 0.25rem; padding: 0.625rem 1rem; border-radius: 8px; background: var(--fg); color: var(--bg);
+  text-decoration: none; font-weight: 600; font-size: 0.9375rem; transition: transform 160ms var(--ease-out); }
+.cta:active { transform: scale(0.97); }
+.alert-card { margin: 0; background: var(--bg); border: 1px solid var(--rule); border-left: 3px solid var(--warn); border-radius: 8px; padding: 1.125rem 1.25rem;
+  display: grid; gap: 0.5rem; box-shadow: 0 1px 2px oklch(0 0 0 / 0.04), 0 8px 24px oklch(0 0 0 / 0.06); }
+.alert-card p { margin: 0; }
+.a-meta { display: flex; justify-content: space-between; gap: 1rem; font: 500 0.75rem var(--mono); color: var(--fg-2); }
+.a-head { font-weight: 600; }
+.a-body { font-size: 0.875rem; color: var(--fg-2); font-variant-numeric: tabular-nums; }
+.a-link { font: 400 0.75rem var(--mono); color: var(--fg-2); }
+.hist { display: grid; gap: 0.5rem; }
+.hist-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; }
+.hist-plot { position: relative; height: 11rem; padding: 0 3.5rem 0 0; cursor: crosshair; outline-offset: 4px; touch-action: pan-y; }
+.hist-plot svg { width: calc(100% - 3.5rem); height: 100%; display: block; overflow: visible; position: absolute; inset: 0 3.5rem 0 0; }
+.h-base { stroke: var(--rule); stroke-width: 1; }
+.h-area { fill: var(--wash); }
+.h-line { fill: none; stroke: var(--fg); stroke-width: 2; stroke-linejoin: round; }
+.h-cross { stroke: var(--fg-2); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; }
+.hist-plot.on .h-cross { opacity: 1; }
+.h-dot { position: absolute; width: 0.625rem; height: 0.625rem; margin: -0.3125rem; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 2px var(--bg); pointer-events: none; }
+.hist-plot .h-dot { left: 0; }
+.h-tip { position: absolute; top: 0; transform: translateX(0.75rem); display: none; grid-template-columns: auto auto; gap: 0.125rem 1rem;
+  background: var(--fg); color: var(--bg); padding: 0.5rem 0.75rem; border-radius: 6px; font: 400 0.75rem/1.4 var(--mono); white-space: nowrap; pointer-events: none; z-index: 2; }
+.hist-plot.on .h-tip { display: grid; }
+.h-tip.flip { transform: translateX(calc(-100% - 0.75rem)); }
+.h-tip b { grid-column: 1; font-weight: 600; }
+.h-tip .tt { grid-column: 2; text-align: right; font-weight: 600; }
+.h-tip span:nth-child(odd):not(.tt) { opacity: 0.75; }
+.h-x, .h-y { position: absolute; font: 400 0.75rem var(--mono); color: var(--fg-2); }
+.h-x { bottom: 0; } .h-x0 { left: 0; } .h-x1 { right: 3.5rem; }
+.h-y { right: 0; } .h-y1 { top: 0.25rem; } .h-y0 { bottom: 1.25rem; }
+.changes > p.quiet { margin: 0; font-size: 0.9375rem; }
+.changes .quiet a, .mv-name a { color: inherit; }
+.late { margin: 0; padding: 0.75rem 1rem; border-radius: 8px; background: var(--wash); color: var(--warn); font-weight: 500; }
+
+.intro { display: grid; gap: 1rem; }
+h1 { font-size: 3rem; line-height: 1.04; font-weight: 600; letter-spacing: -0.04em; margin: 0; max-width: 22ch; text-wrap: balance; }
+.lede { color: var(--fg-2); max-width: 62ch; margin: 0; font-size: 1.0625rem; text-wrap: pretty; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+th, td { padding: 0.875rem 1rem 0.875rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: middle; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; padding-block: 0.5rem; }
+tbody tr { transition: background-color 150ms ease; }
+@media (hover: hover) and (pointer: fine) { tbody tr:hover { background: var(--wash); } }
+.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.unit.num { white-space: normal; }  /* four currencies on one line pushed the page past a phone's edge */
+td.num { font-weight: 600; }
+.summary th[scope="row"] { font-weight: 600; }
+
+.fund { display: grid; gap: 1.25rem; min-width: 0; scroll-margin-top: 1.5rem; }
+.fund-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem;
+  border-bottom: 2px solid var(--fg); padding-bottom: 1.25rem; }
+.who { display: grid; gap: 0.375rem; justify-items: start; min-width: 0; }
+h2 { font-size: 1.625rem; line-height: 1.15; margin: 0; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.full { margin: 0; color: var(--fg-2); font-size: 0.9375rem; max-width: 62ch; }
+.pill { display: inline-flex; align-items: center; gap: 0.375rem; margin: 0.375rem 0 0; padding: 0.25rem 0.75rem 0.25rem 0.5rem;
+  border-radius: 999px; font-size: 0.8125rem; font-weight: 500; background: var(--wash); }
+.pill.ok, .conf.ok { color: var(--ok); }
+.pill.warn, .conf.warn, tr.flag td.num { color: var(--warn); }
+.ico { width: 1rem; height: 1rem; flex: none; }
+.total { text-align: right; display: grid; gap: 0.125rem; }
+.big { font-size: 2.125rem; font-weight: 700; letter-spacing: -0.02em; margin: 0; line-height: 1.1; }
+.unit, .delta, .note { margin: 0; color: var(--fg-2); font-size: 0.875rem; }
+.spark { width: 100%; max-width: 20rem; height: 3.5rem; display: block; }
+.spark-cap { margin: 0.375rem 0 0; color: var(--fg-2); font-size: 0.8125rem; }
+
+.scroll { overflow-x: auto; min-width: 0; }
+.ledger { min-width: 44rem; }
+.ledger tbody th { font-weight: 400; }
+.chain { display: block; font-weight: 600; }
+.cls { font-weight: 500; font-size: 0.75rem; color: var(--fg-2); background: var(--wash); border-radius: 4px; padding: 0.0625rem 0.375rem; margin-left: 0.25rem; }
+.how, .addr { display: block; font-family: var(--mono); font-size: 0.75rem; color: var(--fg-2); line-height: 1.5; }
+.share { width: 30%; }
+.share { white-space: nowrap; }
+.bar { display: inline-block; vertical-align: middle; width: calc(100% - 3.5rem); height: 0.375rem; background: var(--wash); border-radius: 999px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: calc(var(--w) * 100%); min-width: 2px; background: var(--fg); border-radius: inherit; }
+.pct { display: inline-block; width: 3.5rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--fg-2); font-size: 0.8125rem; }
+.conf { white-space: nowrap; font-size: 0.875rem; font-weight: 500; }
+.conf .ico { vertical-align: -0.2em; margin-right: 0.25rem; }
+@keyframes grow { from { transform: scaleX(0); } }
+
+.findings { display: grid; gap: 0; }
+.findings > h2, .changes > h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.finding { display: grid; gap: 1.5rem 3rem; padding-block: 2rem; border-top: 1px solid var(--rule); align-items: center; }
+.finding.has-fig { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.f-text { display: grid; gap: 0.625rem; min-width: 0; }
+.finding h3 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.025em; margin: 0; text-wrap: balance; }
+.finding p { margin: 0; color: var(--fg-2); text-wrap: pretty; max-width: 60ch; }
+.finding .when { font-size: 0.8125rem; color: var(--ok); font-weight: 500; }
+.finding .links { font-size: 0.875rem; }
+.finding figure { margin: 0; min-width: 0; }
+.flow { width: 100%; height: auto; display: block; overflow: visible; }
+.f-l { fill: var(--fg); font: 500 17px var(--sans); }
+.f-v { fill: var(--fg-2); font: 400 15px var(--mono); }
+.f-p { fill: none; stroke: var(--fg); stroke-opacity: 0.4; stroke-width: 1.5; stroke-dasharray: 260; animation: draw 900ms var(--ease-out) both; animation-delay: calc(var(--i) * 60ms); }
+.f-box { fill: var(--fg); }
+.f-bt { fill: var(--bg); font: 500 16px var(--sans); }
+.f-bv { fill: var(--bg); font: 700 23px var(--sans); }
+@keyframes draw { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
+.cmp { display: grid; gap: 0.875rem; }
+.cmp-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); }
+.cmp-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.25rem 1rem; align-items: center; }
+.cmp-l { font-size: 0.875rem; font-weight: 500; }
+.cmp-bar { height: 0.875rem; background: var(--wash); border-radius: 999px; overflow: hidden; grid-row: span 2; }
+.cmp-bar i { display: block; height: 100%; width: calc(var(--w) * 100%); background: var(--fg); border-radius: inherit;
+  transform-origin: left center; animation: grow 800ms var(--ease-out) both; animation-delay: calc(var(--i) * 120ms); }
+.cmp-row:last-child .cmp-bar i { background: var(--ok); }
+.cmp-v { font-size: 0.8125rem; color: var(--fg-2); }
+.changes { display: grid; gap: 0.75rem; }
+.mv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem 3rem; }
+.mv-fund { display: grid; gap: 0.5rem; align-content: start; }
+.mv-name { margin: 0; font-weight: 600; }
+.mv-fund > p.quiet { margin: 0; }
+.mv-list { list-style: none; margin: 0; padding: 0; }
+.mv-list li { display: grid; grid-template-columns: 1fr auto 6.5rem; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--rule); font-size: 0.9375rem; }
+.mv-d { font-weight: 600; }
+.mv-list .quiet { text-align: right; }
+.where { display: grid; gap: 0.625rem; }
+.where-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; }
+.where-bar { display: flex; gap: 2px; height: 2.5rem; border-radius: 8px; overflow: hidden; }
+.where-bar i { flex: var(--w) 1 0; min-width: 3px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg));
+  transform-origin: left center; animation: grow 800ms var(--ease-out) both; }
+.where-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.375rem 1.25rem; font-size: 0.875rem; }
+.where-legend li { display: inline-flex; align-items: center; gap: 0.375rem; }
+.where-legend b { width: 0.625rem; height: 0.625rem; border-radius: 2px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg)); }
+.where-legend .num { color: var(--fg-2); }
+.chg { font-weight: 400; color: var(--fg-2); }
+.recon { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.recon h3 { font-size: 1.0625rem; margin: 0; }
+.recon .note { max-width: 70ch; }
+.ledger.others { min-width: 0; }
+.chg.off { color: var(--warn); }
+.chg.exact { color: var(--ok); }
+.mv { font-size: 0.6875rem; vertical-align: 0.1em; }
+.quiet { color: var(--fg-2); }
+.method { display: grid; gap: 1.25rem; border-top: 1px solid var(--rule); padding-top: 2rem; }
+.method h2 { font-size: 1.25rem; }
+.method dl { display: grid; grid-template-columns: 7rem 1fr; gap: 0.75rem 1.5rem; margin: 0; max-width: 46rem; }
+.method dt { font-weight: 600; }
+.method dd { margin: 0; color: var(--fg-2); }
+.method p { margin: 0; color: var(--fg-2); max-width: 62ch; text-wrap: pretty; }
+
+footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--rule); padding-top: 1rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
+
+@media (max-width: 48rem) {
+  .exc { grid-template-columns: 1fr; }
+  .alerts { grid-template-columns: 1fr; padding: 1.25rem; }
+  .stamp { margin-left: 0; width: 100%; font-size: 0.75rem; }
+  .reg { min-width: 0; }
+  .reg thead { display: none; }
+  .reg tbody tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.625rem 0.375rem; padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  .reg tbody th { flex: 1 1 0; min-width: 0; }
+  .reg td.tok { text-align: right; }
+  .reg tbody th, .reg tbody td { padding: 0; border: 0; }
+  .reg td.where-c { flex: 1 0 100%; display: flex; align-items: center; gap: 0.75rem; }
+  .reg .where-c .n { margin: 0; }
+  .reg .strip { flex: 1; width: auto; }
+  .reg .trend { display: none; }
+  .checks { grid-template-columns: 1fr; }
+}
+@media (max-width: 40rem) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stats dd { font-size: 1.625rem; }
+  .finding.has-fig { grid-template-columns: 1fr; }
+  .finding h3 { font-size: 1.4rem; }
+  .ledger { min-width: 0; }
+  .chains .addr, .chains th:nth-child(4), .chains td:nth-child(4), .recon-t th:nth-child(5), .recon-t td:nth-child(5), .conf .ctext { display: none; }
+  .flows-t th:nth-child(3), .flows-t td:nth-child(3), .flows-t th:nth-child(6), .flows-t td:nth-child(6) { display: none; }
+  .cmp-row { grid-template-columns: 1fr; }
+  .mv-list li { grid-template-columns: 1fr auto; }
+  .mv-list .quiet { display: none; }
+  .page { gap: 3rem; }
+  h1 { font-size: 2.125rem; }
+  .total, .total .num { text-align: left; justify-items: start; }
+  .big { font-size: 1.75rem; }
+  .method dl { grid-template-columns: 1fr; gap: 0.25rem; }
+  .method dd { margin-bottom: 0.75rem; }
+}
+@media (prefers-reduced-motion: reduce) { .where-bar i, .cmp-bar i, .f-p { animation: none; } tbody tr, a { transition: none; } }
+</style>
+<style>
+.year .intro { gap: 0.75rem; }
+.year-answer { margin: 0; color: var(--fg); font-size: 1.375rem; line-height: 1.35; font-weight: 500; max-width: 60ch; text-wrap: pretty; }
+.year-chart { margin: 0; display: grid; gap: 0.5rem; }
+.year-chart svg { width: 100%; max-width: 35rem; height: auto; display: block; }
+.y-grid { stroke: var(--rule); stroke-width: 1; }
+.y-axis { fill: var(--fg-2); font: 400 9px var(--mono); }
+.y-x { fill: var(--fg-2); font: 400 9.5px var(--mono); }
+.y-area { fill: var(--wash); }
+.y-line { fill: none; stroke: var(--fg); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.y-dot { fill: var(--fg); }
+.y-last { fill: var(--ok); stroke: var(--bg); stroke-width: 1.5; }
+.y-val { fill: var(--fg); font: 600 10px var(--mono); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
+.year-table { width: 100%; border-collapse: collapse; font-size: 0.8125rem; }
+.year-table th, .year-table td { padding: 0.5rem 0.5rem 0.5rem 0; }
+.year-table thead th { font-size: 0.75rem; }
+.year-table td.num, .year-table th.num { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; white-space: nowrap; }
+.year-table th[scope="row"] { font-weight: 600; }
+.year-table .group th { padding-top: 0.875rem; font-size: 0.75rem; color: var(--fg-2); font-weight: 600; }
+.year-tables { display: grid; gap: 1.5rem; min-width: 0; }
+.year-tables section { min-width: 0; }
+.year-funds { margin: 0; }
+.price-tag { display: inline-block; margin-left: 0.35rem; padding: 0 0.3rem; border: 1px solid var(--rule); border-radius: 3px; color: var(--fg-2); font: 500 0.625rem var(--mono); vertical-align: 0.05em; }
+.year-note { margin: 0; color: var(--fg-2); font-size: 0.875rem; max-width: 70ch; text-wrap: pretty; }
+.year-stories { display: grid; gap: 1.125rem; }
+.year-story { display: grid; gap: 0.25rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.year-story h3 { margin: 0; font-size: 1rem; font-weight: 600; }
+.year-story p { margin: 0; color: var(--fg-2); max-width: 68ch; text-wrap: pretty; }
+.year-story a { font-family: var(--mono); font-size: 0.8125rem; overflow-wrap: anywhere; }
+.year-missing { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.5rem; max-width: 74ch; }
+.year-missing li { color: var(--fg-2); font-size: 0.9375rem; text-wrap: pretty; }
+.year-dl { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.25rem; font-size: 0.9375rem; }
+.year-dl a { font-weight: 600; }
+.year-licence { margin: 0; color: var(--fg-2); font-size: 0.8125rem; max-width: 72ch; text-wrap: pretty; }
+@media (max-width: 40rem) {
+  .year-answer { font-size: 1.125rem; }
+  .year-table { font-size: 0.75rem; }
+  .year-table th, .year-table td { padding: 0.45rem 0.3rem 0.45rem 0; }
+  .year-table td.num, .year-table th.num { font-size: 0.65rem; }
+  .price-tag { margin-left: 0; display: block; width: max-content; margin-top: 0.15rem; }
+  .year-table th[scope="row"] { overflow-wrap: anywhere; }
+}
+</style>
+<meta property="og:title" content="Tokenized funds in 2026: the same 20 funds | ties">
+<meta property="og:description" content="The same 20 funds held $6.28B at the end of 2025 and $12.31B on 23 December 2026, counted on every chain.">
+<meta property="og:url" content="https://tiesonchain.com/2026/">
+<meta property="og:image" content="https://tiesonchain.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tiesonchain">
+<link rel="canonical" href="https://tiesonchain.com/2026/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Tokenized funds in 2026: the same 20 funds | ties","description":"The same 20 funds held $6.28B at the end of 2025 and $12.31B on 23 December 2026, counted on every chain.","url":"https://tiesonchain.com/2026/","creator":{"@type":"Organization","name":"ties","url":"https://tiesonchain.com/"},"isAccessibleForFree":true,"license":"https://tiesonchain.com/method.html#reuse","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://tiesonchain.com/2026/tokens.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://tiesonchain.com/2026/tokens.json"}]}</script>
+<script>window.goatcounter={no_onload:navigator.webdriver===true}</script>
+<script data-goatcounter="https://wooweather.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page year">
+  <header class="top"><p class="mark"><a href="../"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="../">Funds</a><a href="../findings.html">Findings</a><a href="../method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-23T06:29:00+00:00" data-read="2026-12-23T06:29:00+00:00">23 Dec 2026, 06:29 UTC</time></p></header>
+  <section class="intro" aria-labelledby="q">
+    <p class="eyebrow">Tokens counted on chain, 31 December 2025 to 23 December 2026</p>
+    <h1 id="q">Tokenized funds in 2026</h1>
+    <p class="year-answer">The same 20 funds held $6.28 billion at the end of 2025 and $12.31 billion on 23 December 2026.</p>
+    <p class="lede">The same 20 funds are the only ones with every chain read, proven and priced at all 13 dates. 26 funds are watched in total; rows that could not be proven are not counted.</p>
+    <p class="note">Dollars are tokens times the price of one share that day. Fifteen funds use the fund's own price, five the market price (JAAA, OUSG, STAC, TBILL, USTB). Euros and pounds at the ECB rate.</p>
+    <p class="note">Free to quote with a link to tiesonchain.com/2026/. No issuer pays for ties.</p>
+  </section>
+  <section aria-labelledby="series-h">
+    <div class="sec-head"><h2 id="series-h">The same 20 funds, month by month</h2><p class="note">Dollars at each month end, then the latest read.</p></div>
+    <div class="year-tables">
+      <div><figure class="year-chart"><svg viewBox="0 0 360 210" role="img" aria-label="The same 20 funds in dollars at each date: 31 December 2025 $6,284,009,805.87; 31 January 2026 $5,998,231,814.41; 28 February 2026 $6,638,032,585.61; 31 March 2026 $7,205,900,654.20; 30 April 2026 $8,404,886,486.06; 31 May 2026 $9,294,394,108.27; 30 June 2026 $9,849,337,815.67; 31 July 2026 $11,076,470,139.38; 31 August 2026 $11,493,558,613.52; 30 September 2026 $10,977,114,940.60; 31 October 2026 $10,687,364,678.42; 30 November 2026 $10,367,803,022.12; 23 December 2026 $12,312,799,164.81"><line x1="46" x2="346" y1="172.0" y2="172.0" class="y-grid"/><text x="41" y="175.0" text-anchor="end" class="y-axis">$0B</text><line x1="46" x2="346" y1="123.1" y2="123.1" class="y-grid"/><text x="41" y="126.1" text-anchor="end" class="y-axis">$5B</text><line x1="46" x2="346" y1="74.3" y2="74.3" class="y-grid"/><text x="41" y="77.3" text-anchor="end" class="y-axis">$10B</text><polygon points="46.0,172.0 46.0,110.6 71.0,113.4 96.0,107.1 121.0,101.6 146.0,89.9 171.0,81.2 196.0,75.7 221.0,63.7 246.0,59.7 271.0,64.7 296.0,67.5 321.0,70.7 346.0,51.7 346.0,172.0" class="y-area"/><polyline points="46.0,110.6 71.0,113.4 96.0,107.1 121.0,101.6 146.0,89.9 171.0,81.2 196.0,75.7 221.0,63.7 246.0,59.7 271.0,64.7 296.0,67.5 321.0,70.7 346.0,51.7" class="y-line"/><circle cx="46.0" cy="110.6" r="2.4" class="y-dot"/><circle cx="71.0" cy="113.4" r="2.4" class="y-dot"/><circle cx="96.0" cy="107.1" r="2.4" class="y-dot"/><circle cx="121.0" cy="101.6" r="2.4" class="y-dot"/><circle cx="146.0" cy="89.9" r="2.4" class="y-dot"/><circle cx="171.0" cy="81.2" r="2.4" class="y-dot"/><circle cx="196.0" cy="75.7" r="2.4" class="y-dot"/><circle cx="221.0" cy="63.7" r="2.4" class="y-dot"/><circle cx="246.0" cy="59.7" r="2.4" class="y-dot"/><circle cx="271.0" cy="64.7" r="2.4" class="y-dot"/><circle cx="296.0" cy="67.5" r="2.4" class="y-dot"/><circle cx="321.0" cy="70.7" r="2.4" class="y-dot"/><circle cx="346.0" cy="51.7" r="4" class="y-last"/><text x="46.0" y="200" text-anchor="start" class="y-x">31 Dec 25</text><text x="121.0" y="200" text-anchor="middle" class="y-x">Mar</text><text x="196.0" y="200" text-anchor="middle" class="y-x">Jun</text><text x="271.0" y="200" text-anchor="middle" class="y-x">Sep</text><text x="346.0" y="200" text-anchor="end" class="y-x">23 Dec</text><text x="49.0" y="102.6" text-anchor="start" class="y-val">$6.28B</text><text x="346.0" y="42.7" text-anchor="end" class="y-val">$12.31B</text></svg><figcaption class="year-note">Dollars held by the same 20 funds at each month end, 31 December 2025 to 23 December 2026. The last point is a live read on 23 December 2026.</figcaption></figure><table class="year-table" aria-label="The same 20 funds by month end"><thead><tr><th scope="col">Month end</th><th scope="col" class="num">Dollars</th></tr></thead><tbody><tr><th scope="row">31 December 2025</th><td class="num">$6,284,009,806</td></tr><tr><th scope="row">31 January 2026</th><td class="num">$5,998,231,814</td></tr><tr><th scope="row">28 February 2026</th><td class="num">$6,638,032,586</td></tr><tr><th scope="row">31 March 2026</th><td class="num">$7,205,900,654</td></tr><tr><th scope="row">30 April 2026</th><td class="num">$8,404,886,486</td></tr><tr><th scope="row">31 May 2026</th><td class="num">$9,294,394,108</td></tr><tr><th scope="row">30 June 2026</th><td class="num">$9,849,337,816</td></tr><tr><th scope="row">31 July 2026</th><td class="num">$11,076,470,139</td></tr><tr><th scope="row">31 August 2026</th><td class="num">$11,493,558,614</td></tr><tr><th scope="row">30 September 2026</th><td class="num">$10,977,114,941</td></tr><tr><th scope="row">31 October 2026</th><td class="num">$10,687,364,678</td></tr><tr><th scope="row">30 November 2026</th><td class="num">$10,367,803,022</td></tr><tr><th scope="row">23 December 2026 (latest)</th><td class="num">$12,312,799,165</td></tr></tbody></table></div>
+      <p class="year-funds year-note"><b>The 20 funds:</b> BRSRV, BUIDL, EBENJI, EUTBL, FDIT, GBENJI, IBENJI, JAAA, JLTXX, MONY, OUSG, SAFO, SGBENJI, STAC, TBILL, UKTBL, USTB, USTBL, VBILL, WTGXX.</p>
+    </div>
+  </section>
+  <section aria-labelledby="chains-h">
+    <div class="sec-head"><h2 id="chains-h">Which chains gained and which lost</h2><p class="note">Dollars by chain, the same 20 funds at 31 December 2025 and 23 December 2026.</p></div>
+    <div class="year-tables"><div><table class="year-table" aria-label="Dollars by chain for the same 20 funds"><thead><tr><th scope="col">Chain</th><th scope="col" class="num">End 2025</th><th scope="col" class="num">23 December 2026</th><th scope="col" class="num">Change</th></tr></thead><tbody><tr><th scope="row">Stellar</th><td class="num" title="$206,425,134.56">$206.4M</td><td class="num" title="$2,662,981,955.65">$2.66B</td><td class="num pos" title="+$2,456,556,821.09">+$2.46B</td></tr><tr><th scope="row">BNB Chain</th><td class="num" title="$524,384,919.17">$524.4M</td><td class="num" title="$2,085,353,601.20">$2.09B</td><td class="num pos" title="+$1,560,968,682.03">+$1.56B</td></tr><tr><th scope="row">Solana</th><td class="num" title="$356,614,969.11">$356.6M</td><td class="num" title="$1,603,142,431.80">$1.60B</td><td class="num pos" title="+$1,246,527,462.69">+$1.25B</td></tr><tr><th scope="row">Arbitrum</th><td class="num" title="$314,713,639.75">$314.7M</td><td class="num" title="$776,778,985.65">$776.8M</td><td class="num pos" title="+$462,065,345.90">+$462.1M</td></tr><tr><th scope="row">XRP Ledger</th><td class="num" title="$52,017,524.35">$52.0M</td><td class="num" title="$375,790,394.09">$375.8M</td><td class="num pos" title="+$323,772,869.74">+$323.8M</td></tr><tr><th scope="row">Avalanche</th><td class="num" title="$369,814,581.23">$369.8M</td><td class="num" title="$586,582,410.40">$586.6M</td><td class="num pos" title="+$216,767,829.17">+$216.8M</td></tr><tr><th scope="row">Ethereum</th><td class="num" title="$3,880,724,994.96">$3.88B</td><td class="num" title="$4,062,067,979.26">$4.06B</td><td class="num pos" title="+$181,342,984.30">+$181.3M</td></tr><tr><th scope="row">Tempo</th><td class="num" title="$0.00">$0.00</td><td class="num" title="$17,250,793.42">$17.3M</td><td class="num pos" title="+$17,250,793.42">+$17.3M</td></tr><tr><th scope="row">Optimism</th><td class="num" title="$26,097,041.64">$26.1M</td><td class="num" title="$26,684,221.00">$26.7M</td><td class="num pos" title="+$587,179.36">+$587.2K</td></tr><tr><th scope="row">Monad</th><td class="num" title="$0.00">$0.00</td><td class="num" title="$513,310.24">$513.3K</td><td class="num pos" title="+$513,310.24">+$513.3K</td></tr><tr><th scope="row">ADI Chain</th><td class="num" title="$0.00">$0.00</td><td class="num" title="$299,730.43">$299.7K</td><td class="num pos" title="+$299,730.43">+$299.7K</td></tr><tr><th scope="row">Base</th><td class="num" title="$31,565,232.08">$31.6M</td><td class="num" title="$24,590,263.32">$24.6M</td><td class="num neg" title="−$6,974,968.76">−$7.0M</td></tr><tr><th scope="row">Etherlink</th><td class="num" title="$11,595,121.69">$11.6M</td><td class="num" title="$840,662.54">$840.7K</td><td class="num neg" title="−$10,754,459.15">−$10.8M</td></tr><tr><th scope="row">Plume</th><td class="num" title="$15,820,071.94">$15.8M</td><td class="num" title="$4,048,657.13">$4.0M</td><td class="num neg" title="−$11,771,414.81">−$11.8M</td></tr><tr><th scope="row">Starknet</th><td class="num" title="$30,307,053.41">$30.3M</td><td class="num" title="$11,205,950.96">$11.2M</td><td class="num neg" title="−$19,101,102.45">−$19.1M</td></tr><tr><th scope="row">Polygon</th><td class="num" title="$167,863,211.79">$167.9M</td><td class="num" title="$25,964,339.04">$26.0M</td><td class="num neg" title="−$141,898,872.75">−$141.9M</td></tr><tr><th scope="row">Aptos</th><td class="num" title="$296,066,310.19">$296.1M</td><td class="num" title="$48,703,478.68">$48.7M</td><td class="num neg" title="−$247,362,831.51">−$247.4M</td></tr></tbody></table></div></div>
+  </section>
+  <section aria-labelledby="funds-h">
+    <div class="sec-head"><h2 id="funds-h">Which funds grew and shrank</h2><p class="note">In tokens, Spiko SAFO grew most and Janus Henderson JAAA shrank most. In dollars, Spiko SAFO grew most and Ondo OUSG shrank most. A price tag marks a dollar change that includes a share price move.</p></div>
+    <div class="year-tables"><div><table class="year-table" aria-label="Funds that grew most and shrank most in tokens and dollars"><thead><tr><th scope="col">Fund</th><th scope="col" class="num">Tokens change</th><th scope="col" class="num">Dollars change</th></tr></thead><tbody><tr class="group"><th colspan="3">Grew most, ranked by dollars</th></tr><tr><th scope="row">Spiko SAFO</th><td class="num" title="+2,851,276,730.09">+2.85B</td><td class="num" title="+$3,089,265,114.12">+$3.09B</td></tr><tr><th scope="row">Franklin iBENJI</th><td class="num" title="+1,893,593,809.66">+1.89B</td><td class="num" title="+$1,893,593,809.66">+$1.89B</td></tr><tr><th scope="row">JPMorgan JLTXX</th><td class="num" title="+608,632,057.23">+608.63M</td><td class="num" title="+$608,632,057.23">+$608.6M</td></tr><tr><th scope="row">BlackRock BUIDL</th><td class="num" title="+584,127,437.95">+584.13M</td><td class="num" title="+$584,127,437.95">+$584.1M</td></tr><tr><th scope="row">BlackRock BRSRV</th><td class="num" title="+383,746,762.77">+383.75M</td><td class="num" title="+$383,746,762.77">+$383.7M</td></tr><tr><th scope="row">OpenEden TBILL</th><td class="num" title="+195,253,230.07">+195.25M</td><td class="num" title="+$229,892,236.87">+$229.9M<span class="price-tag" title="US dollars per token moved from $1.129813 to $1.167873">price</span></td></tr></tbody><tbody><tr class="group"><th colspan="3">Shrank most, ranked by dollars</th></tr><tr><th scope="row">Ondo OUSG</th><td class="num" title="−4,782,594.33">−4.78M</td><td class="num" title="−$534,733,568.67">−$534.7M<span class="price-tag" title="US dollars per token moved from $113.815781 to $117.721658">price</span></td></tr><tr><th scope="row">Janus Henderson JAAA</th><td class="num" title="−393,859,401.87">−393.86M</td><td class="num" title="−$376,608,951.16">−$376.6M<span class="price-tag" title="US dollars per token moved from $1.020261 to $1.061835">price</span></td></tr><tr><th scope="row">Fidelity FDIT</th><td class="num" title="−247,957,042.86">−247.96M</td><td class="num" title="−$247,957,042.86">−$248.0M</td></tr><tr><th scope="row">Spiko EUTBL</th><td class="num" title="−31,354,657.04">−31.35M</td><td class="num" title="−$75,102,321.19">−$75.1M<span class="price-tag" title="US dollars per token moved from $1.228090 to $1.139149">price</span></td></tr><tr><th scope="row">JPMorgan MONY</th><td class="num" title="−46,638,352.10">−46.64M</td><td class="num" title="−$46,638,352.10">−$46.6M</td></tr><tr><th scope="row">WisdomTree WTGXX</th><td class="num" title="−29,279,816.86">−29.28M</td><td class="num" title="−$29,279,816.85">−$29.3M</td></tr></tbody></table></div></div>
+  </section>
+  <section aria-labelledby="stories-h">
+    <div class="sec-head"><h2 id="stories-h">Four days the chains recorded</h2><p class="note">Each with the transaction behind it. A burn on one chain does not show where the tokens went.</p></div>
+    <div class="year-stories"><article class="year-story"><h3>WisdomTree&#x27;s fund matched its SEC filing at six month ends</h3><p>WisdomTree's WTGXX tokens across eight chains matched the shares in its SEC filings at all six month ends from June to November 2026, to within 0.001 token. In October 600 million WTGXX were burned from one Ethereum address in four transactions, including this <a href="https://etherscan.io/tx/0x7a6c4880e719c7602243a51927cc4ea073a18ea596570c958be0ec28439e1d05" rel="noopener">0x7a6c48…9e1d05</a> and this <a href="https://etherscan.io/tx/0xbc37c2a2b26517e99b992ad66956ad186b357f89b80266c81e1bb6076fb21853" rel="noopener">0xbc37c2…b21853</a>.</p></article><article class="year-story"><h3>BlackRock&#x27;s stablecoin reserve fund on Solana</h3><p>BlackRock's BRSRV stablecoin reserve fund held 383,746,762.77 tokens on 23 December 2026, up from 50,602,921.35 on 30 November. 215,000,000 BRSRV were minted on Solana at 00:01 UTC on 22 December (<a href="https://solscan.io/tx/2LrGJHyzYhkbnQX52fCXpF7ara964hL66FXeHCKKJcmcpQ87fUcsU7NyvVf4qk48az4oo1FHwUDfHazETx7QcgUC" rel="noopener">2LrGJHyz…7QcgUC</a>), and one Solana token account held 333,023,687.52 BRSRV, 86.8% of the fund.</p></article><article class="year-story"><h3>BENJI in November and December</h3><p>On Stellar, BENJI rose by 282.3 million tokens on 4 November, including a single 75 million mint (<a href="https://stellar.expert/explorer/public/tx/82612dd42c362d2e884a1beee235e10032a52bb114ddbeabe89dbc79ca8d8f39" rel="noopener">82612dd4…8d8f39</a>). It fell by 202.0 million on 18 December after one 208 million burn on Stellar (<a href="https://stellar.expert/explorer/public/tx/d5e6a0c3343f7de6ba40e12fb085ff7b244a0fb998aa82cdfaf96aabba88c1df" rel="noopener">d5e6a0c3…88c1df</a>).</p></article><article class="year-story"><h3>BUIDL&#x27;s biggest day on Solana</h3><p>BUIDL's largest one-day fall on Solana was 132,093,433.35 tokens on 3 November 2026, almost all from one burn of 132,176,809.30 tokens at 20:00:50 UTC (<a href="https://solscan.io/tx/gx4LmXjyPoBN48SyH9m7jfv1ELU7uMAh5VyPPW6cpqYAHowiGfo6F2Ri7ATwR46KfVpH66hTP6DPRgqw6p2uf4t" rel="noopener">gx4LmXjy…p2uf4t</a>). 83,375.95 BUIDL were minted on Solana that day.</p></article></div>
+  </section>
+  <section aria-labelledby="missing-h">
+    <div class="sec-head"><h2 id="missing-h">What we could not count and why</h2><p class="note">Nothing hidden: 129 of 2,353 rows are marked not counted.</p></div>
+    <ul class="year-missing"><li>USDY, 73 rows: Stellar, Sei, Sui, Solana, Noble, Aptos and Tempo before 30 November. No free archive or replay exists for those dates.</li><li>USYC, 22 rows: Noble and NEAR at the month ends before 30 November. Public nodes prune old state.</li><li>ACRED and mTBILL, 24 rows: Sei and Oasis Sapphire have no free historical archive, so month ends there are not counted.</li><li>BENJI, 10 rows: Aptos before 31 October. The public Aptos indexer has no activity rows before 26 October.</li></ul>
+  </section>
+  <section aria-labelledby="dl-h">
+    <div class="sec-head"><h2 id="dl-h">Download</h2><p class="note">Every month end and the latest date, one row per fund, chain and share class.</p></div>
+    <p class="year-dl"><a href="tokens.csv" download>CSV</a> <a href="tokens.json" download>JSON</a></p>
+    <p class="year-licence">Free to quote with a link to tiesonchain.com/2026/. Figures from CoinGecko and the SEC in the price column belong to those sources; quote them from there.</p>
+  </section>
+  <footer><span>Independent. Not affiliated with any issuer. By <a href="https://www.linkedin.com/in/tioye">Stéphane Toué</a>, Luxembourg.</span><span><a href="mailto:hello@tiesonchain.com">Email</a> · <a href="https://x.com/tiesonchain">X</a> · <a href="https://bsky.app/profile/tiesonchain.bsky.social">Bluesky</a> · <a href="../feed.xml">RSS</a> · <a href="../data/index.json">Daily archive</a> · <a href="../data/latest.json">Latest (JSON)</a> · <a href="https://github.com/ties-onchain/ties-model">Code</a></span></footer>
+</main>
+<script>
+(() => {
+  const LATE_HOURS = 26;
+  const el = document.querySelector("[data-read]");
+  if (!el) return;
+  const hours = Math.round((Date.now() - Date.parse(el.dataset.read)) / 36e5);
+  if (Number.isFinite(hours) && hours >= 0) el.textContent += hours < 1 ? " (under an hour ago)" : ` (${hours} h ago)`;
+  if (hours >= LATE_HOURS) {  // computed in the reader's browser, so it shows even if the machine that publishes is down
+    const note = document.createElement("p");
+    note.className = "late";
+    note.textContent = `The nightly read is late: these figures are from ${el.textContent.split(" (")[0]}. They are not today's.`;
+    document.querySelector(".top").after(note);
+  }
+})();
+</script></body>
+</html>
