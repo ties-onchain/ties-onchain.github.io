@@ -537,7 +537,7 @@ Note: A private credit fund, not a money market fund, tokenized by Securitize
 | xlayer | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 0.000000 | ok | block 79292676; block 79292676 |
 | arc | JAAA | 0xad48f183e586e92a591a610397ebf534609df797 | 0.000000 | ok | block 37939882; block 37939882 |
 
-Note: A fund of AAA rated loans, not a money market fund, issued through Centrifuge. The tokens shown on Solana and Stellar are locked in two Ethereum accounts, so ties leaves those two chains out of the count: adding them would count 109.9M tokens twice
+Note: A fund of AAA rated loans, not a money market fund, issued through Centrifuge. Two Ethereum accounts hold the same amounts as the tokens shown on Solana and Stellar, so ties leaves those two chains out of the count: adding them would most likely count 109.9M tokens twice
 
 ### Securitize STAC (STAC)
 - Page: https://tiesonchain.com/f/stac.html
