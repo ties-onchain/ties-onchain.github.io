@@ -1,0 +1,25 @@
+{
+ "fund": "FDIT",
+ "taken": "2026-12-24T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "FDIT",
+   "address": "0x48ab4e39ac59f4e88974804b04a991b3a402717f",
+   "supply": "16109428.040000000000000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26703050",
+     "supply": "16109428.040000000000000000"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26703050",
+     "supply": "16109428.040000000000000000"
+    }
+   ]
+  }
+ ]
+}

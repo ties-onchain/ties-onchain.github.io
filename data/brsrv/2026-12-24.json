@@ -1,0 +1,63 @@
+{
+ "fund": "BRSRV",
+ "taken": "2026-12-24T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "BRSRV",
+   "address": "0x3078bcf707e457d3af2f938a2a478bbeea50a942",
+   "supply": "50734297.690000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26703018",
+     "supply": "50734297.690000"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26703018",
+     "supply": "50734297.690000"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "BRSRV",
+   "address": "9rX4yuAirQkm5JC26v3oSfGencsxwjB8kkmgf2dwWe9N",
+   "supply": "433108434.56",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 485557023",
+     "supply": "433108434.56"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 485557024",
+     "supply": "433108434.56"
+    }
+   ]
+  },
+  {
+   "chain": "tempo",
+   "class": "BRSRV",
+   "address": "0xe36e2e79beb1b7f618201eead6106a7d737695e3",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.tempo.xyz",
+     "as_of": "block 55480894",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "tempo.drpc.org",
+     "as_of": "block 55480894",
+     "supply": "0.000000"
+    }
+   ]
+  }
+ ]
+}

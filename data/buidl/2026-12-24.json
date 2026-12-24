@@ -1,0 +1,215 @@
+{
+ "fund": "BUIDL",
+ "taken": "2026-12-24T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "BUIDL",
+   "address": "0x7712c34205737192402172409a8f7ccef8aa2aec",
+   "supply": "158979493.617549",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "block 26702859",
+     "supply": "158979493.617549"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "block 26702859",
+     "supply": "158979493.617549"
+    }
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "class": "BUIDL-I",
+   "address": "0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041",
+   "supply": "1305221119.945100",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26702859",
+     "supply": "1305221119.945100"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26702859",
+     "supply": "1305221119.945100"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "BUIDL",
+   "address": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "supply": "249645818.83",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 485548291",
+     "supply": "249645818.83"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 485548292",
+     "supply": "249645818.83"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "BUIDL",
+   "address": "0x53fc82f14f009009b440a706e31c9021e1196a2f",
+   "supply": "319714318.050000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "block 104007890",
+     "supply": "319714318.050000"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "block 104007890",
+     "supply": "319714318.050000"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "BUIDL",
+   "address": "0x2d5bdc96d9c8aabbdb38c9a27398513e7e5ef84f",
+   "supply": "271207327.195000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "block 141289054",
+     "supply": "271207327.195000"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "block 141289054",
+     "supply": "271207327.195000"
+    }
+   ]
+  },
+  {
+   "chain": "aptos",
+   "class": "BUIDL",
+   "address": "0x50038be55be5b964cfa32cf128b5cf05f123959f286b4cc02b86cafd48945f89",
+   "supply": "48714163.250000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "fullnode.mainnet.aptoslabs.com",
+     "as_of": "ledger version 8642222377",
+     "supply": "48714163.250000"
+    },
+    {
+     "provider": "aptos-rest.publicnode.com",
+     "as_of": "ledger version 8642222377",
+     "supply": "48714163.250000"
+    }
+   ]
+  },
+  {
+   "chain": "optimism",
+   "class": "BUIDL",
+   "address": "0xa1cdab15bba75a80df4089cafba013e376957cf5",
+   "supply": "26689635.200000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.optimism.io",
+     "as_of": "block 161274096",
+     "supply": "26689635.200000"
+    },
+    {
+     "provider": "optimism.drpc.org",
+     "as_of": "block 161274096",
+     "supply": "26689635.200000"
+    }
+   ]
+  },
+  {
+   "chain": "tempo",
+   "class": "BUIDL",
+   "address": "0xb5ff12bd8010baef823d1bfa2ce6bdc0109cbb24",
+   "supply": "17254577.570000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.tempo.xyz",
+     "as_of": "block 55477392",
+     "supply": "17254577.570000"
+    },
+    {
+     "provider": "tempo.drpc.org",
+     "as_of": "block 55477392",
+     "supply": "17254577.570000"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "BUIDL",
+   "address": "0xa6525ae43edcd03dc08e775774dcabd3bb925872",
+   "supply": "12684714.310000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "block 536397339",
+     "supply": "12684714.310000"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "block 536397339",
+     "supply": "12684714.310000"
+    }
+   ]
+  },
+  {
+   "chain": "polygon",
+   "class": "BUIDL",
+   "address": "0x2893ef551b6dd69f661ac00f11d93e5dc5dc0e99",
+   "supply": "12839971.340000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "polygon.publicnode.com",
+     "as_of": "block 99628248",
+     "supply": "12839971.340000"
+    },
+    {
+     "provider": "polygon.drpc.org",
+     "as_of": "block 99628248",
+     "supply": "12839971.340000"
+    }
+   ]
+  },
+  {
+   "chain": "adi",
+   "class": "BUIDL",
+   "address": "0xe19e59c741ccf63238cb72f260e009e5d49150ce",
+   "supply": "299796.180000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.adifoundation.ai",
+     "as_of": "block 2329319",
+     "supply": "299796.180000"
+    },
+    {
+     "provider": "adi.drpc.org",
+     "as_of": "block 2329319",
+     "supply": "299796.180000"
+    }
+   ]
+  }
+ ]
+}

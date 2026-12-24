@@ -1,0 +1,63 @@
+{
+ "fund": "USTB",
+ "taken": "2026-12-24T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "USTB",
+   "address": "0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e",
+   "supply": "47773980.216519",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "block 26702986",
+     "supply": "47773980.216519"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "block 26702986",
+     "supply": "47773980.216519"
+    }
+   ]
+  },
+  {
+   "chain": "plume",
+   "class": "USTB",
+   "address": "0xE4fA682f94610cCd170680cc3B045d77D9E528a8",
+   "supply": "428209.117999",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.plume.org",
+     "as_of": "block 114523518",
+     "supply": "428209.117999"
+    },
+    {
+     "provider": "plume.drpc.org",
+     "as_of": "block 114523518",
+     "supply": "428209.117999"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "USTB",
+   "address": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
+   "supply": "58289.064185",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 485556732",
+     "supply": "58289.064185"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 485556733",
+     "supply": "58289.064185"
+    }
+   ]
+  }
+ ]
+}

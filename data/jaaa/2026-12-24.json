@@ -1,0 +1,177 @@
+{
+ "fund": "JAAA",
+ "taken": "2026-12-24T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "JAAA",
+   "address": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+   "supply": "334127525.681316",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26703050",
+     "supply": "334127525.681316"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26703050",
+     "supply": "334127525.681316"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "JAAA",
+   "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+   "supply": "250000001.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "block 104009563",
+     "supply": "250000001.000000"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "block 104009563",
+     "supply": "250000001.000000"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "JAAA",
+   "address": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+   "supply": "28150986.663944",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "block 74794650",
+     "supply": "28150986.663944"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "block 74794650",
+     "supply": "28150986.663944"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "JAAA",
+   "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+   "supply": "711110.333997",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "block 141294083",
+     "supply": "711110.333997"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "block 141294083",
+     "supply": "711110.333997"
+    }
+   ]
+  },
+  {
+   "chain": "monad",
+   "class": "JAAA",
+   "address": "0xad48f183e586e92a591a610397ebf534609df797",
+   "supply": "483418.078659",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.monad.xyz",
+     "as_of": "block 133702499",
+     "supply": "483418.078659"
+    },
+    {
+     "provider": "monad-mainnet.drpc.org",
+     "as_of": "block 133702499",
+     "supply": "483418.078659"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "JAAA",
+   "address": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "block 536404623",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "block 536404623",
+     "supply": "0.000000"
+    }
+   ]
+  },
+  {
+   "chain": "pharos",
+   "class": "JAAA",
+   "address": "0xad48f183e586e92a591a610397ebf534609df797",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.pharos.xyz",
+     "as_of": "block 26486377",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "pharos.drpc.org",
+     "as_of": "block 26486377",
+     "supply": "0.000000"
+    }
+   ]
+  },
+  {
+   "chain": "xlayer",
+   "class": "JAAA",
+   "address": "0xad48f183e586e92a591a610397ebf534609df797",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.xlayer.tech",
+     "as_of": "block 79379844",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "xlayer.drpc.org",
+     "as_of": "block 79379844",
+     "supply": "0.000000"
+    }
+   ]
+  },
+  {
+   "chain": "arc",
+   "class": "JAAA",
+   "address": "0xad48f183e586e92a591a610397ebf534609df797",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.mainnet.arc.io",
+     "as_of": "block 38113997",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "rpc.drpc.mainnet.arc.io",
+     "as_of": "block 38113997",
+     "supply": "0.000000"
+    }
+   ]
+  }
+ ]
+}
