@@ -326,7 +326,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-25T17:02:00+00:00" data-read="2026-12-25T17:02:00+00:00">25 Dec 2026, 17:02 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-25T21:30:00+00:00" data-read="2026-12-25T21:30:00+00:00">25 Dec 2026, 21:30 UTC</time></p></header>
   <section class="intro" aria-labelledby="q">
     <h1 id="q">Findings</h1>
     <p class="lede">What the nightly reads turned up, newest first. Each one is checked against the chain and, where there is one, the official record before it goes here, with links to the transactions or filings behind it. Free to quote with a link to the finding.</p>
@@ -335,7 +335,16 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
   
   <section class="findings" aria-labelledby="latest-h">
     <div class="sec-head"><h2 id="latest-h">Findings</h2></div>
-    <article class="finding" id="usdgo-jltxx-brsrv">
+    <article class="finding has-fig" id="buidl-solana-ethereum">
+      <div class="f-text">
+        <p class="when">2026-12-25 · <a href="f/buidl.html">BUIDL</a> · verified</p>
+        <h3>BlackRock&#x27;s fund went from 964 to 250 million on Solana since September, and it is bigger than before</h3>
+        <p>On 30 September there were 2.26 billion BUIDL tokens on all chains, on the evening of 25 December 2.42 billion. In between Solana went from 964.3 to 249.6 million, Avalanche from 486.5 to 319.7 million and Aptos from 161.8 to 48.7 million. Ethereum went from 443.2 million to 1.46 billion, BNB Chain from 146.6 to 271.2 million. The way there was not straight: by the end of November the fund was down to 1.55 billion. Since then Ethereum alone gained 1.06 billion while the other chains together lost 180 million. The September and November figures are rebuilt from each chain&#x27;s own history, the December ones are the nightly read.</p>
+        <p class="why"><strong>Why it matters.</strong> A headline of 25 December says 166 million of the fund went off Avalanche in 90 days. That is right, and in the same three months the whole fund grew by 161 million. One chain says where the holders keep their shares, not whether they want the fund. And when tokens are burned on one chain and issued on another, nothing on the chains says if it is the same holder.</p>
+        <p class="links"><a href="https://explorer.aptoslabs.com/txn/8022214324?network=mainnet" rel="noopener">100M burned on Aptos, 12 Nov</a> · <a href="https://solscan.io/tx/5FJ5ZdTP8m3KCWew4sibq8muWcYpzWh2i6Vimg6MTfgwRq6XgzoU8L9hiN8GmnRMPvim2eejPnAdmVoiyqo5wxye" rel="noopener">116.4M burned on Solana, 21 Dec</a> · <a href="https://etherscan.io/tx/0x3aae0e25fa5fe5f346caad768f390ed20016cbf3cc877da0622797f9765d23e7" rel="noopener">149.96M issued on Ethereum, 8 Dec</a> · <a href="https://tiesonchain.com/2026/tokens.csv" rel="noopener">Every chain at every month end (CSV)</a></p>
+      </div>
+      <figure><div class="cmp"><p class="cmp-k">BUIDL tokens on Solana and Ethereum</p><div class="cmp-row"><span class="cmp-l">Solana, 30 Sep</span><span class="cmp-bar"><i style="--w:0.65860;--i:0"></i></span><span class="cmp-v num">964,324,267.57</span></div><div class="cmp-row"><span class="cmp-l">Solana, 25 Dec</span><span class="cmp-bar"><i style="--w:0.17050;--i:1"></i></span><span class="cmp-v num">249,645,818.83</span></div><div class="cmp-row"><span class="cmp-l">Ethereum, 30 Sep</span><span class="cmp-bar"><i style="--w:0.30271;--i:2"></i></span><span class="cmp-v num">443,233,722.27</span></div><div class="cmp-row"><span class="cmp-l">Ethereum, 25 Dec</span><span class="cmp-bar"><i style="--w:1.00000;--i:3"></i></span><span class="cmp-v num">1,464,200,613.56</span></div></div></figure>
+    </article><article class="finding" id="usdgo-jltxx-brsrv">
       <div class="f-text">
         <p class="when">2026-12-24 · <a href="f/jltxx.html">JLTXX</a> · verified</p>
         <h3>USDGO took 290 million out of JPMorgan&#x27;s fund and put 433 million in BlackRock&#x27;s, in three days</h3>

@@ -1,0 +1,44 @@
+{
+ "fund": "STAC",
+ "taken": "2026-12-25T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "STAC",
+   "address": "0x51c2d74017390cbbd30550179a16a1c28f7210fc",
+   "supply": "102224.381708",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "block 26710188",
+     "supply": "102224.381708"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "block 26710188",
+     "supply": "102224.381708"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "STAC",
+   "address": "u49MwZqu4bHRHRsciaBarHK7JZDYGxuaNnwyMBdEKYk",
+   "supply": "205905.227108",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 485958702",
+     "supply": "205905.227108"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 485958703",
+     "supply": "205905.227108"
+    }
+   ]
+  }
+ ]
+}

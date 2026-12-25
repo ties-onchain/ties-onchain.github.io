@@ -1,6 +1,6 @@
 {
  "fund": "VLTXX",
- "taken": "2026-12-25T17:02Z",
+ "taken": "2026-12-25T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26708662",
+     "as_of": "finalized block 26710220",
      "supply": "5000541.910000"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26708662",
+     "as_of": "finalized block 26710220",
      "supply": "5000541.910000"
     }
    ]

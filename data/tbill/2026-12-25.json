@@ -1,0 +1,82 @@
+{
+ "fund": "TBILL",
+ "taken": "2026-12-25T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "TBILL",
+   "address": "0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+   "supply": "16327013.189864",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26710220",
+     "supply": "16327013.189864"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26710220",
+     "supply": "16327013.189864"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "TBILL",
+   "address": "0x5b4681f0d7a01b817675f25892d3ad73572fd1d9",
+   "supply": "217941772.693685289576077342",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "block 141486902",
+     "supply": "217941772.693685289576077342"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "block 141486902",
+     "supply": "217941772.693685289576077342"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "TBILL",
+   "address": "0xf84d28a8d28292842dd73d1c5f99476a80b6666a",
+   "supply": "0.000000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "block 536698489",
+     "supply": "0.000000"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "block 536698489",
+     "supply": "0.000000"
+    }
+   ]
+  },
+  {
+   "chain": "xrpl",
+   "class": "TBILL",
+   "address": "TBL-rJNE2NNz83GJYtWVLwMvchDWEon3huWnFn",
+   "supply": "9890971.837514543",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "xrplcluster.com",
+     "as_of": "validated ledger 109237554",
+     "supply": "9890971.837514543"
+    },
+    {
+     "provider": "s1.ripple.com:51234",
+     "as_of": "validated ledger 109237554",
+     "supply": "9890971.837514543"
+    }
+   ]
+  }
+ ]
+}
