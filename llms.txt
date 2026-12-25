@@ -1,8 +1,8 @@
 # ties
 
-> Independent nightly on-chain supply readings for 26 tokenized funds from 15 issuers, across 29 chains and 183 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 27 tokenized funds from 15 issuers, across 29 chains and 184 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-24T21:30Z. Site: https://tiesonchain.com
+Latest read: 2026-12-25T17:02Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -41,6 +41,7 @@ Latest read: 2026-12-24T21:30Z. Site: https://tiesonchain.com
 - [Fidelity FDIT](https://tiesonchain.com/f/fdit.html): Fidelity Treasury Digital Fund. Issuer: Fidelity. 1 contract, on 1 chain. Latest read 2026-12-24T21:30Z.
 - [Midas mTBILL](https://tiesonchain.com/f/mtbill.html): Midas US Treasury Bill Token. Issuer: Midas. 6 contracts, on 6 chains. Latest read 2026-12-24T21:30Z.
 - [OpenEden TBILL](https://tiesonchain.com/f/tbill.html): Treasury Bills Institutional Liquidity Limited. Issuer: OpenEden. 4 contracts, on 3 chains · 4 monitored. Latest read 2026-12-24T21:30Z.
+- [VanEck VLTXX](https://tiesonchain.com/f/vltxx.html): VanEck Automated U.S. Government Liquidity Trust. Issuer: VanEck, via Superstate. 1 contract, on 1 chain. Latest read 2026-12-25T17:02Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.

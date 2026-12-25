@@ -1963,6 +1963,22 @@
    }
   ]
  },
+ "VLTXX": {
+  "taken": "2026-12-25T17:02Z",
+  "rows": [
+   {
+    "chain": "ethereum",
+    "class": "VAULT",
+    "address": "0x85218Cc5416de2DA976490a921fADb5Da701f539",
+    "supply": "5000541.910000",
+    "status": "ok",
+    "as_of": [
+     "block 26708662",
+     "block 26708662"
+    ]
+   }
+  ]
+ },
  "WTGXX": {
   "taken": "2026-12-24T21:30Z",
   "rows": [

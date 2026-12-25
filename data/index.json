@@ -503,6 +503,9 @@
   "data/vbill/2026-12-23.json",
   "data/vbill/2026-12-24.json"
  ],
+ "VLTXX": [
+  "data/vltxx/2026-12-25.json"
+ ],
  "WTGXX": [
   "data/wtgxx/2026-12-23.json",
   "data/wtgxx/2026-12-24.json"

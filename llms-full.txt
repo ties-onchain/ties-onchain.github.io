@@ -1,13 +1,13 @@
 # ties (full)
 
-> Independent nightly on-chain supply readings for 26 tokenized funds from 15 issuers, across 29 chains and 183 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 27 tokenized funds from 15 issuers, across 29 chains and 184 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
 ## Summary
-- Funds: 26
+- Funds: 27
 - Issuers: 15 (BlackRock; Franklin Templeton; Spiko; Ondo Finance; Circle; Janus Henderson; WisdomTree; Superstate; JPMorgan; VanEck; Apollo; Securitize; Fidelity; Midas; OpenEden)
 - Chains: 29 (adi, aptos, arbitrum, arc, avalanche, base, bsc, celo, ethereum, etherlink, ink, mantle, monad, near, noble, oasis, optimism, pharos, plume, polygon, rootstock, sei, solana, starknet, stellar, sui, tempo, xlayer, xrpl)
-- Contracts: 183
-- Latest read: 2026-12-24T21:30Z (UTC)
+- Contracts: 184
+- Latest read: 2026-12-25T17:02Z (UTC)
 - Site: https://tiesonchain.com
 - Contact: hello@tiesonchain.com
 
@@ -609,3 +609,18 @@ Note: Issued by Midas Software GmbH in Germany. Midas's smart contracts registry
 | xrpl | TBILL | TBL-rJNE2NNz83GJYtWVLwMvchDWEon3huWnFn | 9890971.837514543 | ok | validated ledger 109215284; validated ledger 109215284 |
 
 Note: A British Virgin Islands fund, invested by BNY. On the XRP Ledger 1000 units of TBL are one TBILL. There is also an empty Solana contract that OpenEden doesn't list, so it isn't read here
+
+### VanEck VLTXX (VLTXX)
+- Page: https://tiesonchain.com/f/vltxx.html
+- Full name: VanEck Automated U.S. Government Liquidity Trust
+- Issuer: VanEck, via Superstate
+- Latest read: 2026-12-25T17:02Z (UTC)
+- Contracts: 1 on 1 chain (ethereum)
+- Daily archive: https://tiesonchain.com/data/vltxx/2026-12-25.json
+- Latest snapshot: https://tiesonchain.com/data/latest.json
+
+| Chain | Class | Address | Supply | Status | As of |
+|---|---|---|---|---|---|
+| ethereum | VAULT | 0x85218Cc5416de2DA976490a921fADb5Da701f539 | 5000541.910000 | ok | block 26708662; block 26708662 |
+
+Note: The tokens are called VAULT, one token is one fund share. In its first week half of the fund was held as book-entry shares that are on no chain, so the tokens are not the whole fund. Not the same fund as VBILL
