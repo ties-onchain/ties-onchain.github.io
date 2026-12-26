@@ -1,6 +1,6 @@
 {
  "fund": "UKTBL",
- "taken": "2026-12-26T00:06Z",
+ "taken": "2026-12-26T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26710761",
+     "as_of": "block 26717211",
      "supply": "8658.85738"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26710761",
+     "as_of": "block 26717211",
      "supply": "8658.85738"
     }
    ]
@@ -30,12 +30,12 @@
    "reads": [
     {
      "provider": "polygon.publicnode.com",
-     "as_of": "block 99692029",
+     "as_of": "block 99743903",
      "supply": "10362.19541"
     },
     {
      "provider": "polygon.drpc.org",
-     "as_of": "block 99692029",
+     "as_of": "block 99743903",
      "supply": "10362.19541"
     }
    ]
@@ -49,12 +49,12 @@
    "reads": [
     {
      "provider": "arb1.arbitrum.io",
-     "as_of": "block 536719994",
+     "as_of": "block 536973694",
      "supply": "1641151.54756"
     },
     {
      "provider": "arb-pokt.nodies.app",
-     "as_of": "block 536719994",
+     "as_of": "block 536973694",
      "supply": "1641151.54756"
     }
    ]
@@ -68,12 +68,12 @@
    "reads": [
     {
      "provider": "starknet-rpc.publicnode.com",
-     "as_of": "block 20082078",
+     "as_of": "block 20128681",
      "supply": "9311.08610"
     },
     {
      "provider": "api.zan.top",
-     "as_of": "block 20082078",
+     "as_of": "block 20128681",
      "supply": "9311.08610"
     }
    ]
@@ -87,12 +87,12 @@
    "reads": [
     {
      "provider": "mainnet.base.org",
-     "as_of": "block 75261126",
+     "as_of": "block 75649029",
      "supply": "9507.11471"
     },
     {
      "provider": "base.drpc.org",
-     "as_of": "block 75261126",
+     "as_of": "block 75649029",
      "supply": "9507.11471"
     }
    ]
@@ -106,12 +106,12 @@
    "reads": [
     {
      "provider": "node.mainnet.etherlink.com",
-     "as_of": "block 61280613",
+     "as_of": "block 61302498",
      "supply": "0.00000"
     },
     {
      "provider": "rpc.ankr.com",
-     "as_of": "block 61280613",
+     "as_of": "block 61302498",
      "supply": "0.00000"
     }
    ]
@@ -125,12 +125,12 @@
    "reads": [
     {
      "provider": "soroban-rpc.mainnet.stellar.gateway.fm",
-     "as_of": "ledger 66190429",
+     "as_of": "ledger 66205987",
      "supply": "7030354.85077"
     },
     {
      "provider": "rpc.lightsail.network",
-     "as_of": "ledger 66190429",
+     "as_of": "ledger 66205987",
      "supply": "7030354.85077"
     }
    ]
@@ -144,12 +144,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26710761",
+     "as_of": "finalized block 26717211",
      "supply": "48006.01425"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26710761",
+     "as_of": "finalized block 26717211",
      "supply": "48006.01425"
     }
    ]
@@ -163,12 +163,12 @@
    "reads": [
     {
      "provider": "polygon.publicnode.com",
-     "as_of": "block 99692051",
+     "as_of": "block 99743945",
      "supply": "0.00000"
     },
     {
      "provider": "polygon.drpc.org",
-     "as_of": "block 99692051",
+     "as_of": "block 99743945",
      "supply": "0.00000"
     }
    ]
@@ -182,12 +182,12 @@
    "reads": [
     {
      "provider": "arb1.arbitrum.io",
-     "as_of": "block 536719994",
+     "as_of": "block 536974896",
      "supply": "0.00000"
     },
     {
      "provider": "arb-pokt.nodies.app",
-     "as_of": "block 536719994",
+     "as_of": "block 536974896",
      "supply": "0.00000"
     }
    ]
@@ -201,12 +201,12 @@
    "reads": [
     {
      "provider": "starknet-rpc.publicnode.com",
-     "as_of": "block 20082097",
+     "as_of": "block 20128718",
      "supply": "0.00000"
     },
     {
      "provider": "api.zan.top",
-     "as_of": "block 20082097",
+     "as_of": "block 20128718",
      "supply": "0.00000"
     }
    ]
@@ -220,12 +220,12 @@
    "reads": [
     {
      "provider": "mainnet.base.org",
-     "as_of": "block 75261126",
+     "as_of": "block 75651001",
      "supply": "0.00000"
     },
     {
      "provider": "base.drpc.org",
-     "as_of": "block 75261126",
+     "as_of": "block 75651001",
      "supply": "0.00000"
     }
    ]
@@ -239,12 +239,12 @@
    "reads": [
     {
      "provider": "node.mainnet.etherlink.com",
-     "as_of": "block 61280632",
+     "as_of": "block 61302511",
      "supply": "0.00000"
     },
     {
      "provider": "rpc.ankr.com",
-     "as_of": "block 61280632",
+     "as_of": "block 61302511",
      "supply": "0.00000"
     }
    ]
@@ -266,12 +266,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 485991680",
+     "as_of": "finalized slot 486351753",
      "supply": "0"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 485991681",
+     "as_of": "finalized slot 486351755",
      "supply": "0"
     }
    ]
@@ -285,12 +285,12 @@
    "reads": [
     {
      "provider": "api.mainnet-beta.solana.com",
-     "as_of": "finalized slot 485991687",
+     "as_of": "finalized slot 486351761",
      "supply": "0"
     },
     {
      "provider": "solana-mainnet.gateway.tatum.io",
-     "as_of": "finalized slot 485991688",
+     "as_of": "finalized slot 486351762",
      "supply": "0"
     }
    ]

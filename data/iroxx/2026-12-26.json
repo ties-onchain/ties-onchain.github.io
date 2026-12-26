@@ -1,6 +1,6 @@
 {
  "fund": "IROXX",
- "taken": "2026-12-26T00:09Z",
+ "taken": "2026-12-26T21:30Z",
  "rows": [
   {
    "chain": "ethereum",
@@ -11,12 +11,12 @@
    "reads": [
     {
      "provider": "ethereum-rpc.publicnode.com",
-     "as_of": "block 26710761",
+     "as_of": "finalized block 26717305",
      "supply": "2150540.830000"
     },
     {
      "provider": "eth.drpc.org",
-     "as_of": "block 26710761",
+     "as_of": "finalized block 26717305",
      "supply": "2150540.830000"
     }
    ]
