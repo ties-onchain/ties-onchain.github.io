@@ -326,7 +326,7 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
 </head>
 <body>
 <main class="page">
-  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-25T21:30:00+00:00" data-read="2026-12-25T21:30:00+00:00">25 Dec 2026, 21:30 UTC</time></p></header>
+  <header class="top"><p class="mark"><a href="./"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="./">Funds</a><a href="findings.html" aria-current="page">Findings</a><a href="method.html">Method</a></nav><p class="stamp">Read <time datetime="2026-12-26T00:09:00+00:00" data-read="2026-12-26T00:09:00+00:00">26 Dec 2026, 00:09 UTC</time></p></header>
   <section class="intro" aria-labelledby="q">
     <h1 id="q">Findings</h1>
     <p class="lede">What the nightly reads turned up, newest first. Each one is checked against the chain and, where there is one, the official record before it goes here, with links to the transactions or filings behind it. Free to quote with a link to the finding.</p>
@@ -335,7 +335,16 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
   
   <section class="findings" aria-labelledby="latest-h">
     <div class="sec-head"><h2 id="latest-h">Findings</h2></div>
-    <article class="finding has-fig" id="buidl-solana-ethereum">
+    <article class="finding has-fig" id="spiko-arbitrum">
+      <div class="f-text">
+        <p class="when">2026-12-26 · <a href="f/safo.html">SAFO</a> · verified</p>
+        <h3>168 million dollars of Spiko&#x27;s funds went from Base and Polygon to Arbitrum in under seven hours</h3>
+        <p>On 16 December, from 15:18 UTC, 991 wallets on Base and Polygon sent their Spiko shares to one collecting address on each chain, where the tokens were burned. By 21:43 the same amounts had been issued on Arbitrum and passed on to new wallets. We compared them one by one: all 1,457 holdings are there again, same fund, same number of shares to the last decimal. Together that is 151,321,485.53 shares, about 168 million dollars at that day&#x27;s prices, 131 million of it from Polygon. 336 of the wallets had more than one holding, and each of these sets arrived together in one new wallet. The largest single holding was 6.9 million shares of the euro swap fund. Ordinary redemptions on the two chains in those two days came to 0.7 million shares.</p>
+        <p class="why"><strong>Why it matters.</strong> BSCN reported the Polygon side on 23 December as a 91% drop, and noted that nobody had disclosed whether the holders took cash or moved to another chain. For this day the chains give the answer: the shares were not cashed in, they changed chain. We found no announcement and no reason for it. Spiko&#x27;s prospectus says an investor may choose the chain when subscribing, so who decided this move is a question for Spiko. No chain shows who owns a wallet. What ties the old ones to the new ones is the amounts, arriving in the same sets.</p>
+        <p class="links"><a href="https://polygonscan.com/tx/0xcc991f56bc057160074a0800e2c0833beae8c71188c71eb986e5f4f3aa8bcc91" rel="noopener">6.9M sent in on Polygon</a> · <a href="https://polygonscan.com/tx/0x0cc8e19e09997f3390591033bb8975f2b29057eb5f3514594ebfb9c1701738cb" rel="noopener">burned there</a> · <a href="https://arbiscan.io/tx/0x16c3d539e4c02d8307fbeafcb20b001b0a0fced910eea633716c64403e729e0b" rel="noopener">the same 6.9M on Arbitrum</a> · <a href="https://basescan.org/tx/0xdb4121f29e78c95b62b7231fd3757927349a68535a74fc911a700e011a8e5f18" rel="noopener">3.7M sent in on Base</a> · <a href="https://arbiscan.io/tx/0x23f2dd5cff2a098958a8618d5b7cb166fd7601ea80e282fa5763d10a10b8167a" rel="noopener">the same 3.7M on Arbitrum</a> · <a href="https://bsc.news/news/polygon-pol-rwa-value-143-million" rel="noopener">BSCN, 23 December</a> · <a href="https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf" rel="noopener">Spiko&#x27;s prospectus</a></p>
+      </div>
+      <figure><svg class="flow" viewBox="0 0 560 104" role="img" aria-label="Polygon, Base to Arbitrum, 168M in total"><text x="0" y="29" class="f-l">Polygon</text><text x="168" y="29" class="f-v" text-anchor="end">−131M</text><path d="M180 24 C 300 24, 300 52.0, 404 52.0" class="f-p" style="--i:0"/><text x="0" y="69" class="f-l">Base</text><text x="168" y="69" class="f-v" text-anchor="end">−37M</text><path d="M180 64 C 300 64, 300 52.0, 404 52.0" class="f-p" style="--i:1"/><rect x="404" y="18.0" width="156" height="68" rx="10" class="f-box"/><text x="482" y="46.0" text-anchor="middle" class="f-bt">Arbitrum</text><text x="482" y="72.0" text-anchor="middle" class="f-bv">+168M</text></svg></figure>
+    </article><article class="finding has-fig" id="buidl-solana-ethereum">
       <div class="f-text">
         <p class="when">2026-12-25 · <a href="f/buidl.html">BUIDL</a> · verified</p>
         <h3>BlackRock&#x27;s fund went from 964 to 250 million on Solana since September, and it is bigger than before</h3>

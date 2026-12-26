@@ -1,8 +1,8 @@
 # ties
 
-> Independent nightly on-chain supply readings for 27 tokenized funds from 15 issuers, across 29 chains and 184 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
+> Independent nightly on-chain supply readings for 28 tokenized funds from 16 issuers, across 29 chains and 192 contracts. Read from two independent public providers at finalized state. Not affiliated with any issuer. Not investment advice.
 
-Latest read: 2026-12-25T21:30Z. Site: https://tiesonchain.com
+Latest read: 2026-12-26T00:09Z. Site: https://tiesonchain.com
 
 ## Data
 - [Latest snapshot JSON](https://tiesonchain.com/data/latest.json): on-chain supply and status for every fund, chain and contract in the latest nightly read.
@@ -25,9 +25,9 @@ Latest read: 2026-12-25T21:30Z. Site: https://tiesonchain.com
 - [Franklin gBENJI](https://tiesonchain.com/f/gbenji.html): Franklin OnChain U.S. Government Money Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts, on 1 chain. Latest read 2026-12-25T21:30Z.
 - [Franklin sgBENJI](https://tiesonchain.com/f/sgbenji.html): Franklin OnChain U.S. Dollar Short-Term Money Market Fund. Issuer: Franklin Templeton. 2 contracts, on 2 chains. Latest read 2026-12-25T21:30Z.
 - [Franklin eBENJI](https://tiesonchain.com/f/ebenji.html): Franklin OnChain Euro Liquidity Fund, Luxembourg share classes. Issuer: Franklin Templeton. 2 contracts, on 1 chain. Latest read 2026-12-25T21:30Z.
-- [Spiko USTBL](https://tiesonchain.com/f/ustbl.html): Spiko US T-Bills Money Market Fund. Issuer: Spiko. 15 contracts, on 7 chains · 8 monitored. Latest read 2026-12-25T21:30Z.
-- [Spiko UKTBL](https://tiesonchain.com/f/uktbl.html): Spiko UK T-Bills Money Market Fund. Issuer: Spiko. 15 contracts, on 6 chains · 8 monitored. Latest read 2026-12-25T21:30Z.
-- [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 34 contracts, on 8 chains. Latest read 2026-12-25T21:30Z.
+- [Spiko USTBL](https://tiesonchain.com/f/ustbl.html): Spiko US T-Bills Money Market Fund. Issuer: Spiko. 16 contracts, on 7 chains · 8 monitored. Latest read 2026-12-26T00:03Z.
+- [Spiko UKTBL](https://tiesonchain.com/f/uktbl.html): Spiko UK T-Bills Money Market Fund. Issuer: Spiko. 16 contracts, on 6 chains · 8 monitored. Latest read 2026-12-26T00:06Z.
+- [Spiko SAFO](https://tiesonchain.com/f/safo.html): Spiko Amundi Overnight Swap Fund. Issuer: Spiko. 39 contracts, on 8 chains. Latest read 2026-12-26T00:01Z.
 - [WisdomTree WTGXX](https://tiesonchain.com/f/wtgxx.html): WisdomTree Treasury Money Market Digital Fund. Issuer: WisdomTree. 8 contracts, on 8 chains. Latest read 2026-12-25T21:30Z.
 - [Superstate USTB](https://tiesonchain.com/f/ustb.html): Invesco Short Duration US Government Securities Fund. Issuer: Superstate. 3 contracts, on 3 chains. Latest read 2026-12-25T21:30Z.
 - [BlackRock BRSRV](https://tiesonchain.com/f/brsrv.html): BlackRock Daily Reinvestment Stablecoin Reserve Vehicle. Issuer: BlackRock. 3 contracts, on 2 chains · 3 monitored. Latest read 2026-12-25T21:30Z.
@@ -42,6 +42,7 @@ Latest read: 2026-12-25T21:30Z. Site: https://tiesonchain.com
 - [Midas mTBILL](https://tiesonchain.com/f/mtbill.html): Midas US Treasury Bill Token. Issuer: Midas. 6 contracts, on 6 chains. Latest read 2026-12-25T21:30Z.
 - [OpenEden TBILL](https://tiesonchain.com/f/tbill.html): Treasury Bills Institutional Liquidity Limited. Issuer: OpenEden. 4 contracts, on 3 chains · 4 monitored. Latest read 2026-12-25T21:30Z.
 - [VanEck VLTXX](https://tiesonchain.com/f/vltxx.html): VanEck Automated U.S. Government Liquidity Trust. Issuer: VanEck, via Superstate. 1 contract, on 1 chain. Latest read 2026-12-25T21:30Z.
+- [Invesco IROXX](https://tiesonchain.com/f/iroxx.html): Invesco Stablecoin Reserves Onchain Fund. Issuer: Invesco, via Superstate. 1 contract, on 1 chain. Latest read 2026-12-26T00:09Z.
 
 ## Method
 Every night ties reads each tokenized fund's supply directly from the chain, from two independent public providers at finalized state, and checks the token name the contract reports on-chain.

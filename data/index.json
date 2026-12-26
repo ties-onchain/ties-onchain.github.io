@@ -242,6 +242,10 @@
   "data/ibenji/2026-12-24.json",
   "data/ibenji/2026-12-25.json"
  ],
+ "IROXX": [
+  "data/iroxx/2026-12-25.json",
+  "data/iroxx/2026-12-26.json"
+ ],
  "JAAA": [
   "data/jaaa/2026-12-23.json",
   "data/jaaa/2026-12-24.json",
@@ -351,7 +355,8 @@
   "data/safo/2026-12-22.json",
   "data/safo/2026-12-23.json",
   "data/safo/2026-12-24.json",
-  "data/safo/2026-12-25.json"
+  "data/safo/2026-12-25.json",
+  "data/safo/2026-12-26.json"
  ],
  "SGBENJI": [
   "data/sgbenji/2026-11-24.json",
@@ -415,7 +420,8 @@
   "data/uktbl/2026-12-22.json",
   "data/uktbl/2026-12-23.json",
   "data/uktbl/2026-12-24.json",
-  "data/uktbl/2026-12-25.json"
+  "data/uktbl/2026-12-25.json",
+  "data/uktbl/2026-12-26.json"
  ],
  "USDY": [
   "data/usdy/2026-11-16.json",
@@ -482,7 +488,8 @@
   "data/ustbl/2026-12-22.json",
   "data/ustbl/2026-12-23.json",
   "data/ustbl/2026-12-24.json",
-  "data/ustbl/2026-12-25.json"
+  "data/ustbl/2026-12-25.json",
+  "data/ustbl/2026-12-26.json"
  ],
  "USYC": [
   "data/usyc/2026-11-20.json",
