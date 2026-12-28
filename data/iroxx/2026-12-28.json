@@ -1,0 +1,25 @@
+{
+ "fund": "IROXX",
+ "taken": "2026-12-28T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "IROXX",
+   "address": "0x216099c3F392c870e47eAD51EF9376A57bc77AdF",
+   "supply": "2150986.530000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26731608",
+     "supply": "2150986.530000"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26731608",
+     "supply": "2150986.530000"
+    }
+   ]
+  }
+ ]
+}
