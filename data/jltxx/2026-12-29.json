@@ -1,0 +1,44 @@
+{
+ "fund": "JLTXX",
+ "taken": "2026-12-29T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "JLTXX",
+   "address": "0x09864f52b035ae22ee739dfa5c748fa080d07bd8",
+   "supply": "28527734.29",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26738721",
+     "supply": "28527734.29"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26738721",
+     "supply": "28527734.29"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "JLTXX",
+   "address": "J4cTuCH6frt4AnEmKfMS2k8hsUf7K94PV62sjUJno8Cz",
+   "supply": "389339119.58",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 487552489",
+     "supply": "389339119.58"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 487552495",
+     "supply": "389339119.58"
+    }
+   ]
+  }
+ ]
+}
