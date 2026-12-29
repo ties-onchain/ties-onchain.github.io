@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Franklin BENJI on 28 Dec 2026: every mint and burn</title>
+<meta name="description" content="Every mint and burn of Franklin BENJI on 2026-12-28, on every chain, classified and linked to its transaction.">
+<link rel="alternate" type="application/rss+xml" title="ties: moves and events" href="../../feed.xml">
+<link rel="icon" type="image/png" href="/brand/favicon.png">
+<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Lab-notebook ledger: one column, summary first, then one ledger per fund, method last. Plex Sans + Plex Mono as one instrument family; ink of the post images, one teal for verification. */
+:root {
+  --bg: oklch(0.99 0 0); --fg: oklch(0.18 0 0); --fg-2: oklch(0.43 0.004 200); --rule: oklch(0.905 0.003 200);
+  --wash: oklch(0.962 0.004 200); --ok: oklch(0.47 0.09 185); --warn: oklch(0.55 0.19 32);
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: oklch(0.165 0.003 200); --fg: oklch(0.955 0 0); --fg-2: oklch(0.74 0.006 200); --rule: oklch(0.29 0.004 200);
+  --wash: oklch(0.215 0.004 200); --ok: oklch(0.78 0.1 180); --warn: oklch(0.72 0.16 35); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: oklch(0.165 0.003 200); --fg: oklch(0.955 0 0); --fg-2: oklch(0.74 0.006 200); --rule: oklch(0.29 0.004 200);
+  --wash: oklch(0.215 0.004 200); --ok: oklch(0.78 0.1 180); --warn: oklch(0.72 0.16 35); color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 400 1rem/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+.page { max-width: 64rem; margin: 0 auto; padding-block: 0 3rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 4rem; }
+a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; transition: text-decoration-color 150ms ease; }
+@media (hover: hover) and (pointer: fine) { a:hover { text-decoration-color: currentColor; } }
+:focus-visible { outline: 2px solid var(--ok); outline-offset: 3px; border-radius: 2px; }
+
+.top { position: sticky; top: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2rem;
+  padding: 0.875rem 0; border-bottom: 1px solid var(--rule); background: color-mix(in oklch, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); }
+.mark { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.03em; margin: 0; }
+.mark a { text-decoration: none; }
+/* Two masks so each strand takes the theme's colours: ink strand = text colour, block strand = accent. */
+.logo { display: inline-block; position: relative; width: 1.5rem; height: 1.5rem; vertical-align: -0.3rem; margin-right: 0.45rem; }
+.logo::before, .logo::after { content: ""; position: absolute; inset: 0; background: var(--fg);
+  -webkit-mask: url(/brand/logo-ink.png) center / contain no-repeat; mask: url(/brand/logo-ink.png) center / contain no-repeat; }
+.logo::after { background: var(--ok); -webkit-mask-image: url(/brand/logo-teal.png); mask-image: url(/brand/logo-teal.png); }
+.nav { display: flex; gap: 1.25rem; font-size: 0.875rem; font-weight: 500; }
+.nav a { color: var(--fg-2); text-decoration: none; padding-block: 0.25rem; }
+.nav a[aria-current] { color: var(--fg); box-shadow: inset 0 -2px 0 var(--fg); }
+@media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--fg); } }
+html { scroll-padding-top: 4.5rem; }
+.stamp { margin: 0 0 0 auto; color: var(--fg-2); font: 400 0.8125rem var(--mono); display: inline-flex; align-items: center; gap: 0.5rem; }
+.fund-head h1 { font-size: 2.25rem; letter-spacing: -0.035em; margin: 0; line-height: 1.1; }
+.crumbs { margin: -2.5rem 0 -2rem; font-size: 0.8125rem; color: var(--fg-2); }
+.crumbs a { color: var(--fg-2); }
+.crumbs-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin-top: -2.5rem; }
+.crumbs-row .crumbs { margin: 0; }
+.eyebrow { margin: 0; font: 500 0.8125rem var(--mono); color: var(--ok); letter-spacing: 0.02em; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1rem 0 0; border-top: 1px solid var(--fg); }
+.stats div { padding: 0.875rem 1rem 0 0; }
+.stats div + div { border-left: 1px solid var(--rule); padding-left: 1rem; }
+.stats dt { font-size: 0.8125rem; color: var(--fg-2); }
+.stats dd { margin: 0.125rem 0 0; font: 500 2rem/1.1 var(--mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 2rem; margin-bottom: 0.75rem; }
+.sec-head h2 { font-size: 1.25rem; }
+.register, .changes { display: grid; gap: 0.75rem; min-width: 0; }
+.reg { min-width: 58rem; }
+.reg thead th { font-size: 0.75rem; text-transform: none; white-space: nowrap; }
+.reg tbody tr { position: relative; }
+.reg th[scope="row"] { font-weight: 600; }
+.fund-link { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.go { display: inline-block; margin-left: 0.4em; color: var(--fg-2); transition: transform 160ms ease-out; }  /* says "opens", on touch too */
+@media (hover: hover) and (pointer: fine) { .reg tbody tr { cursor: pointer; } .reg tbody tr:hover .fund-link { text-decoration-color: currentColor; } .reg tbody tr:hover .go { transform: translateX(3px); color: var(--fg); } }
+@media (prefers-reduced-motion: reduce) { .go { transition: none; } }
+.reg th, .reg td { padding-block: 0.625rem; }
+.short .more, .phone { display: none; }
+.reg-more { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; font-size: 0.875rem; color: var(--fg-2); }
+.reg-more[hidden] { display: none; }
+.reg-more button { font: 500 0.9375rem var(--sans); color: var(--fg); background: var(--bg); border: 1px solid var(--fg); border-radius: 8px;
+  padding: 0.625rem 1rem; min-height: 2.75rem; cursor: pointer; transition: background-color 150ms ease, transform 120ms ease-out; }
+.reg-more button:active { transform: scale(0.98); }
+@media (hover: hover) and (pointer: fine) { .reg-more button:hover { background: var(--wash); } }
+.reg-more span { flex: 1 1 20rem; max-width: 72ch; text-wrap: pretty; }
+.exc-more summary, .finding summary { cursor: pointer; padding: 0.75rem 0; font-size: 0.875rem; font-weight: 500; }
+.finding details > p { margin-bottom: 0.75rem; }
+.exceptions h3 { margin: 1rem 0 0; font-size: 1rem; }
+.mism td { font-size: 0.875rem; }
+.mism th[scope="row"] { font-weight: 600; white-space: nowrap; }
+.mism th[scope="row"] a { text-decoration-color: var(--rule); }
+.mism .says { color: var(--fg-2); min-width: 18rem; text-wrap: pretty; }
+.alt.info { color: var(--fg-2); }
+.alt { display: block; font: 400 0.75rem var(--sans); color: var(--warn); margin-top: 0.15rem; white-space: nowrap; }
+.fund-link::after { content: ""; position: absolute; inset: 0; }  /* the whole row opens the fund */
+.issuer { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--fg-2); max-width: 22ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reg td.tok { font: 500 1rem var(--mono); letter-spacing: -0.02em; }
+.where-c { min-width: 9rem; }
+.strip { display: flex; gap: 1px; height: 0.5rem; width: 8rem; border-radius: 2px; overflow: hidden; }
+.strip i { flex: var(--w) 1 0; min-width: 2px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg)); }
+.where-c .n { display: block; font-size: 0.75rem; color: var(--fg-2); margin-top: 0.3rem; }
+.trend .spark { width: 6rem; height: 1.75rem; }
+.trend .spark circle { r: 2; }
+.chip { display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap; padding: 0.2rem 0.5rem 0.2rem 0.375rem;
+  border-radius: 4px; font: 500 0.75rem/1.2 var(--mono); position: relative; z-index: 1; vertical-align: middle; }
+.chip .ico { width: 0.875rem; height: 0.875rem; }
+.chip.ok { color: var(--ok); background: color-mix(in oklch, var(--ok) 11%, var(--bg)); }
+.chip.warn { color: var(--warn); background: color-mix(in oklch, var(--warn) 11%, var(--bg)); }
+.chip.quiet { color: var(--fg-2); background: var(--wash); padding-left: 0.5rem; }
+.checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.check { background: var(--bg); padding: 1rem 1.125rem; display: grid; gap: 0.25rem; align-content: start; }
+.check p { margin: 0; }
+.ck { font-size: 0.75rem; color: var(--fg-2); font-weight: 500; }
+.cv { display: flex; align-items: center; gap: 0.375rem; font: 500 1.125rem var(--mono); letter-spacing: -0.02em; }
+.check.ok .cv { color: var(--ok); } .check.warn .cv { color: var(--warn); } .check.quiet .cv { color: var(--fg-2); }
+.cn { font-size: 0.8125rem; color: var(--fg-2); }
+.others-nav { display: grid; gap: 0.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.others-nav p { margin: 0; }
+.others-nav div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.others-nav a { text-decoration: none; font-size: 0.875rem; padding: 0.3rem 0.7rem; border: 1px solid var(--rule); border-radius: 999px; transition: border-color 150ms ease; }
+.others-nav a[aria-current] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+@media (hover: hover) and (pointer: fine) { .others-nav a:hover { border-color: var(--fg-2); } }
+.exceptions, .moves { display: grid; gap: 0.75rem; min-width: 0; }
+.exc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.exc { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr); gap: 0.375rem 1.25rem; padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.exc p { margin: 0; }
+.exc-head { font-weight: 600; text-wrap: pretty; }
+.exc-head a { text-decoration-color: var(--rule); }
+.exc-why { color: var(--fg-2); font-size: 0.875rem; margin-top: 0.25rem; max-width: 72ch; }
+.a-sub { color: var(--fg); font-weight: 500; }
+.finding .why strong { color: var(--fg); font-weight: 600; }
+.exc-body { color: var(--fg-2); font-size: 0.9375rem; max-width: 72ch; text-wrap: pretty; }
+.exc-body, .reconciled { font-variant-numeric: tabular-nums; }
+.reconciled { display: flex; gap: 0.5rem; align-items: start; margin: 0.25rem 0 0; color: var(--ok); font-size: 0.9375rem; font-weight: 500; }
+.reconciled .ico { margin-top: 0.2rem; }
+.fund .exc-list { border-top: 0; }
+.movt { min-width: 40rem; }
+.movt td:first-child { white-space: nowrap; }
+.movt .k-redemption { color: var(--fg); }
+.alerts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 3rem; align-items: center;
+  border: 1px solid var(--rule); border-radius: 12px; padding: 2rem; background: var(--wash); }
+.a-copy { display: grid; gap: 0.75rem; }
+.a-copy h2 { font-size: 1.5rem; letter-spacing: -0.025em; }
+.a-copy p { margin: 0; color: var(--fg-2); max-width: 52ch; text-wrap: pretty; }
+.a-copy .a-contact { color: var(--fg); font-weight: 500; }
+.cta { display: inline-block; margin-top: 0.25rem; padding: 0.625rem 1rem; border-radius: 8px; background: var(--fg); color: var(--bg);
+  text-decoration: none; font-weight: 600; font-size: 0.9375rem; transition: transform 160ms var(--ease-out); }
+.cta:active { transform: scale(0.97); }
+.alert-card { margin: 0; background: var(--bg); border: 1px solid var(--rule); border-left: 3px solid var(--warn); border-radius: 8px; padding: 1.125rem 1.25rem;
+  display: grid; gap: 0.5rem; box-shadow: 0 1px 2px oklch(0 0 0 / 0.04), 0 8px 24px oklch(0 0 0 / 0.06); }
+.alert-card p { margin: 0; }
+.a-meta { display: flex; justify-content: space-between; gap: 1rem; font: 500 0.75rem var(--mono); color: var(--fg-2); }
+.a-head { font-weight: 600; }
+.a-body { font-size: 0.875rem; color: var(--fg-2); font-variant-numeric: tabular-nums; }
+.a-link { font: 400 0.75rem var(--mono); color: var(--fg-2); }
+.hist { display: grid; gap: 0.5rem; }
+.hist-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; }
+.hist-plot { position: relative; height: 11rem; padding: 0 3.5rem 0 0; cursor: crosshair; outline-offset: 4px; touch-action: pan-y; }
+.hist-plot svg { width: calc(100% - 3.5rem); height: 100%; display: block; overflow: visible; position: absolute; inset: 0 3.5rem 0 0; }
+.h-base { stroke: var(--rule); stroke-width: 1; }
+.h-area { fill: var(--wash); }
+.h-line { fill: none; stroke: var(--fg); stroke-width: 2; stroke-linejoin: round; }
+.h-cross { stroke: var(--fg-2); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; }
+.hist-plot.on .h-cross { opacity: 1; }
+.h-dot { position: absolute; width: 0.625rem; height: 0.625rem; margin: -0.3125rem; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 2px var(--bg); pointer-events: none; }
+.hist-plot .h-dot { left: 0; }
+.h-tip { position: absolute; top: 0; transform: translateX(0.75rem); display: none; grid-template-columns: auto auto; gap: 0.125rem 1rem;
+  background: var(--fg); color: var(--bg); padding: 0.5rem 0.75rem; border-radius: 6px; font: 400 0.75rem/1.4 var(--mono); white-space: nowrap; pointer-events: none; z-index: 2; }
+.hist-plot.on .h-tip { display: grid; }
+.h-tip.flip { transform: translateX(calc(-100% - 0.75rem)); }
+.h-tip b { grid-column: 1; font-weight: 600; }
+.h-tip .tt { grid-column: 2; text-align: right; font-weight: 600; }
+.h-tip span:nth-child(odd):not(.tt) { opacity: 0.75; }
+.h-x, .h-y { position: absolute; font: 400 0.75rem var(--mono); color: var(--fg-2); }
+.h-x { bottom: 0; } .h-x0 { left: 0; } .h-x1 { right: 3.5rem; }
+.h-y { right: 0; } .h-y1 { top: 0.25rem; } .h-y0 { bottom: 1.25rem; }
+.changes > p.quiet { margin: 0; font-size: 0.9375rem; }
+.changes .quiet a, .mv-name a { color: inherit; }
+.late { margin: 0; padding: 0.75rem 1rem; border-radius: 8px; background: var(--wash); color: var(--warn); font-weight: 500; }
+
+.intro { display: grid; gap: 1rem; }
+h1 { font-size: 3rem; line-height: 1.04; font-weight: 600; letter-spacing: -0.04em; margin: 0; max-width: 22ch; text-wrap: balance; }
+.lede { color: var(--fg-2); max-width: 62ch; margin: 0; font-size: 1.0625rem; text-wrap: pretty; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+th, td { padding: 0.875rem 1rem 0.875rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: middle; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; padding-block: 0.5rem; }
+tbody tr { transition: background-color 150ms ease; }
+@media (hover: hover) and (pointer: fine) { tbody tr:hover { background: var(--wash); } }
+.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.unit.num { white-space: normal; }  /* four currencies on one line pushed the page past a phone's edge */
+td.num { font-weight: 600; }
+.summary th[scope="row"] { font-weight: 600; }
+
+.fund { display: grid; gap: 1.25rem; min-width: 0; scroll-margin-top: 1.5rem; }
+.fund-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem;
+  border-bottom: 2px solid var(--fg); padding-bottom: 1.25rem; }
+.who { display: grid; gap: 0.375rem; justify-items: start; min-width: 0; }
+h2 { font-size: 1.625rem; line-height: 1.15; margin: 0; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.full { margin: 0; color: var(--fg-2); font-size: 0.9375rem; max-width: 62ch; }
+.pill { display: inline-flex; align-items: center; gap: 0.375rem; margin: 0.375rem 0 0; padding: 0.25rem 0.75rem 0.25rem 0.5rem;
+  border-radius: 999px; font-size: 0.8125rem; font-weight: 500; background: var(--wash); }
+.pill.ok, .conf.ok { color: var(--ok); }
+.pill.warn, .conf.warn, tr.flag td.num { color: var(--warn); }
+.ico { width: 1rem; height: 1rem; flex: none; }
+.total { text-align: right; display: grid; gap: 0.125rem; }
+.big { font-size: 2.125rem; font-weight: 700; letter-spacing: -0.02em; margin: 0; line-height: 1.1; }
+.unit, .delta, .note { margin: 0; color: var(--fg-2); font-size: 0.875rem; }
+.spark { width: 100%; max-width: 20rem; height: 3.5rem; display: block; }
+.spark-cap { margin: 0.375rem 0 0; color: var(--fg-2); font-size: 0.8125rem; }
+
+.scroll { overflow-x: auto; min-width: 0; }
+.ledger { min-width: 44rem; }
+.ledger tbody th { font-weight: 400; }
+.chain { display: block; font-weight: 600; }
+.cls { font-weight: 500; font-size: 0.75rem; color: var(--fg-2); background: var(--wash); border-radius: 4px; padding: 0.0625rem 0.375rem; margin-left: 0.25rem; }
+.how, .addr { display: block; font-family: var(--mono); font-size: 0.75rem; color: var(--fg-2); line-height: 1.5; }
+.share { width: 30%; }
+.share { white-space: nowrap; }
+.bar { display: inline-block; vertical-align: middle; width: calc(100% - 3.5rem); height: 0.375rem; background: var(--wash); border-radius: 999px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: calc(var(--w) * 100%); min-width: 2px; background: var(--fg); border-radius: inherit; }
+.pct { display: inline-block; width: 3.5rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--fg-2); font-size: 0.8125rem; }
+.conf { white-space: nowrap; font-size: 0.875rem; font-weight: 500; }
+.conf .ico { vertical-align: -0.2em; margin-right: 0.25rem; }
+@keyframes grow { from { transform: scaleX(0); } }
+
+.findings { display: grid; gap: 0; }
+.findings > h2, .changes > h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.finding { display: grid; gap: 1.5rem 3rem; padding-block: 2rem; border-top: 1px solid var(--rule); align-items: center; }
+.finding.has-fig { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.f-text { display: grid; gap: 0.625rem; min-width: 0; }
+.finding h3 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -0.025em; margin: 0; text-wrap: balance; }
+.finding p { margin: 0; color: var(--fg-2); text-wrap: pretty; max-width: 60ch; }
+.finding .when { font-size: 0.8125rem; color: var(--ok); font-weight: 500; }
+.finding .links { font-size: 0.875rem; }
+.finding figure { margin: 0; min-width: 0; }
+.flow { width: 100%; height: auto; display: block; overflow: visible; }
+.f-l { fill: var(--fg); font: 500 17px var(--sans); }
+.f-v { fill: var(--fg-2); font: 400 15px var(--mono); }
+.f-p { fill: none; stroke: var(--fg); stroke-opacity: 0.4; stroke-width: 1.5; stroke-dasharray: 260; animation: draw 900ms var(--ease-out) both; animation-delay: calc(var(--i) * 60ms); }
+.f-box { fill: var(--fg); }
+.f-bt { fill: var(--bg); font: 500 16px var(--sans); }
+.f-bv { fill: var(--bg); font: 700 23px var(--sans); }
+@keyframes draw { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
+.cmp { display: grid; gap: 0.875rem; }
+.cmp-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); }
+.cmp-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.25rem 1rem; align-items: center; }
+.cmp-l { font-size: 0.875rem; font-weight: 500; }
+.cmp-bar { height: 0.875rem; background: var(--wash); border-radius: 999px; overflow: hidden; grid-row: span 2; }
+.cmp-bar i { display: block; height: 100%; width: calc(var(--w) * 100%); background: var(--fg); border-radius: inherit;
+  transform-origin: left center; animation: grow 800ms var(--ease-out) both; animation-delay: calc(var(--i) * 120ms); }
+.cmp-row:last-child .cmp-bar i { background: var(--ok); }
+.cmp-v { font-size: 0.8125rem; color: var(--fg-2); }
+.changes { display: grid; gap: 0.75rem; }
+.mv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem 3rem; }
+.mv-fund { display: grid; gap: 0.5rem; align-content: start; }
+.mv-name { margin: 0; font-weight: 600; }
+.mv-fund > p.quiet { margin: 0; }
+.mv-list { list-style: none; margin: 0; padding: 0; }
+.mv-list li { display: grid; grid-template-columns: 1fr auto 6.5rem; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--rule); font-size: 0.9375rem; }
+.mv-d { font-weight: 600; }
+.mv-list .quiet { text-align: right; }
+.where { display: grid; gap: 0.625rem; }
+.where-k { margin: 0; font-size: 0.8125rem; color: var(--fg-2); font-weight: 500; }
+.where-bar { display: flex; gap: 2px; height: 2.5rem; border-radius: 8px; overflow: hidden; }
+.where-bar i { flex: var(--w) 1 0; min-width: 3px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg));
+  transform-origin: left center; animation: grow 800ms var(--ease-out) both; }
+.where-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.375rem 1.25rem; font-size: 0.875rem; }
+.where-legend li { display: inline-flex; align-items: center; gap: 0.375rem; }
+.where-legend b { width: 0.625rem; height: 0.625rem; border-radius: 2px; background: color-mix(in oklch, var(--fg) var(--k), var(--bg)); }
+.where-legend .num { color: var(--fg-2); }
+.chg { font-weight: 400; color: var(--fg-2); }
+.recon { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.recon h3 { font-size: 1.0625rem; margin: 0; }
+.recon .note { max-width: 70ch; }
+.ledger.others { min-width: 0; }
+.chg.off { color: var(--warn); }
+.chg.exact { color: var(--ok); }
+.mv { font-size: 0.6875rem; vertical-align: 0.1em; }
+.quiet { color: var(--fg-2); }
+.method { display: grid; gap: 1.25rem; border-top: 1px solid var(--rule); padding-top: 2rem; }
+.method h2 { font-size: 1.25rem; }
+.method dl { display: grid; grid-template-columns: 7rem 1fr; gap: 0.75rem 1.5rem; margin: 0; max-width: 46rem; }
+.method dt { font-weight: 600; }
+.method dd { margin: 0; color: var(--fg-2); }
+.method p { margin: 0; color: var(--fg-2); max-width: 62ch; text-wrap: pretty; }
+
+footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--rule); padding-top: 1rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
+
+@media (max-width: 48rem) {
+  .exc { grid-template-columns: 1fr; }
+  .alerts { grid-template-columns: 1fr; padding: 1.25rem; }
+  .stamp { margin-left: 0; width: 100%; font-size: 0.75rem; }
+  .reg { min-width: 0; }
+  .reg thead { display: none; }
+  .reg tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.375rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+  .reg tbody th { flex: 1 1 0; min-width: 0; }
+  .reg td.tok { text-align: right; }
+  .reg tbody th, .reg tbody td { padding: 0; border: 0; }
+  .reg td.where-c { flex: 1 0 7rem; order: 1; min-width: 0; display: flex; align-items: center; gap: 0.5rem; }
+  .reg tbody tr::after { content: ""; flex: 1 0 100%; order: 0; }  /* name and count on one line, checks on the next */
+  .reg td:has(> .chip) { order: 2; }
+  .reg td:has(> .chip.quiet) { display: none; }  /* "n/a" says nothing without its column head */
+  .mism thead { display: none; }
+  .mism tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+  .mism tbody th, .mism tbody td { padding: 0; border: 0; text-align: left; }
+  .mism tbody th { flex: 1; }
+  .mism .off { order: 0; } .mism .cg, .mism .on { order: 1; font-size: 0.8125rem; } .mism .says { order: 2; flex: 1 0 100%; min-width: 0; }
+  .mism .cg { margin-right: auto; } .mism .cg::before { content: "CoinGecko "; } .mism .on::before { content: "chains "; }
+  .mism .cg::before, .mism .on::before { color: var(--fg-2); }
+  .movt { min-width: 0; }
+  .movt thead { display: none; }
+  .movt tbody tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.125rem 0.75rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+  .movt tbody th, .movt tbody td { padding: 0; border: 0; order: 2; font-size: 0.8125rem; }
+  .movt tbody th { order: 0; flex: 1; font-size: 0.9375rem; font-weight: 600; } .movt tbody .num { order: 0; font-size: 0.9375rem; }
+  .movt tbody tr::after { content: ""; flex: 1 0 100%; order: 1; }
+  .phone { display: inline; }
+  .reg .where-c .n { margin: 0; }
+  .reg .strip { flex: 1; width: auto; }
+  .reg .trend { display: none; }
+  .checks { grid-template-columns: 1fr; }
+}
+@media (max-width: 40rem) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stats dd { font-size: 1.625rem; }
+  .finding.has-fig { grid-template-columns: 1fr; }
+  .finding h3 { font-size: 1.4rem; }
+  .ledger { min-width: 0; }
+  .chains .addr, .chains th:nth-child(4), .chains td:nth-child(4), .recon-t th:nth-child(5), .recon-t td:nth-child(5), .conf .ctext { display: none; }
+  .flows-t th:nth-child(3), .flows-t td:nth-child(3), .flows-t th:nth-child(6), .flows-t td:nth-child(6) { display: none; }
+  .cmp-row { grid-template-columns: 1fr; }
+  .mv-list li { grid-template-columns: 1fr auto; }
+  .mv-list .quiet { display: none; }
+  .page { gap: 3rem; }
+  h1 { font-size: 2.125rem; }
+  .total, .total .num { text-align: left; justify-items: start; }
+  .big { font-size: 1.75rem; }
+  .method dl { grid-template-columns: 1fr; gap: 0.25rem; }
+  .method dd { margin-bottom: 0.75rem; }
+}
+@media (prefers-reduced-motion: reduce) { .where-bar i, .cmp-bar i, .f-p { animation: none; } tbody tr, a { transition: none; } }
+</style>
+<meta property="og:title" content="Franklin BENJI on 28 Dec 2026: every mint and burn">
+<meta property="og:description" content="Every mint and burn of Franklin BENJI on 2026-12-28, on every chain, classified and linked to its transaction.">
+<meta property="og:url" content="https://tiesonchain.com/e/benji/2026-12-28.html">
+<meta property="og:image" content="https://tiesonchain.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tiesonchain">
+<link rel="canonical" href="https://tiesonchain.com/e/benji/2026-12-28.html">
+<meta name="robots" content="noindex, follow">
+<script>window.goatcounter={no_onload:navigator.webdriver===true}</script>
+<script data-goatcounter="https://wooweather.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body><style>
+tr:target { background: var(--wash); box-shadow: inset 3px 0 0 var(--ok); }
+.evt { min-width: 48rem; }
+.evt .k-unknown { color: var(--warn); }
+.evt a.at { font-variant-numeric: tabular-nums; }
+.evt .mono { font-family: var(--mono); font-size: 0.8125rem; color: var(--fg-2); }
+.days { display: flex; gap: 1rem; margin: 0; font-size: 0.875rem; color: var(--fg-2); }
+.page > section { min-width: 0; }
+.evt .sub { display: none; }
+@media (max-width: 40rem) {
+  .evt { min-width: 0; }
+  .evt th:nth-child(2), .evt td:nth-child(2), .evt th:nth-child(5), .evt td:nth-child(5), .evt th:nth-child(6), .evt td:nth-child(6) { display: none; }
+  .evt .sub { display: block; font-size: 0.75rem; color: var(--fg-2); }
+}
+</style>
+<main class="page">
+  <header class="top"><p class="mark"><a href="../../"><i class="logo" aria-hidden="true"></i>ties</a></p><nav class="nav" aria-label="Site"><a href="../../" aria-current="page">Funds</a><a href="../../findings.html">Findings</a><a href="../../method.html">Method</a></nav></header>
+  <div class="crumbs-row"><p class="crumbs"><a href="../../">Funds</a> / <a href="../../f/benji.html">Franklin BENJI</a> / Events</p><p class="days"><a href="2026-12-27.html">← 2026-12-27</a></p></div>
+  <section class="intro" aria-labelledby="q">
+    <h1 id="q">Franklin BENJI on 28 Dec 2026</h1>
+    <p class="lede">Every mint and burn of the fund's tokens that UTC day, on Stellar, Base, Arbitrum, Ethereum, Avalanche, Polygon, Aptos, Solana, classified by ties. The time of each event is its permanent link; the transaction opens in the chain's explorer.</p>
+    <div class="scroll"><table class="summary">
+      <thead><tr><th scope="col">Kind</th><th scope="col" class="num">Events</th><th scope="col" class="num">Tokens</th></tr></thead>
+      <tbody><tr><th scope="row">Subscription</th><td class="num">12</td><td class="num">1,603,065.00</td></tr><tr><th scope="row">Redemption</th><td class="num">8</td><td class="num">88,009,396.76</td></tr><tr><th scope="row">Dividend</th><td class="num">1,045</td><td class="num">121,468.26</td></tr></tbody>
+    </table></div>
+  </section>
+  <section aria-label="Events">
+    <div class="scroll"><table class="ledger evt">
+      <thead><tr><th scope="col">UTC</th><th scope="col">Chain</th><th scope="col">Kind</th><th scope="col" class="num">Tokens</th><th scope="col">Holder</th><th scope="col">Transaction</th></tr></thead>
+      <tbody><tr id="stellar-284472520286236674"><td><a class="at" href="#stellar-284472520286236674" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/075b46e1c405cc20fa05fed0c922b1d85657f423ebee9183d23ecb32faaa3221" rel="noopener">075b46e1…aa3221</a></span></td><td class="num">+100.00</td><td class="mono" title="GDMHKNHBODG4IDZPYNITJP6QH3QVGJNUEZRIWVKAJPPIVRO7KRWZ2STW">GDMHKNHB…WZ2STW</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/075b46e1c405cc20fa05fed0c922b1d85657f423ebee9183d23ecb32faaa3221" rel="noopener">075b46e1…aa3221</a></td></tr><tr id="stellar-284472520286269442"><td><a class="at" href="#stellar-284472520286269442" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/af177b044624fb3eab85aa483244f7b650f02b60ddb4bcd349687b29c4b4616d" rel="noopener">af177b04…b4616d</a></span></td><td class="num">−1,394.50</td><td class="mono" title="GCUS3L3KZCZR63JURGBLZDNFE2BXDLA3BUQRCR76L5HLTHQX4BIWLKX5">GCUS3L3K…IWLKX5</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/af177b044624fb3eab85aa483244f7b650f02b60ddb4bcd349687b29c4b4616d" rel="noopener">af177b04…b4616d</a></td></tr><tr id="stellar-284472520286515202"><td><a class="at" href="#stellar-284472520286515202" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/de445f2797c49e69aa5283c6f49871d47cf3308e87426b7f1520e4820be205cd" rel="noopener">de445f27…e205cd</a></span></td><td class="num">+25.00</td><td class="mono" title="GD5RO3ESM5SEQWZZBVNB6EVTKWMTK44ZI2QZN5RH4M4KRZ6KEDNZSW3P">GD5RO3ES…NZSW3P</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/de445f2797c49e69aa5283c6f49871d47cf3308e87426b7f1520e4820be205cd" rel="noopener">de445f27…e205cd</a></td></tr><tr id="stellar-284472520286629890"><td><a class="at" href="#stellar-284472520286629890" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/72467059dd7727a66b28b7ba8b22493e341ae8ee0abb979d67a2b1b6ecd31504" rel="noopener">72467059…d31504</a></span></td><td class="num">+15.00</td><td class="mono" title="GATKK6QR7CJTWFJW4RVFZWFTHMTYOSPA2CLZYHBSYRF73ALWKOIFQJGW">GATKK6QR…IFQJGW</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/72467059dd7727a66b28b7ba8b22493e341ae8ee0abb979d67a2b1b6ecd31504" rel="noopener">72467059…d31504</a></td></tr><tr id="stellar-284472520287309826"><td><a class="at" href="#stellar-284472520287309826" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/750b04bc50d3bfcf4cb075d445ccc2a978c9b2f01853ae7ffa977a0229110d9e" rel="noopener">750b04bc…110d9e</a></span></td><td class="num">+500.00</td><td class="mono" title="GDWGHPPUS7MZRLBB3GVJIIFVBCEUQ6INZMRMTW7LRZEJO6YIDTQPJV3L">GDWGHPPU…QPJV3L</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/750b04bc50d3bfcf4cb075d445ccc2a978c9b2f01853ae7ffa977a0229110d9e" rel="noopener">750b04bc…110d9e</a></td></tr><tr id="stellar-284472520287371266"><td><a class="at" href="#stellar-284472520287371266" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/d64212534b78b76cc09f5b87eb59b700b98126d638b4deb8bb9fb648fd4b7c43" rel="noopener">d6421253…4b7c43</a></span></td><td class="num">+400.00</td><td class="mono" title="GADTKKKTS34GBTLW7ZNO53EYORD5TNJYMSM7KMOWQCC2L3LGQRQH2MTB">GADTKKKT…QH2MTB</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/d64212534b78b76cc09f5b87eb59b700b98126d638b4deb8bb9fb648fd4b7c43" rel="noopener">d6421253…4b7c43</a></td></tr><tr id="stellar-284472520287551490"><td><a class="at" href="#stellar-284472520287551490" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/a2e21dc4d3c02e659b0e029bbcac675634b4d74fa0fa2db10ef6b016b80fb370" rel="noopener">a2e21dc4…0fb370</a></span></td><td class="num">+25.00</td><td class="mono" title="GBADTHJW6EBYNKSIVMTZYDJXI6XVSWPT3OGCO6YD7VPVPS5CR7BIRH4C">GBADTHJW…BIRH4C</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/a2e21dc4d3c02e659b0e029bbcac675634b4d74fa0fa2db10ef6b016b80fb370" rel="noopener">a2e21dc4…0fb370</a></td></tr><tr id="stellar-284472520287694850"><td><a class="at" href="#stellar-284472520287694850" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/2ceb0a9326861b153ffe674e8005eb7c4f3e5c2310227e527b90082bc55df509" rel="noopener">2ceb0a93…5df509</a></span></td><td class="num">+100.00</td><td class="mono" title="GBHUJPWCD23JLCJHG2KNETNZC4S7FAZIRTBMFYSC5N6UT243SE27GJTS">GBHUJPWC…27GJTS</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/2ceb0a9326861b153ffe674e8005eb7c4f3e5c2310227e527b90082bc55df509" rel="noopener">2ceb0a93…5df509</a></td></tr><tr id="stellar-284472520288067586"><td><a class="at" href="#stellar-284472520288067586" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/3734b4dbc2cd33dc91e50fd80f3a4941207614d3c4703a70948bb2123be11fc8" rel="noopener">3734b4db…e11fc8</a></span></td><td class="num">+200.00</td><td class="mono" title="GCA3GKNURAZMCUWHG5A77G65P47ZJI6VSMFAYV3X7AY6MHR534KVFKC7">GCA3GKNU…KVFKC7</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/3734b4dbc2cd33dc91e50fd80f3a4941207614d3c4703a70948bb2123be11fc8" rel="noopener">3734b4db…e11fc8</a></td></tr><tr id="stellar-284472520288374786"><td><a class="at" href="#stellar-284472520288374786" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/cfdb436d62a64909f128e4dd2fb856f23105632a3ecc40587f44a6b58180f585" rel="noopener">cfdb436d…80f585</a></span></td><td class="num">+100.00</td><td class="mono" title="GCH7TAZD5VADQXFPR74UIEBTHOC73UBEDKAAPJP3QERTHX7LKYJ26M5Y">GCH7TAZD…J26M5Y</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/cfdb436d62a64909f128e4dd2fb856f23105632a3ecc40587f44a6b58180f585" rel="noopener">cfdb436d…80f585</a></td></tr><tr id="stellar-284472520288489474"><td><a class="at" href="#stellar-284472520288489474" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/0f7cd0ecc2b65bfbcdba70472cf59306682a08c669b6b1aea052b7f09e95d717" rel="noopener">0f7cd0ec…95d717</a></span></td><td class="num">+200.00</td><td class="mono" title="GC7V6KYV6LIIVM342KEQEGXDS65WJLDDNXFCF6LBAUQIS56ADTPSLXSN">GC7V6KYV…PSLXSN</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/0f7cd0ecc2b65bfbcdba70472cf59306682a08c669b6b1aea052b7f09e95d717" rel="noopener">0f7cd0ec…95d717</a></td></tr><tr id="stellar-284472520289026050"><td><a class="at" href="#stellar-284472520289026050" title="Permanent link to this event">12:31:25</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/6a9f82e4ff115d06d06d9cf7d09ca228af3cb407a344b03a68b0a8762faeeb80" rel="noopener">6a9f82e4…aeeb80</a></span></td><td class="num">+1,400.00</td><td class="mono" title="GDJVY553ZKDRLEBUTHEGZ37CNUFGONXUTVWLSCQXPLOQNB43WER4FOFR">GDJVY553…R4FOFR</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/6a9f82e4ff115d06d06d9cf7d09ca228af3cb407a344b03a68b0a8762faeeb80" rel="noopener">6a9f82e4…aeeb80</a></td></tr><tr id="stellar-284482171078377474"><td><a class="at" href="#stellar-284482171078377474" title="Permanent link to this event">15:38:42</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/164e3b42ba0b8c552e595f156e609f6a77e391a0acbfac66c5bb3b2625b39915" rel="noopener">164e3b42…b39915</a></span></td><td class="num">−5,000,000.00</td><td class="mono" title="GDB6N6R2UVW66UFQY2VK4F6SS4IXQVH272UP2ATMMH75Z7WKG7BPAPIN">GDB6N6R2…BPAPIN</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/164e3b42ba0b8c552e595f156e609f6a77e391a0acbfac66c5bb3b2625b39915" rel="noopener">164e3b42…b39915</a></td></tr><tr id="stellar-284485190439989250"><td><a class="at" href="#stellar-284485190439989250" title="Permanent link to this event">16:37:18</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/bbf01caea476812f449af446f433b6f0255e7ae05151308b2af8d4c9fc2e3371" rel="noopener">bbf01cae…2e3371</a></span></td><td class="num">−7,000.00</td><td class="mono" title="GABA7ZQYWJ2YVFCSTLE3K4IYSH2BTLJXVOI3NOIEYP6QB3H76YY6MK5W">GABA7ZQY…Y6MK5W</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/bbf01caea476812f449af446f433b6f0255e7ae05151308b2af8d4c9fc2e3371" rel="noopener">bbf01cae…2e3371</a></td></tr><tr id="stellar-284487196189552642"><td><a class="at" href="#stellar-284487196189552642" title="Permanent link to this event">17:16:14</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/f5ae602a0a8fc6e76fccfdd2699b82462b0e61f4d5d2a1b715aadf3321754ae8" rel="noopener">f5ae602a…754ae8</a></span></td><td class="num">−1,900,000.00</td><td class="mono" title="GBHOURFCPGS5JZWERBFUIAEYJ4OFNL4JWGNIYMZGDLXFWEMFN7V2VIMF">GBHOURFC…V2VIMF</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/f5ae602a0a8fc6e76fccfdd2699b82462b0e61f4d5d2a1b715aadf3321754ae8" rel="noopener">f5ae602a…754ae8</a></td></tr><tr id="stellar-284487221960011778"><td><a class="at" href="#stellar-284487221960011778" title="Permanent link to this event">17:16:44</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/95e19d9222d5a42dcb06f7bd85683eb2ed1bb17e168ecf11fabacec38dfaf0c7" rel="noopener">95e19d92…faf0c7</a></span></td><td class="num">−6,100,000.00</td><td class="mono" title="GBQOB2LV27UQGDYUGBUYQMJHUGPKQNM7FMFLCCCIU23Q422ZSRE5P446">GBQOB2LV…E5P446</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/95e19d9222d5a42dcb06f7bd85683eb2ed1bb17e168ecf11fabacec38dfaf0c7" rel="noopener">95e19d92…faf0c7</a></td></tr><tr id="stellar-284488823981944834"><td><a class="at" href="#stellar-284488823981944834" title="Permanent link to this event">17:47:49</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/2b724426db50646e8458bfaacabd53732cfb3ac13806f18e9e60075645e2d2ac" rel="noopener">2b724426…e2d2ac</a></span></td><td class="num">−75,000,000.00</td><td class="mono" title="GDHK25FXUAEX4RXCHJXK2RDGRKFVWO25FX72MA2XHXX57BUW42ZSJ36I">GDHK25FX…ZSJ36I</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/2b724426db50646e8458bfaacabd53732cfb3ac13806f18e9e60075645e2d2ac" rel="noopener">2b724426…e2d2ac</a></td></tr><tr id="stellar-284488832572133378"><td><a class="at" href="#stellar-284488832572133378" title="Permanent link to this event">17:47:59</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-subscription">Subscription<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/4e5fe4004d28f3bcb98cfc403d8964d45e65745347ac368cdddd3ac652d1b96d" rel="noopener">4e5fe400…d1b96d</a></span></td><td class="num">+1,600,000.00</td><td class="mono" title="GBEQV6SQSQT2SWPVI4TKWV2WF47VWYLMYD53ANKTYODKX6Q6PR5ZPLMU">GBEQV6SQ…5ZPLMU</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/4e5fe4004d28f3bcb98cfc403d8964d45e65745347ac368cdddd3ac652d1b96d" rel="noopener">4e5fe400…d1b96d</a></td></tr><tr id="stellar-284491040187052034"><td><a class="at" href="#stellar-284491040187052034" title="Permanent link to this event">18:30:49</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/d306dd58ecb8f3016e5933d68cfbcb6805aed5a0f23001337ecd6871b5f29e17" rel="noopener">d306dd58…f29e17</a></span></td><td class="num">−2.26</td><td class="mono" title="GD4E3W2ATAHCVYHKQNIZQGDP2HN5V2NXQWROCAUSADS4C5BRPTJOXOPK">GD4E3W2A…JOXOPK</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/d306dd58ecb8f3016e5933d68cfbcb6805aed5a0f23001337ecd6871b5f29e17" rel="noopener">d306dd58…f29e17</a></td></tr><tr id="stellar-284492977215246338"><td><a class="at" href="#stellar-284492977215246338" title="Permanent link to this event">19:08:24</a><span class="sub">Stellar</span></td><td>Stellar</td><td class="k-redemption">Redemption<span class="sub mono"><a href="https://stellar.expert/explorer/public/tx/647b3737ed2d12092b5b22d3990b1a90236b4c25329b4cbca9dce451beb54f5f" rel="noopener">647b3737…b54f5f</a></span></td><td class="num">−1,000.00</td><td class="mono" title="GBPVFDMGEYM3FWDJOWPAF4PMR3P2JL63YQKAFLU7L7KP7Y75KTM6IIL6">GBPVFDMG…M6IIL6</td><td class="mono"><a href="https://stellar.expert/explorer/public/tx/647b3737ed2d12092b5b22d3990b1a90236b4c25329b4cbca9dce451beb54f5f" rel="noopener">647b3737…b54f5f</a></td></tr><tr><td class="quiet">23:02<span class="sub">Solana</span></td><td>Solana</td><td>Dividend<span class="sub">1 holder</span></td><td class="num">+58.61</td><td class="quiet" colspan="2">1 holder, listed in the JSON</td></tr><tr><td class="quiet">23:03<span class="sub">Base</span></td><td>Base</td><td>Dividend<span class="sub">4 holders</span></td><td class="num">+3,169.98</td><td class="quiet" colspan="2">4 holders, each listed in the JSON</td></tr><tr><td class="quiet">23:04<span class="sub">Avalanche</span></td><td>Avalanche</td><td>Dividend<span class="sub">4 holders</span></td><td class="num">+242.81</td><td class="quiet" colspan="2">4 holders, each listed in the JSON</td></tr><tr><td class="quiet">23:04<span class="sub">Aptos</span></td><td>Aptos</td><td>Dividend<span class="sub">1 holder</span></td><td class="num">+1,694.54</td><td class="quiet" colspan="2">1 holder, listed in the JSON</td></tr><tr><td class="quiet">23:05<span class="sub">Polygon</span></td><td>Polygon</td><td>Dividend<span class="sub">3 holders</span></td><td class="num">+0.62</td><td class="quiet" colspan="2">3 holders, each listed in the JSON</td></tr><tr><td class="quiet">23:06<span class="sub">Arbitrum</span></td><td>Arbitrum</td><td>Dividend<span class="sub">8 holders</span></td><td class="num">+2,389.81</td><td class="quiet" colspan="2">8 holders, each listed in the JSON</td></tr><tr><td class="quiet">23:07 to 23:08<span class="sub">Stellar</span></td><td>Stellar</td><td>Dividend<span class="sub">1,021 holders</span></td><td class="num">+112,068.07</td><td class="quiet" colspan="2">1,021 holders, each listed in the JSON</td></tr><tr><td class="quiet">23:08<span class="sub">Ethereum</span></td><td>Ethereum</td><td>Dividend<span class="sub">3 holders</span></td><td class="num">+1,843.82</td><td class="quiet" colspan="2">3 holders, each listed in the JSON</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="method" aria-labelledby="method-h">
+    <h2 id="method-h">How events are classified</h2>
+    <dl>
+      <dt>Subscription</dt><dd>A mint outside the nightly dividend run.</dd>
+      <dt>Dividend</dt><dd>A mint inside the nightly run (about 1,000 single mints on Stellar), one per holder per night.</dd>
+      <dt>Redemption</dt><dd>A burn, or on Stellar tokens sent back to the issuer.</dd>
+      <dt>Chain move</dt><dd>A burn on one chain and the same amount minted on another within minutes, or the issuer's own cross-chain label. Nets to zero for the fund; the summary counts the tokens once.</dd>
+      <dt>Unclassified</dt><dd>Touches the supply but fits no rule. Listed, never dropped.</dd>
+    </dl>
+    <p>Rules can improve; an event keeps its link when its label changes, and every change to a published event is listed with its date in <a href="../../data/changes.json">changes.json</a>. <a href="../../data/benji/events/2026-12-28.json">This day as JSON</a>.</p>
+  </section>
+  <footer><span>Independent. Not affiliated with any issuer. By <a href="https://www.linkedin.com/in/tioye">Stéphane Toué</a>, Luxembourg.</span><span><a href="mailto:hello@tiesonchain.com">Email</a> · <a href="https://x.com/tiesonchain">X</a> · <a href="https://bsky.app/profile/tiesonchain.bsky.social">Bluesky</a> · <a href="../../feed.xml">RSS</a> · <a href="../../data/index.json">Daily archive</a> · <a href="../../data/latest.json">Latest (JSON)</a> · <a href="https://github.com/ties-onchain/ties-model">Code</a></span></footer>
+</main></body>
+</html>
