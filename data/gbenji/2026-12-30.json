@@ -1,0 +1,44 @@
+{
+ "fund": "GBENJI",
+ "taken": "2026-12-30T21:30Z",
+ "rows": [
+  {
+   "chain": "stellar",
+   "class": "gBENJI",
+   "address": "gBENJI-GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP",
+   "supply": "50607891.8184943",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "horizon.stellar.org",
+     "as_of": "ledger 66275056",
+     "supply": "50607891.8184943"
+    },
+    {
+     "provider": "horizon.stellar.lobstr.co",
+     "as_of": "ledger 66275056",
+     "supply": "50607891.8184943"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "grBENJI",
+   "address": "grBENJI-GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ",
+   "supply": "2084629.9442248",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "horizon.stellar.org",
+     "as_of": "ledger 66275056",
+     "supply": "2084629.9442248"
+    },
+    {
+     "provider": "horizon.stellar.lobstr.co",
+     "as_of": "ledger 66275057",
+     "supply": "2084629.9442248"
+    }
+   ]
+  }
+ ]
+}

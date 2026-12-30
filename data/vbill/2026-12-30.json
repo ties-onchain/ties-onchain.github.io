@@ -1,0 +1,82 @@
+{
+ "fund": "VBILL",
+ "taken": "2026-12-30T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "VBILL",
+   "address": "0x2255718832bc9fd3be1caf75084f4803da14ff01",
+   "supply": "35766045.149655",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26745835",
+     "supply": "35766045.149655"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26745866",
+     "supply": "35766045.149655"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "VBILL",
+   "address": "0x14d72634328c4d03bba184a48081df65f1911279",
+   "supply": "21797234.370000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "block 142443325",
+     "supply": "21797234.370000"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "block 142443325",
+     "supply": "21797234.370000"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "VBILL",
+   "address": "0x7f4546ef315efc65336187fe3765ea779ac90183",
+   "supply": "712453.400000",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "block 104483366",
+     "supply": "712453.400000"
+    },
+    {
+     "provider": "api.avax.network",
+     "as_of": "block 104483366",
+     "supply": "712453.400000"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "VBILL",
+   "address": "34mJztT9am2jybSukvjNqRjgJBZqHJsHnivArx1P4xy1",
+   "supply": "3295085.17",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 487951624",
+     "supply": "3295085.17"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 487951625",
+     "supply": "3295085.17"
+    }
+   ]
+  }
+ ]
+}
