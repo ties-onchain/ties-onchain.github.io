@@ -367,7 +367,15 @@ footer { color: var(--fg-2); font-size: 0.875rem; border-top: 1px solid var(--ru
   
   <section class="findings" aria-labelledby="latest-h">
     <div class="sec-head"><h2 id="latest-h">Findings</h2></div>
-    <article class="finding has-fig" id="spiko-arbitrum">
+    <article class="finding has-fig" id="fdit-100m">
+      <div class="f-text">
+        <p class="when">2026-12-30 · <a href="f/fdit.html">FDIT</a> · verified</p>
+        <h3>Fidelity&#x27;s tokenized money fund went from 12 to 112 million tokens in one step</h3>
+        <p>On the morning of 29 December there were 12,111,435.63 FDIT tokens left, the fewest since the first large order of September 2025. Each token is meant to be worth one dollar. At 15:11 UTC exactly 100,000,000 new ones were created in one transaction. Only that first large order was bigger: 202,682,868.09 on 2 September 2025. New tokens always go to one and the same address first. The thirteen biggest orders before this one were all passed on whole from there to the same wallet. This one was not. At 04:39 UTC on 30 December all 100 million went to another wallet, the first outside one that ever held the fund: 500,000 tokens on 6 August 2025, a million by the end of that month, and it has never sent any away. It now holds 90% of all FDIT.</p>
+        <p class="why"><strong>Why it matters.</strong> The top was 266.2 million on 26 November 2025. Since then the fund has mostly fallen, and most of that is the big wallet from before, now at 10.2 million. So Fidelity&#x27;s fund has a new largest holder. We don&#x27;t know whose wallet it is. The blockchain shows the tokens, not the dollars paid for them and not the reason. We found no announcement.</p><p class="links"><a href="https://etherscan.io/tx/0xd8cde0c94feb07ef5cf797ab980f67dc92ca3f82fe24532084f4df93167d3f03" rel="noopener">100M created, 29 Dec</a> · <a href="https://etherscan.io/tx/0x3d9dce1615e409ae5899d669221fd0e94f9d88b07fb6020191425c602780b122" rel="noopener">100M passed on, 30 Dec</a> · <a href="https://etherscan.io/tx/0xf8332d81df158558358853a787535d6658197e4f35913090df772de214d40633" rel="noopener">202.7M created, 2 Sep 2025</a></p>
+      </div>
+      <figure><div class="cmp"><p class="cmp-k">FDIT tokens on Ethereum</p><div class="cmp-row"><span class="cmp-l">26 Nov 2025</span><span class="cmp-bar"><i style="--w:1.00000;--i:0"></i></span><span class="cmp-v num">266,228,821.68</span></div><div class="cmp-row"><span class="cmp-l">29 Dec 2026, morning</span><span class="cmp-bar"><i style="--w:0.04549;--i:1"></i></span><span class="cmp-v num">12,111,435.63</span></div><div class="cmp-row"><span class="cmp-l">29 Dec 2026, evening</span><span class="cmp-bar"><i style="--w:0.42111;--i:2"></i></span><span class="cmp-v num">112,111,435.63</span></div></div></figure>
+    </article><article class="finding has-fig" id="spiko-arbitrum">
       <div class="f-text">
         <p class="when">2026-12-26 · <a href="f/safo.html">SAFO</a> · verified</p>
         <h3>168 million dollars of Spiko&#x27;s funds went from Base and Polygon to Arbitrum in under seven hours</h3>
