@@ -48,7 +48,7 @@ ties counts tokens. A token count is not a fund's NAV, assets, solvency or capac
 ## Tokenized funds in 2026
 - Page: https://tiesonchain.com/2026/
 - Downloads: https://tiesonchain.com/2026/tokens.csv and https://tiesonchain.com/2026/tokens.json
-- The same 20 funds held $6.28 billion at the end of 2025 and $12.31 billion on 23 December 2026.
+- The same 20 funds held $6.28 billion at the end of 2025 and $13.28 billion at the end of 2026.
 - 31 December 2025: $6,284,009,805.87
 - 31 January 2026: $5,998,231,814.41
 - 28 February 2026: $6,638,032,585.61
@@ -58,10 +58,10 @@ ties counts tokens. A token count is not a fund's NAV, assets, solvency or capac
 - 30 June 2026: $9,849,337,815.67
 - 31 July 2026: $11,076,470,139.38
 - 31 August 2026: $11,493,558,613.52
-- 30 September 2026: $10,977,114,940.60
-- 31 October 2026: $10,687,364,678.42
-- 30 November 2026: $10,367,803,022.12
-- 23 December 2026: $12,312,799,164.81
+- 30 September 2026: $10,977,185,321.42
+- 31 October 2026: $10,687,489,331.45
+- 30 November 2026: $10,374,298,013.98
+- 31 December 2026: $13,275,696,119.63
 
 ### BlackRock BUIDL (BUIDL)
 - Page: https://tiesonchain.com/f/buidl.html
