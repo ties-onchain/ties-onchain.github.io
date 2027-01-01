@@ -1,0 +1,158 @@
+{
+ "fund": "WTGXX",
+ "taken": "2027-01-01T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "WTGXX",
+   "address": "0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179",
+   "supply": "670646561.686024067808576134",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "block 26760126",
+     "supply": "670646561.686024067808576134"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "block 26760126",
+     "supply": "670646561.686024067808576134"
+    }
+   ]
+  },
+  {
+   "chain": "arbitrum",
+   "class": "WTGXX",
+   "address": "0xfeb26f0943c3885b2cb85a9f933975356c81c33d",
+   "supply": "13472791.971109728925849781",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "arb1.arbitrum.io",
+     "as_of": "block 538760678",
+     "supply": "13472791.971109728925849781"
+    },
+    {
+     "provider": "arb-pokt.nodies.app",
+     "as_of": "block 538760678",
+     "supply": "13472791.971109728925849781"
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "class": "WTGXX",
+   "address": "Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm",
+   "supply": "16468698.919324338",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.mainnet-beta.solana.com",
+     "as_of": "finalized slot 488748960",
+     "supply": "16468698.919324338"
+    },
+    {
+     "provider": "solana-mainnet.gateway.tatum.io",
+     "as_of": "finalized slot 488748960",
+     "supply": "16468698.919324338"
+    }
+   ]
+  },
+  {
+   "chain": "stellar",
+   "class": "WTGXX",
+   "address": "WTGX-GDMBNMFJ3TRFLASJ6UGETFME3PJPNKPU24C7KFDBEBPQFG2CI6UC3JG6",
+   "supply": "1394524.8360147",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "horizon.stellar.org",
+     "as_of": "ledger 66309726",
+     "supply": "1394524.8360147"
+    },
+    {
+     "provider": "horizon.stellar.lobstr.co",
+     "as_of": "ledger 66309726",
+     "supply": "1394524.8360147"
+    }
+   ]
+  },
+  {
+   "chain": "avalanche",
+   "class": "WTGXX",
+   "address": "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d",
+   "supply": "747194.706334610480668027",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "api.avax.network",
+     "as_of": "block 104633947",
+     "supply": "747194.706334610480668027"
+    },
+    {
+     "provider": "avalanche-c-chain-rpc.publicnode.com",
+     "as_of": "block 104633947",
+     "supply": "747194.706334610480668027"
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "class": "WTGXX",
+   "address": "0x5096b85Ed11798fDdCB8b5CB27C399c04689c435",
+   "supply": "155537.299566178411558209",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.base.org",
+     "as_of": "block 78243045",
+     "supply": "155537.299566178411558209"
+    },
+    {
+     "provider": "base.drpc.org",
+     "as_of": "block 78243045",
+     "supply": "155537.299566178411558209"
+    }
+   ]
+  },
+  {
+   "chain": "plume",
+   "class": "WTGXX",
+   "address": "0xCF7a8813bD3bdAF70A9f46d310Ce1EE8D80a4F5a",
+   "supply": "1.082642941674309395",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "rpc.plume.org",
+     "as_of": "block 116272745",
+     "supply": "1.082642941674309395"
+    },
+    {
+     "provider": "plume.drpc.org",
+     "as_of": "block 116272745",
+     "supply": "1.082642941674309395"
+    }
+   ]
+  },
+  {
+   "chain": "optimism",
+   "class": "WTGXX",
+   "address": "0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d",
+   "supply": "1.001727092575432528",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "mainnet.optimism.io",
+     "as_of": "block 161620275",
+     "supply": "1.001727092575432528"
+    },
+    {
+     "provider": "optimism.drpc.org",
+     "as_of": "block 161620275",
+     "supply": "1.001727092575432528"
+    }
+   ]
+  }
+ ]
+}

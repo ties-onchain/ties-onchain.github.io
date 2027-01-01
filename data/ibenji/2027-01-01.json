@@ -1,0 +1,44 @@
+{
+ "fund": "IBENJI",
+ "taken": "2027-01-01T21:30Z",
+ "rows": [
+  {
+   "chain": "ethereum",
+   "class": "iBENJI",
+   "address": "0x90276e9d4a023b5229e0c2e9d4b2a83fe3a2b48c",
+   "supply": "705256357.877205815508801329",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "ethereum-rpc.publicnode.com",
+     "as_of": "finalized block 26760126",
+     "supply": "705256357.877205815508801329"
+    },
+    {
+     "provider": "eth.drpc.org",
+     "as_of": "finalized block 26760126",
+     "supply": "705256357.877205815508801329"
+    }
+   ]
+  },
+  {
+   "chain": "bsc",
+   "class": "iBENJI",
+   "address": "0x3d0a2a3a30a43a2c1c4b92033609245e819ae6a6",
+   "supply": "1538559104.129746413816489587",
+   "status": "ok",
+   "reads": [
+    {
+     "provider": "bsc-dataseed.bnbchain.org",
+     "as_of": "block 142826869",
+     "supply": "1538559104.129746413816489587"
+    },
+    {
+     "provider": "bsc-dataseed1.defibit.io",
+     "as_of": "block 142826869",
+     "supply": "1538559104.129746413816489587"
+    }
+   ]
+  }
+ ]
+}
